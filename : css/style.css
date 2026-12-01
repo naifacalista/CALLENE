@@ -1,0 +1,978 @@
+/* ==========================================================================
+   CALLISTÉ — Contemporary Womenswear
+   Editorial Luxury Design System & Core Styles
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Brand Color Palette */
+  --color-ivory: #F5F0E8;
+  --color-beige: #DED0BD;
+  --color-taupe: #B49A7C;
+  --color-mocha: #765C49;
+  --color-espresso: #302820;
+  --color-white: #FFFFFF;
+
+  /* Deep Red Accents */
+  --color-burgundy: #642D32;
+  --color-brick: #873F42;
+
+  /* Deep Green Accents */
+  --color-forest: #344638;
+  --color-olive: #53634E;
+
+  /* Functional Grayscale & Borders */
+  --color-border: rgba(48, 40, 32, 0.12);
+  --color-border-subtle: rgba(48, 40, 32, 0.07);
+  --color-border-dark: rgba(48, 40, 32, 0.25);
+  --color-bg-alt: #EFE9DE;
+  --color-text-muted: #6B5E51;
+  --color-text-light: #948679;
+
+  /* Typography Stacks */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing Scale */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 3.5rem;
+  --spacing-xl: 5.5rem;
+  --spacing-xxl: 8rem;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-base: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Shadows */
+  --shadow-subtle: 0 4px 20px rgba(48, 40, 32, 0.05);
+  --shadow-floating: 0 12px 36px rgba(48, 40, 32, 0.12);
+  --shadow-drawer: -10px 0 40px rgba(48, 40, 32, 0.18);
+}
+
+/* ==========================================================================
+   CSS Reset & Base
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-espresso);
+  background-color: var(--color-ivory);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ==========================================================================
+   Typography Utilities
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--color-espresso);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.heading-display {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.heading-section {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.heading-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 400;
+}
+
+.font-italic {
+  font-style: italic;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-mocha);
+  margin-bottom: 0.75rem;
+}
+
+.eyebrow-burgundy {
+  color: var(--color-burgundy);
+}
+
+.eyebrow-forest {
+  color: var(--color-forest);
+}
+
+.lead-text {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  max-width: 600px;
+}
+
+/* ==========================================================================
+   Layout Containers
+   ========================================================================== */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 3.5rem);
+  padding-right: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.container-narrow {
+  max-width: 1060px;
+}
+
+.section-padding {
+  padding-top: clamp(4rem, 8vw, var(--spacing-xxl));
+  padding-bottom: clamp(4rem, 8vw, var(--spacing-xxl));
+}
+
+.section-header {
+  margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.section-header.text-center {
+  text-align: center;
+}
+
+.section-header.text-center .lead-text {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-header-split {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ==========================================================================
+   Announcement Bar
+   ========================================================================== */
+.announcement-bar {
+  background-color: var(--color-espresso);
+  color: var(--color-ivory);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.65rem 1.5rem;
+  position: relative;
+  z-index: 101;
+  transition: max-height var(--transition-base), opacity var(--transition-base), padding var(--transition-base);
+  overflow: hidden;
+}
+
+.announcement-bar.is-hidden {
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  opacity: 0;
+}
+
+.announcement-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+.announcement-text span {
+  color: var(--color-beige);
+}
+
+.announcement-text a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-left: 0.5rem;
+}
+
+.announcement-close {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--color-beige);
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  opacity: 0.7;
+  transition: opacity var(--transition-fast);
+}
+
+.announcement-close:hover {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Main Site Header & Navigation
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(245, 240, 232, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(245, 240, 232, 0.98);
+  box-shadow: 0 4px 20px rgba(48, 40, 32, 0.04);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+/* Brand Logo Component */
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  user-select: none;
+}
+
+.logo-title {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-espresso);
+  line-height: 1;
+  padding-left: 0.28em;
+}
+
+.logo-sub {
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-mocha);
+  margin-top: 5px;
+  padding-left: 0.24em;
+}
+
+/* Desktop Navigation */
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.nav-link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-espresso);
+  position: relative;
+  padding: 0.4rem 0;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: var(--color-espresso);
+  transition: width var(--transition-base);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  width: 100%;
+}
+
+.nav-link.is-active {
+  font-weight: 600;
+}
+
+/* Header Utilities (Search, Shopping Bag, Mobile Toggle) */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.header-icon-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-espresso);
+  cursor: pointer;
+  padding: 0.5rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.header-icon-btn:hover {
+  transform: translateY(-1px);
+  color: var(--color-mocha);
+}
+
+.cart-badge-count {
+  position: absolute;
+  top: 2px;
+  right: 0px;
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 600;
+  min-width: 17px;
+  height: 17px;
+  line-height: 17px;
+  border-radius: 50%;
+  text-align: center;
+  padding: 0 4px;
+}
+
+.cart-badge-count.is-hidden {
+  display: none;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: var(--color-espresso);
+}
+
+/* ==========================================
+   Hero Section — Editorial Masterpiece
+   ========================================== */
+.hero-editorial {
+  position: relative;
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  background-color: var(--color-ivory);
+  overflow: hidden;
+  padding: clamp(2rem, 5vw, 5rem) 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 6rem);
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+.hero-eyebrow-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-mocha);
+  margin-bottom: 1.25rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--color-border);
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.hero-title {
+  margin-bottom: 1.5rem;
+}
+
+.hero-title span {
+  display: block;
+}
+
+.hero-title .title-accent {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--color-mocha);
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: var(--color-text-muted);
+  margin-bottom: 2.5rem;
+  max-width: 520px;
+}
+
+.hero-cta-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.hero-visual-frame {
+  position: relative;
+}
+
+.hero-image-main {
+  width: 100%;
+  height: clamp(520px, 68vh, 740px);
+  object-fit: cover;
+  object-position: center top;
+  box-shadow: var(--shadow-floating);
+  filter: saturate(0.96) contrast(1.02);
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: -25px;
+  left: -35px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem 1.75rem;
+  border: 1px solid var(--color-border);
+  max-width: 260px;
+  box-shadow: var(--shadow-floating);
+}
+
+.hfc-season {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--color-taupe);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.hfc-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--color-espresso);
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+.hfc-link {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  color: var(--color-burgundy);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* ==========================================
+   Editorial Campaign / Feature Story
+   ========================================== */
+.editorial-campaign {
+  background-color: var(--color-bg-alt);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  position: relative;
+}
+
+.campaign-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 640px;
+}
+
+.campaign-visual {
+  position: relative;
+  overflow: hidden;
+}
+
+.campaign-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 480px;
+  transition: transform var(--transition-slow);
+}
+
+.campaign-visual:hover img {
+  transform: scale(1.03);
+}
+
+.campaign-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(3rem, 6vw, 6rem);
+}
+
+.campaign-vol {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-burgundy);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.campaign-title {
+  font-size: clamp(2.2rem, 3.8vw, 3.4rem);
+  line-height: 1.12;
+  margin-bottom: 1.5rem;
+}
+
+.campaign-quote {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--color-mocha);
+  border-left: 2px solid var(--color-taupe);
+  padding-left: 1.25rem;
+  margin: 1.75rem 0;
+}
+
+.campaign-text {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 2.25rem;
+}
+
+/* ==========================================
+   Collections Grid Showcase (Homepage)
+   ========================================== */
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1.5rem, 2.5vw, 2.5rem);
+}
+
+.collection-card {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-espresso);
+}
+
+.collection-card-link {
+  display: block;
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+
+.collection-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.88;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity var(--transition-base);
+}
+
+.collection-card:hover .collection-card-img {
+  transform: scale(1.06);
+  opacity: 0.95;
+}
+
+.collection-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(48, 40, 32, 0.1) 0%, rgba(48, 40, 32, 0.78) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  color: var(--color-ivory);
+}
+
+.col-tag {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-beige);
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.col-title {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  color: var(--color-white);
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+
+.col-sub {
+  font-size: 0.85rem;
+  color: rgba(245, 240, 232, 0.8);
+  margin-bottom: 1.25rem;
+  line-height: 1.4;
+}
+
+.col-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+  color: var(--color-ivory);
+  border-bottom: 1px solid rgba(245, 240, 232, 0.4);
+  padding-bottom: 4px;
+  width: fit-content;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.collection-card:hover .col-cta {
+  border-color: var(--color-white);
+  transform: translateX(4px);
+}
+
+/* ==========================================
+   Product Sections Grid
+   ========================================== */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(1.25rem, 2vw, 2rem);
+}
+
+/* ==========================================
+   Brand Philosophy Section
+   ========================================== */
+.brand-philosophy-section {
+  background-color: var(--color-espresso);
+  color: var(--color-ivory);
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-philosophy-section::before {
+  content: 'CALLISTÉ';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-serif);
+  font-size: clamp(6rem, 16vw, 18rem);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.02);
+  letter-spacing: 0.2em;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.philosophy-text-col .eyebrow {
+  color: var(--color-taupe);
+}
+
+.philosophy-title {
+  color: var(--color-ivory);
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  line-height: 1.15;
+  margin-bottom: 1.75rem;
+}
+
+.philosophy-desc {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(245, 240, 232, 0.8);
+  margin-bottom: 2rem;
+}
+
+.philosophy-pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  border-top: 1px solid rgba(245, 240, 232, 0.15);
+  padding-top: 2rem;
+}
+
+.pillar-item h4 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--color-beige);
+  margin-bottom: 0.5rem;
+}
+
+.pillar-item p {
+  font-size: 0.85rem;
+  color: rgba(245, 240, 232, 0.68);
+  line-height: 1.6;
+}
+
+.philosophy-visual-col {
+  position: relative;
+}
+
+.philosophy-img {
+  width: 100%;
+  height: clamp(440px, 55vh, 600px);
+  object-fit: cover;
+  filter: contrast(1.05);
+}
+
+.philosophy-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  padding: 1.75rem;
+  max-width: 220px;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  line-height: 1.3;
+  box-shadow: var(--shadow-floating);
+}
+
+/* ==========================================
+   Newsletter Subscription Section
+   ========================================== */
+.newsletter-section {
+  background-color: var(--color-ivory);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.newsletter-card {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.newsletter-title {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.newsletter-desc {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.newsletter-input {
+  flex: 1;
+  background: var(--color-white);
+  border: 1px solid var(--color-border-dark);
+  padding: 0.85rem 1.25rem;
+  font-size: 0.875rem;
+  color: var(--color-espresso);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.newsletter-input:focus {
+  border-color: var(--color-espresso);
+  box-shadow: 0 0 0 1px var(--color-espresso);
+}
+
+.newsletter-subtext {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+  margin-top: 1rem;
+}
+
+/* ==========================================
+   Footer Component
+   ========================================== */
+.site-footer {
+  background-color: var(--color-espresso);
+  color: var(--color-ivory);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: clamp(3.5rem, 6vw, 5rem);
+  padding-bottom: 2.5rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  padding-bottom: 3.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand .logo-title {
+  color: var(--color-ivory);
+  text-align: left;
+  padding-left: 0;
+}
+
+.footer-brand .logo-sub {
+  color: var(--color-beige);
+  text-align: left;
+  padding-left: 0;
+}
+
+.footer-brand-desc {
+  font-size: 0.875rem;
+  color: rgba(245, 240, 232, 0.7);
+  line-height: 1.7;
+  margin-top: 1.25rem;
+  max-width: 340px;
+}
+
+.footer-social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.footer-social-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(245, 240, 232, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ivory);
+  transition: all var(--transition-fast);
+}
+
+.footer-social-btn:hover {
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+  border-color: var(--color-ivory);
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-beige);
+  margin-bottom: 1.25rem;
+}
+
+.footer-links-list li {
+  margin-bottom: 0.75rem;
+}
+
+.footer-links-list a {
+  font-size: 0.875rem;
+  color: rgba(245, 240, 232, 0.72);
+  transition: color var(--transition-fast);
+}
+
+.footer-links-list a:hover {
+  color: var(--color-white);
+  padding-left: 3px;
+}
+
+.footer-atelier-info p {
+  font-size: 0.875rem;
+  color: rgba(245, 240, 232, 0.72);
+  line-height: 1.65;
+  margin-bottom: 0.75rem;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 2rem;
+  font-size: 0.78rem;
+  color: rgba(245, 240, 232, 0.55);
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-bottom-links a:hover {
+  color: var(--color-white);
+}
