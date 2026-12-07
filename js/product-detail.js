@@ -1,5 +1,5 @@
 /**
- * CALLISTÉ — Product Detail Page (PDP) Dynamic Controller
+ * CALLÉNE — Product Detail Page (PDP) Dynamic Controller
  * Handles dynamic product rendering by ID (numeric or slug), gallery zoom & thumbnail switching,
  * size & color selection, quantity controls, accordions, size guide modal, and related products.
  */
@@ -60,7 +60,7 @@
     if (!currentProduct) return;
 
     // Update document title and meta description
-    document.title = `${currentProduct.name} — CALLISTÉ Contemporary Womenswear`;
+    document.title = `${currentProduct.name} — CALLÉNE Contemporary Womenswear`;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(
@@ -292,37 +292,43 @@
       }
     }
 
-    // Build Curated Thumbnails (Main, Hover, Fabric Detail angles)
+    // Build Gallery Thumbnails (only show thumbnail strip if product has multiple distinct images)
     const galleryImages = [
-      { src: currentProduct.image, label: 'Front Editorial View' },
-      { src: currentProduct.hoverImage || currentProduct.image, label: 'Back & Silhouette View' },
-      { src: 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=900&auto=format&fit=crop', label: 'Fabric Texture Detail' },
-      { src: 'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=900&auto=format&fit=crop', label: 'Styling Moodboard' }
+      { src: currentProduct.image, label: 'Front Editorial View' }
     ];
+    if (currentProduct.hoverImage && currentProduct.hoverImage !== currentProduct.image) {
+      galleryImages.push({ src: currentProduct.hoverImage, label: 'Secondary View' });
+    }
 
-    thumbsContainer.innerHTML = galleryImages.map((imgObj, idx) => `
-      <button type="button" 
-              class="pdp-thumb-btn ${idx === 0 ? 'is-active' : ''}" 
-              data-img-src="${imgObj.src}" 
-              aria-label="Lihat gambar ${imgObj.label}">
-        <img src="${imgObj.src}" alt="${imgObj.label}" loading="lazy">
-      </button>
-    `).join('');
+    if (galleryImages.length <= 1) {
+      thumbsContainer.innerHTML = '';
+      thumbsContainer.style.display = 'none';
+    } else {
+      thumbsContainer.style.display = '';
+      thumbsContainer.innerHTML = galleryImages.map((imgObj, idx) => `
+        <button type="button" 
+                class="pdp-thumb-btn ${idx === 0 ? 'is-active' : ''}" 
+                data-img-src="${imgObj.src}" 
+                aria-label="Lihat gambar ${imgObj.label}">
+          <img src="${imgObj.src}" alt="${imgObj.label}" loading="lazy">
+        </button>
+      `).join('');
 
-    // Attach click events to thumbnails
-    thumbsContainer.querySelectorAll('.pdp-thumb-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        thumbsContainer.querySelectorAll('.pdp-thumb-btn').forEach(b => b.classList.remove('is-active'));
-        btn.classList.add('is-active');
+      // Attach click events to thumbnails
+      thumbsContainer.querySelectorAll('.pdp-thumb-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          thumbsContainer.querySelectorAll('.pdp-thumb-btn').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
 
-        // Smooth transition
-        mainImg.style.opacity = '0.3';
-        setTimeout(() => {
-          mainImg.src = btn.dataset.imgSrc;
-          mainImg.style.opacity = '1';
-        }, 120);
+          // Smooth transition
+          mainImg.style.opacity = '0.3';
+          setTimeout(() => {
+            mainImg.src = btn.dataset.imgSrc;
+            mainImg.style.opacity = '1';
+          }, 120);
+        });
       });
-    });
+    }
 
     // Zoom on Hover Setup
     const mainBox = document.getElementById('pdpMainImageBox');

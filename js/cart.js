@@ -1,5 +1,5 @@
 /**
- * CALLISTÉ — Shopping Bag & Drawer Engine
+ * CALLÉNE — Shopping Bag & Drawer Engine
  * Handles persistent cart, UI sync, drawer interactions, and checkout simulation
  */
 

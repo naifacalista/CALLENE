@@ -1,5 +1,5 @@
 /**
- * CALLISTÉ — Core Main Script
+ * CALLÉNE — Core Main Script
  * Handles Navigation, Quick View Modal, Shop Page Filtering & Sorting, Collections Editorial, Dynamic Grid, Newsletter & Global UI
  */
 
@@ -79,6 +79,14 @@ function createProductCardHTML(product) {
           data-color="${color.name}"></span>
   `).join("");
 
+  const hasHoverImage = Boolean(product.hoverImage && product.hoverImage !== product.image);
+  const hoverImageHTML = hasHoverImage
+    ? `<img src="${product.hoverImage}" 
+               alt="${product.name} back view" 
+               class="product-img product-img-hover" 
+               loading="lazy">`
+    : "";
+
   return `
     <article class="product-card" data-product-id="${product.id}">
       <div class="product-card-media">
@@ -87,10 +95,7 @@ function createProductCardHTML(product) {
                alt="${product.name}" 
                class="product-img product-img-primary" 
                loading="lazy">
-          <img src="${product.hoverImage || product.image}" 
-               alt="${product.name} back view" 
-               class="product-img product-img-hover" 
-               loading="lazy">
+          ${hoverImageHTML}
         </a>
         ${badgeHTML}
         
@@ -221,13 +226,9 @@ class CalleneQuickView {
     `).join("");
 
     const detailsList = (p.details || []).map(d => `<li>${d}</li>`).join("");
-
-    this.content.innerHTML = `
-      <div class="qv-layout">
-        <div class="qv-gallery">
-          <div class="qv-main-image-wrap">
-            <img id="qvMainImage" src="${p.image}" alt="${p.name}">
-          </div>
+    const hasSecondaryImage = Boolean(p.hoverImage && p.hoverImage !== p.image);
+    const qvThumbsHTML = hasSecondaryImage
+      ? `
           <div class="qv-thumbs">
             <button type="button" class="qv-thumb is-active" onclick="document.getElementById('qvMainImage').src='${p.image}'">
               <img src="${p.image}" alt="Main view">
@@ -235,7 +236,16 @@ class CalleneQuickView {
             <button type="button" class="qv-thumb" onclick="document.getElementById('qvMainImage').src='${p.hoverImage}'">
               <img src="${p.hoverImage}" alt="Secondary view">
             </button>
+          </div>`
+      : "";
+
+    this.content.innerHTML = `
+      <div class="qv-layout">
+        <div class="qv-gallery">
+          <div class="qv-main-image-wrap">
+            <img id="qvMainImage" src="${p.image}" alt="${p.name}">
           </div>
+          ${qvThumbsHTML}
         </div>
 
         <div class="qv-details">
@@ -265,7 +275,7 @@ class CalleneQuickView {
           <div class="qv-option-group">
             <div class="qv-option-label">
               <span>Pilih Ukuran:</span>
-              <a href="#sizeGuide" class="qv-size-guide-link" onclick="alert('Panduan Ukuran CALLISTÉ:\\nXS: Lingkar Dada 82-84 cm, Pinggang 64-66 cm\\nS: Lingkar Dada 86-88 cm, Pinggang 68-70 cm\\nM: Lingkar Dada 90-94 cm, Pinggang 72-76 cm\\nL: Lingkar Dada 96-100 cm, Pinggang 78-82 cm')">Panduan Ukuran</a>
+              <a href="#sizeGuide" class="qv-size-guide-link" onclick="alert('Panduan Ukuran CALLÉNE:\\nXS: Lingkar Dada 82-84 cm, Pinggang 64-66 cm\\nS: Lingkar Dada 86-88 cm, Pinggang 68-70 cm\\nM: Lingkar Dada 90-94 cm, Pinggang 72-76 cm\\nL: Lingkar Dada 96-100 cm, Pinggang 78-82 cm')">Panduan Ukuran</a>
             </div>
             <div class="qv-sizes-row">
               ${sizeBtns}
@@ -475,7 +485,7 @@ function initShopPage() {
         <div class="shop-empty-notice">
           <h3 class="shop-empty-title">Tidak Menemukan Produk yang Sesuai</h3>
           <p class="shop-empty-desc">
-            Coba sesuaikan kata kunci pencarian, rentang harga, atau reset filter untuk melihat seluruh koleksi busana kontemporer CALLISTÉ.
+            Coba sesuaikan kata kunci pencarian, rentang harga, atau reset filter untuk melihat seluruh koleksi busana kontemporer CALLÉNE.
           </p>
           <button type="button" class="btn btn-outline btn-sm" id="btnResetEmptyFilters">
             Reset Semua Filter
@@ -954,7 +964,7 @@ function initForms() {
         btn.innerHTML = `<span>Terdaftar!</span>`;
         if (input) input.value = "";
         if (window.calleneCart) {
-          window.calleneCart.showToast(`Selamat datang di CALLISTÉ Society! Kode diskon sambutan <strong>CALLENE10</strong> telah aktif.`);
+          window.calleneCart.showToast(`Selamat datang di CALLÉNE Society! Kode diskon sambutan <strong>CALLENE10</strong> telah aktif.`);
         }
         setTimeout(() => {
           btn.innerHTML = originalText;

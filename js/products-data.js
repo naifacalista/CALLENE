@@ -1,5 +1,5 @@
 /**
- * CALLISTÉ — Contemporary Womenswear
+ * CALLÉNE — Contemporary Womenswear
  * Central Product Data Repository (16 Rich Editorial Products)
  * Categories: Tops, Bottoms, Dresses, Knitwear
  */
@@ -28,8 +28,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.9,
     reviewsCount: 67,
-    image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?q=80&w=900&auto=format&fit=crop",
+    image: "images/Elise-Oversized-shirt.jpg",
+    hoverImage: "",
     description: "Kemeja katun poplin berpotongan oversized dengan dropped shoulder dan kerah runcing klasik. Memberikan siluet boyish yang dipadukan dengan aksen feminin tak lekang waktu.",
     details: [
       "Material: 100% Long-Staple Cotton Poplin bernapas tinggi",
@@ -59,8 +59,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.8,
     reviewsCount: 22,
-    image: "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=900&auto=format&fit=crop",
+    image: "images/Celeste-Cowl-Neck-Top.jpg",
+    hoverImage: "",
     description: "Atasan camisole satin sutra matte dengan draping cowl neck yang jatuh memikat di dada. Tali spageti halus yang dapat disesuaikan untuk kenyamanan personal.",
     details: [
       "Material: Matte Silk Satin Blend sejuk dan anti-statis",
@@ -90,8 +90,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.9,
     reviewsCount: 31,
-    image: "https://images.unsplash.com/photo-1551803091-e20673f15770?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=900&auto=format&fit=crop",
+    image: "images/Aveline-Classic-Vest.jpg",
+    hoverImage: "",
     description: "Vest tailoring modern berpotongan ramping dengan garis leher V dalam dan deretan kancing tanduk. Sempurna dikenakan solo sebagai atasan chic atau dilapis di atas kemeja.",
     details: [
       "Material: Poly-Rayon Tailoring Twill bertekstur tegas",
@@ -121,8 +121,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.7,
     reviewsCount: 45,
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=900&auto=format&fit=crop",
+    image: "images/Leonie-Linen-Blouse.jpg",
+    hoverImage: "",
     description: "Blus linen asimetris dengan model lilit samping (wrap) yang fleksibel mengikuti kontur tubuh. Kerah kimono kontemporer memberikan nuansa elegan effortless.",
     details: [
       "Material: 100% French Flax Linen pra-dicuci (extra lembut)",
@@ -156,8 +156,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 5.0,
     reviewsCount: 52,
-    image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1551803091-e20673f15770?q=80&w=900&auto=format&fit=crop",
+    image: "images/Palais-Pleated-Pants.jpg",
+    hoverImage: "",
     description: "Celana panjang high-waist dengan lipit ganda (double pleat) yang menyulap proporsi kaki terlihat lebih jenjang. Bahan drape premium yang tahan kusut sepanjang hari.",
     details: [
       "Material: Cotton Twill Draped Blend anti-lecek",
@@ -187,8 +187,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.8,
     reviewsCount: 16,
-    image: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1560243563-062bfc001d68?q=80&w=900&auto=format&fit=crop",
+    image: "images/Nocturne-Linen-Midi-Skirt.jpg",
+    hoverImage: "images/Nocturne-Linen-Midi-Skirt-2.jpg",
     description: "Rok midi beraksen wrap dengan ikatan samping yang dapat disesuaikan. Memiliki draping lembut yang melambai cantik ketika melangkah di lorong kampus maupun kafe.",
     details: [
       "Material: Linen Blend Bertekstur Organik",
@@ -200,7 +200,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "bot-03",
-    name: "Rivoli Relaxed Wide-Leg Palazzo",
+    name: "Rivoli Palazzo Pants",
     category: "bottoms",
     categoryLabel: "Bottoms",
     collectionKey: "bottoms",
@@ -218,8 +218,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.9,
     reviewsCount: 38,
-    image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900&auto=format&fit=crop",
+    image: "images/Rivoli-Palazzo-Pants.jpg",
+    hoverImage: "images/Rivoli-Palazzo-Pants-2.jpg",
     description: "Celana palazzo bersiluet ekstra lebar yang menjamin keleluasaan bergerak. Jatuh anggun menyerupai rok panjang saat berdiri tenang, namun fungsional seperti celana aktif.",
     details: [
       "Material: Silky Crepe Poly-Blend lembut bertekstur",
@@ -231,7 +231,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "bot-04",
-    name: "Vendôme Tailored Straight-Leg Slacks",
+    name: "Vendôme Straight Pants",
     category: "bottoms",
     categoryLabel: "Bottoms",
     collectionKey: "bottoms",
@@ -249,8 +249,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.8,
     reviewsCount: 29,
-    image: "https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=900&auto=format&fit=crop",
+    image: "images/Vendome-Straight-Pants.jpg",
+    hoverImage: "",
     description: "Celana pipa lurus klasik dengan garis lipatan setrika tengah permanen (pressed crease). Potongan yang memberikan ilusi siluet tubuh lebih jenjang dan rapi profesional.",
     details: [
       "Material: Cotton Stretch Draped Weave (2% Elastane)",
@@ -266,7 +266,7 @@ const CALLENE_PRODUCTS = [
   // ==========================================
   {
     id: "dre-01",
-    name: "Sélène Bias-Cut Silk Slip Dress",
+    name: "Sélène Silk Slip Dress",
     category: "dresses",
     categoryLabel: "Dresses",
     collectionKey: "dresses",
@@ -284,8 +284,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.9,
     reviewsCount: 73,
-    image: "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=900&auto=format&fit=crop",
+    image: "images/Selene-Silk-Slip-Dress.jpg",
+    hoverImage: "",
     description: "Gaun midi dengan potongan bias-cut yang jatuh anggun mengikuti kontur tubuh. Memberikan siluet feminin effortlessly elegant baik dikenakan tunggal untuk evening dinner maupun dilapis outer rajut.",
     details: [
       "Material: Silky Satin Poly-Blend dengan kilau matte mewah",
@@ -297,7 +297,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "dre-02",
-    name: "Margaux Tiered Linen Prairie Dress",
+    name: "Margaux Linen Dress",
     category: "dresses",
     categoryLabel: "Dresses",
     collectionKey: "dresses",
@@ -315,8 +315,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.8,
     reviewsCount: 18,
-    image: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=900&auto=format&fit=crop",
+    image: "images/Margaux-Linen-Dress.jpg",
+    hoverImage: "",
     description: "Gaun midi berstruktur tiering bertingkat dengan kerah square neck bernuansa romantis. Terbuat dari linen alami murni yang ringan berayun lembut saat ditiup angin sore.",
     details: [
       "Material: 100% Linen Murni Grade A",
@@ -328,7 +328,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "dre-03",
-    name: "Delphine Pleated Waist Shirt Dress",
+    name: "Delphine Shirt Dress",
     category: "dresses",
     categoryLabel: "Dresses",
     collectionKey: "dresses",
@@ -346,8 +346,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.9,
     reviewsCount: 42,
-    image: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?q=80&w=900&auto=format&fit=crop",
+    image: "images/Delphine-Shirt-Dress.jpg",
+    hoverImage: "images/Delphine-Shirt-Dress-2.jpg",
     description: "Gaun kemeja berkancing penuh dengan aksen lipit tuck di bagian pinggang yang membentuk siluet jam pasir secara natural tanpa terasa sesak.",
     details: [
       "Material: Cotton Twill Draped Blend",
@@ -359,7 +359,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "dre-04",
-    name: "Amélie Minimalist Column Maxi Dress",
+    name: "Amélie Maxi Dress",
     category: "dresses",
     categoryLabel: "Dresses",
     collectionKey: "dresses",
@@ -377,8 +377,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 5.0,
     reviewsCount: 15,
-    image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=900&auto=format&fit=crop",
+    image: "images/Amelie-Maxi-Dress.jpg",
+    hoverImage: "",
     description: "Gaun maxi berpotongan kolom arsitektural minimalis dengan garis leher perahu (boat neck). Desain tanpa detail berlebih yang menonjolkan keanggunan alami pemakainya.",
     details: [
       "Material: Heavy Drape Modal-Crepe berkualitas butik",
@@ -394,7 +394,7 @@ const CALLENE_PRODUCTS = [
   // ==========================================
   {
     id: "knt-01",
-    name: "Clémentine Fine-Knit Ribbed Cardigan",
+    name: "Clémentine Knit Cardigan",
     category: "knitwear",
     categoryLabel: "Knitwear",
     collectionKey: "layering",
@@ -412,8 +412,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.9,
     reviewsCount: 61,
-    image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?q=80&w=900&auto=format&fit=crop",
+    image: "images/Clementine-Knit-Cardigan.jpg",
+    hoverImage: "",
     description: "Kardigan rajut halus bertekstur rusuk mikro yang lembut di kulit tanpa rasa gatal. Menawarkan potongan pas badan yang santai dengan garis leher V-neck yang memikat.",
     details: [
       "Material: 60% Viscose Berkelanjutan, 40% Katun Sisir",
@@ -425,7 +425,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "knt-02",
-    name: "Camille Soft Cotton-Cashmere Turtleneck",
+    name: "Camille Turtleneck Top",
     category: "knitwear",
     categoryLabel: "Knitwear",
     collectionKey: "layering",
@@ -443,8 +443,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.8,
     reviewsCount: 27,
-    image: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?q=80&w=900&auto=format&fit=crop",
+    image: "images/Camille-Turtleneck-Top.jpg",
+    hoverImage: "",
     description: "Rajutan leher tinggi ringan (lightweight turtleneck) yang pas badan namun tidak mencekik. Bahan campuran katun dan serat kasmir sintetis lembut yang sejuk dan tidak berat.",
     details: [
       "Material: Cotton-Cashmere Touch Ultra Soft",
@@ -456,7 +456,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "knt-03",
-    name: "Solène Open-Stitch Summer Sweater",
+    name: "Solène Knit Sweater",
     category: "knitwear",
     categoryLabel: "Knitwear",
     collectionKey: "layering",
@@ -474,8 +474,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: true,
     rating: 4.7,
     reviewsCount: 35,
-    image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=900&auto=format&fit=crop",
+    image: "images/Solene-Knit-Sweater.jpg",
+    hoverImage: "",
     description: "Sweater rajut longgar dengan teknik tenun berpori terbuka (open-stitch). Dirancang khusus agar udara dapat mengalir bebas, menciptakan gaya santai yang berkarakter.",
     details: [
       "Material: 100% Benang Katun Daur Ulang Bernapas",
@@ -487,7 +487,7 @@ const CALLENE_PRODUCTS = [
   },
   {
     id: "knt-04",
-    name: "Inès Sleeveless Knit Polo Top",
+    name: "Inès Knit Polo Top",
     category: "knitwear",
     categoryLabel: "Knitwear",
     collectionKey: "layering",
@@ -505,8 +505,8 @@ const CALLENE_PRODUCTS = [
     isBestseller: false,
     rating: 4.8,
     reviewsCount: 19,
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900&auto=format&fit=crop",
-    hoverImage: "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?q=80&w=900&auto=format&fit=crop",
+    image: "images/Ines-Knit-Polo.jpg",
+    hoverImage: "",
     description: "Atasan rajut tanpa lengan dengan kerah polo beraksen retro kontemporer. Membawa sentuhan preppy modern yang rapi untuk dipadukan dengan celana pleat maupun rok wrap.",
     details: [
       "Material: Viscose-Stretch Knit halus dan sejuk",
@@ -514,6 +514,460 @@ const CALLENE_PRODUCTS = [
       "Potongan panjang pas di atas garis pinggul celana",
       "Serat rajut padat yang tidak menerawang",
       "Warna tidak pudar setelah dicuci"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS — TOPS (4 Products)
+  // ==========================================
+  {
+    id: "top-05",
+    name: "Elara Square Neck Top",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 319000,
+    originalPrice: 379000,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 18,
+    image: "images/Elara-Square-Neck-Top.jpg",
+    hoverImage: "",
+    description: "A refined square-neck top with clean structured seams and a gently fitted silhouette. Designed for effortless everyday layering or wearing solo from morning meetings to dinner.",
+    details: [
+      "Material: Breathable Cotton-Modal Knit Blend",
+      "Clean square neckline that frames the collarbone",
+      "Double-lined front bodice for opaque comfort",
+      "Smooth stretch fit that moves naturally with you",
+      "Care: Gentle machine wash cold, lay flat to dry"
+    ]
+  },
+  {
+    id: "top-06",
+    name: "Clara Sleeveless Top",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 289000,
+    originalPrice: null,
+    colors: [
+      { name: "Crisp White", hex: "#FFFFFF" },
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Essential",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 24,
+    image: "images/Clara-Sleeveless-Top.jpg",
+    hoverImage: "",
+    description: "A minimalist sleeveless top cut from breathable woven cotton-blend fabric. Its clean neckline and relaxed drape pair easily with tailored trousers, skirts, or denim.",
+    details: [
+      "Material: Lightweight Woven Cotton-Linen Blend",
+      "Clean crew neckline with subtle shoulder coverage",
+      "Keyhole button closure at the back neck",
+      "Soft curved hem ideal for tucking in or wearing loose",
+      "Care: Hand wash or gentle cold cycle"
+    ]
+  },
+  {
+    id: "top-07",
+    name: "Audrey Striped Shirt",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 359000,
+    originalPrice: 429000,
+    colors: [
+      { name: "Ivory Stripe", hex: "#F5F0E8" },
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Espresso Stripe", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 33,
+    image: "images/Audrey-Striped-Shirt.jpg",
+    hoverImage: "",
+    description: "A timeless striped button-down shirt featuring a crisp collar and slightly relaxed fit. Crafted from lightweight poplin for breathable all-day comfort and polished styling.",
+    details: [
+      "Material: 100% Yarn-Dyed Cotton Poplin",
+      "Classic pointed collar with neat concealed placket",
+      "Relaxed dropped-shoulder silhouette",
+      "Adjustable buttoned cuffs for rolled-sleeve styling",
+      "Care: Machine wash cold, warm steam iron"
+    ]
+  },
+  {
+    id: "top-08",
+    name: "Bianca Wrap Blouse",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 369000,
+    originalPrice: null,
+    colors: [
+      { name: "Warm Ivory", hex: "#F5F0E8" },
+      { name: "Muted Brick", hex: "#873F42" },
+      { name: "Olive Forest", hex: "#53634E" }
+    ],
+    sizes: ["S", "M", "L"],
+    badge: "Editor's Pick",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 21,
+    image: "images/Bianca-Wrap-Blouse.jpg",
+    hoverImage: "",
+    description: "An elegant wrap blouse with a flattering V-neckline and adjustable waist tie. Soft flowing sleeves create a feminine silhouette suited for workdays and weekend brunches.",
+    details: [
+      "Material: Soft Textured Viscose Crepe",
+      "True wrap closure with internal anchor button",
+      "Long slender waist ties for custom fit",
+      "Fluid drape that stays comfortable in warm weather",
+      "Care: Gentle wash cold, hang to dry"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS — BOTTOMS (4 Products)
+  // ==========================================
+  {
+    id: "bot-05",
+    name: "Louise Tailored Shorts",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 329000,
+    originalPrice: 389000,
+    colors: [
+      { name: "Classic Beige", hex: "#DED0BD" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 17,
+    image: "images/Louise-Tailored-Shorts.jpg",
+    hoverImage: "",
+    description: "High-waisted tailored shorts with subtle front pleats and a clean A-line leg opening. Thoughtfully proportioned for warm weather while keeping a sharp, refined look.",
+    details: [
+      "Material: Structured Cotton-Twill Blend",
+      "High-rise waistband with discreet side pockets",
+      "Double front pleats for relaxed thigh comfort",
+      "Concealed zip and hook-and-bar closure",
+      "Care: Machine wash cold, iron on medium heat"
+    ]
+  },
+  {
+    id: "bot-06",
+    name: "Stella Wide-Leg Jeans",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 459000,
+    originalPrice: 529000,
+    colors: [
+      { name: "Ecru Denim", hex: "#F5F0E8" },
+      { name: "Classic Indigo", hex: "#3B4D63" },
+      { name: "Charcoal Wash", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L", "XL"],
+    badge: "Bestseller",
+    badgeType: "bestseller",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 44,
+    image: "images/Stella-Wide-Leg-Jeans.jpg",
+    hoverImage: "",
+    description: "Relaxed wide-leg denim jeans with a flattering high rise and clean five-pocket construction. Made from soft yet structured cotton denim for effortless everyday wear.",
+    details: [
+      "Material: 100% Cotton Non-Stretch Softened Denim",
+      "Flattering high waist with classic belt loops",
+      "Full-length wide leg silhouette",
+      "Minimalist tonal stitching with antique brass button",
+      "Care: Wash inside out in cold water"
+    ]
+  },
+  {
+    id: "bot-07",
+    name: "Florence Tailored Pants",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 439000,
+    originalPrice: null,
+    colors: [
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Espresso", hex: "#302820" },
+      { name: "Forest Green", hex: "#344638" }
+    ],
+    sizes: ["XS", "S", "M", "L", "XL"],
+    badge: "Signature",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 28,
+    image: "images/Florence-Tailored-Pants.jpg",
+    hoverImage: "",
+    description: "Full-length tailored trousers featuring a smooth high waistband and crisp front creases. Designed to elongate your silhouette with comfortable movement from desk to evening.",
+    details: [
+      "Material: Breathable Poly-Rayon Suiting Twill",
+      "Smooth flat front with hidden elasticated back waist",
+      "Pressed center creases for a sharp tailored finish",
+      "Deep functional side slant pockets",
+      "Care: Cold gentle wash, steam press"
+    ]
+  },
+  {
+    id: "bot-08",
+    name: "Estelle A-Line Skirt",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 349000,
+    originalPrice: null,
+    colors: [
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Espresso Noir", hex: "#302820" },
+      { name: "Deep Burgundy", hex: "#642D32" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 19,
+    image: "images/Estelle-Mini-Skirt.jpg",
+    hoverImage: "",
+    description: "A classic high-waisted A-line skirt with a clean silhouette and subtle flared hem. Structured cotton twill keeps its shape neatly while remaining light and easy to style.",
+    details: [
+      "Material: Structured Cotton-Twill with soft lining",
+      "High-waisted A-line cut for balanced proportions",
+      "Concealed back zipper for a seamless front finish",
+      "Comfortable built-in inner shorts lining",
+      "Care: Gentle machine wash cold"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS — DRESSES (2 Products)
+  // ==========================================
+  {
+    id: "dre-05",
+    name: "Juliette Midi Dress",
+    category: "dresses",
+    categoryLabel: "Dresses",
+    collectionKey: "dresses",
+    price: 479000,
+    originalPrice: 549000,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Muted Brick", hex: "#873F42" },
+      { name: "Olive Forest", hex: "#53634E" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 37,
+    image: "images/Juliette-Midi-Dress.jpg",
+    hoverImage: "",
+    description: "A graceful midi dress with a softly defined waist and fluid skirt movement. Crafted from lightweight breathable fabric for effortless daytime elegance and casual gatherings.",
+    details: [
+      "Material: Soft Cotton-Viscose Draped Blend",
+      "Feminine contoured bodice with subtle waist shaping",
+      "Flared midi skirt with concealed side-seam pockets",
+      "Breathable half-lining for all-day comfort",
+      "Care: Cold hand wash or delicate cycle"
+    ]
+  },
+  {
+    id: "dre-06",
+    name: "Rosalie Maxi Dress",
+    category: "dresses",
+    categoryLabel: "Dresses",
+    collectionKey: "dresses",
+    price: 549000,
+    originalPrice: 599000,
+    colors: [
+      { name: "Champagne Ivory", hex: "#F5F0E8" },
+      { name: "Deep Burgundy", hex: "#642D32" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["S", "M", "L"],
+    badge: "Limited Edition",
+    badgeType: "limited",
+    isNew: true,
+    isBestseller: false,
+    rating: 5.0,
+    reviewsCount: 23,
+    image: "images/Rosalie-Maxi-Dress.jpg",
+    hoverImage: "",
+    description: "An ankle-grazing maxi dress with delicate draping and an understated minimalist cut. Designed to feel airy and comfortable while offering timeless poise for special occasions.",
+    details: [
+      "Material: Fluid Satin-Crepe Matte Blend",
+      "Clean neckline with graceful full-length drape",
+      "Concealed side zipper for smooth silhouette",
+      "Fully lined bodice (non-sheer finish)",
+      "Care: Gentle hand wash cold or dry clean"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS — KNITWEAR (2 Products)
+  // ==========================================
+  {
+    id: "knt-05",
+    name: "Louise Knit Top",
+    category: "knitwear",
+    categoryLabel: "Knitwear",
+    collectionKey: "layering",
+    price: 339000,
+    originalPrice: null,
+    colors: [
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 20,
+    image: "images/Louise-Knit-Top.jpg",
+    hoverImage: "",
+    description: "A fine-gauge knit top with a soft touch and flattering neat fit. Breathable yarn makes it ideal for wearing on its own or layering smoothly under blazers and jackets.",
+    details: [
+      "Material: Soft Combed Cotton-Viscose Fine Knit",
+      "Fine-ribbed neckline and hem for lasting shape",
+      "Lightweight breathable knit suited for tropical weather",
+      "Smooth non-bulky fit for easy layering",
+      "Care: Hand wash cold and dry flat"
+    ]
+  },
+  {
+    id: "knt-06",
+    name: "Madeleine Knit Cardigan",
+    category: "knitwear",
+    categoryLabel: "Knitwear",
+    collectionKey: "layering",
+    price: 389000,
+    originalPrice: 449000,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Forest Green", hex: "#344638" }
+    ],
+    sizes: ["S-M", "M-L"],
+    badge: "Bestseller",
+    badgeType: "bestseller",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 39,
+    image: "images/Madeleine-Knit-Cardigan.jpg",
+    hoverImage: "",
+    description: "A timeless button-front knit cardigan crafted from soft cotton-viscose yarn. Finished with subtle ribbed trims and a relaxed fit for effortless daily layering.",
+    details: [
+      "Material: 65% Combed Cotton, 35% Viscose Knit",
+      "Tortoiseshell-tone front buttons",
+      "Ribbed cuffs and relaxed cropped-to-hip length",
+      "Soft itch-free texture against bare skin",
+      "Care: Wash in laundry bag, dry flat"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS — OUTERWEAR (2 Products)
+  // ==========================================
+  {
+    id: "out-01",
+    name: "Josephine Classic Blazer",
+    category: "outerwear",
+    categoryLabel: "Outerwear",
+    collectionKey: "layering",
+    price: 579000,
+    originalPrice: 649000,
+    colors: [
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Signature",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: true,
+    rating: 5.0,
+    reviewsCount: 41,
+    image: "images/Josephine-Classic-Blazer.jpg",
+    hoverImage: "",
+    description: "A single-breasted classic blazer tailored with clean notched lapels and lightly structured shoulders. Effortlessly elevates jeans, dresses, or matching trousers with quiet sophistication.",
+    details: [
+      "Material: Premium Poly-Rayon Tailoring Twill",
+      "Light shoulder padding for clean architectural lines",
+      "Single-breasted horn-style button closure",
+      "Breathable full satin lining with functional flap pockets",
+      "Care: Dry clean or gentle steam"
+    ]
+  },
+  {
+    id: "out-02",
+    name: "Colette Cropped Jacket",
+    category: "outerwear",
+    categoryLabel: "Outerwear",
+    collectionKey: "layering",
+    price: 529000,
+    originalPrice: null,
+    colors: [
+      { name: "Bone Ivory", hex: "#F5F0E8" },
+      { name: "Classic Beige", hex: "#DED0BD" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 25,
+    image: "images/Colette-Cropped-Jacket.jpg",
+    hoverImage: "",
+    description: "A modern cropped jacket featuring clean architectural lines and minimalist front closures. Ideal for pairing with high-waisted bottoms for a balanced, contemporary silhouette.",
+    details: [
+      "Material: Textured Cotton-Blend Woven Canvas",
+      "Modern cropped boxy cut resting at the high waist",
+      "Minimalist collarless neckline with clean front placket",
+      "Smooth full lining for effortless layering",
+      "Care: Gentle hand wash cold or dry clean"
     ]
   }
 ];
@@ -529,8 +983,8 @@ const CALLENE_COLLECTION_CATEGORIES = [
     subtitle: "Koleksi atasan esensial bernuansa kontemporer",
     description: "Koleksi atasan serbaguna yang menjadi pilar lemari pakaian modern. Mulai dari kemeja katun poplin berpotongan maskulin-feminin, rompi tailoring berstruktur ramping, hingga camisole sutra matte dengan draping cowl yang menonjolkan keanggunan alami.",
     quote: "Satu atasan berkarakter kuat mampu mengubah cara Anda melangkah seharian penuh.",
-    image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=900&auto=format&fit=crop",
+    image: "images/Elise-Oversized-shirt.jpg",
+    secondaryImage: "images/Leonie-Linen-Blouse.jpg",
     paletteHighlights: ["#FFFFFF", "#DED0BD", "#B49A7C", "#302820"],
     itemCount: "4 Desain Pilihan",
     link: "shop.html?category=tops"
@@ -544,8 +998,8 @@ const CALLENE_COLLECTION_CATEGORIES = [
     subtitle: "Eksplorasi celana lipit & rok midi berkarakter",
     description: "Kurasi bawahan dengan potongan arsitektural yang menyempurnakan proporsi tubuh. Hadir dalam siluet celana high-waist double pleat yang memperpanjang siluet kaki, palazzo ultra-lebar yang melayang anggun, hingga rok wrap linen asimetris.",
     quote: "Kepercayaan diri bermula dari bawahan yang terasa nyaman dan membebaskan gerak.",
-    image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?q=80&w=900&auto=format&fit=crop",
+    image: "images/Palais-Pleated-Pants.jpg",
+    secondaryImage: "images/Nocturne-Linen-Midi-Skirt.jpg",
     paletteHighlights: ["#B49A7C", "#765C49", "#302820", "#53634E"],
     itemCount: "4 Desain Pilihan",
     link: "shop.html?category=bottoms"
@@ -559,8 +1013,8 @@ const CALLENE_COLLECTION_CATEGORIES = [
     subtitle: "Gaun kontemporer dari siang santai hingga malam berkelas",
     description: "Gaun-gaun dengan siluet feminin abadi yang dirancang untuk transisi mulus dari agenda kampus, kerja studio, hingga perayaan makan malam. Potongan bias-cut sutra yang luwes, gaun kemeja berlipit pinggang, dan gaun kolom maxi yang memancarkan pesona bersahaja.",
     quote: "Kesederhanaan yang tepat selalu meninggalkan kesan yang tak terlupakan.",
-    image: "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=900&auto=format&fit=crop",
+    image: "images/Selene-Silk-Slip-Dress.jpg",
+    secondaryImage: "images/Margaux-Linen-Dress.jpg",
     paletteHighlights: ["#F5F0E8", "#642D32", "#873F42", "#302820"],
     itemCount: "4 Desain Pilihan",
     link: "shop.html?category=dresses"
@@ -574,8 +1028,8 @@ const CALLENE_COLLECTION_CATEGORIES = [
     subtitle: "Rajutan mikro & outer ringan adaptif tropis",
     description: "Solusi berpakaian lapis (layering) yang disesuaikan khusus untuk iklim tropis berpadu ruangan berpendingin udara. Rajutan rusuk mikro yang lembut tanpa rasa gatal, atasan polo rajut tanpa lengan beraksen retro, dan sweater rajut tenun terbuka yang bernapas sejuk.",
     quote: "Bermain dengan tekstur rajut adalah seni personalisasi gaya paling intim.",
-    image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=900&auto=format&fit=crop",
+    image: "images/Clementine-Knit-Cardigan.jpg",
+    secondaryImage: "images/Camille-Turtleneck-Top.jpg",
     paletteHighlights: ["#F5F0E8", "#DED0BD", "#344638", "#642D32"],
     itemCount: "4 Desain Pilihan",
     link: "shop.html?category=knitwear"
@@ -591,11 +1045,11 @@ const CALLENE_STYLE_PAIRINGS = [
     code: "STYLE PAIRING 01 — TIMELESS WORKWEAR",
     title: "The Architectural Workwear",
     subtitle: "Kemeja Poplin Oversized & Celana High-Waist Lipit",
-    tagline: "Boyish Oversized Structure Meets Fluid Tailoring",
+    tagline: "Oversized Shirt with a Relaxed Fit",
     description: "Kombinasi klasik kontemporer yang memadukan kemeja katun poplin berpotongan oversized dengan celana lipit ganda (double-pleat) high-waist. Memberikan siluet maskulin-feminin yang percaya diri, leluasa bergerak, dan anggun sepanjang hari kerja hingga coffee run sore hari.",
     quote: "Keseimbangan sejati tercipta saat kelonggaran siluet atasan bertumpu pada potongan celana berstruktur tegas.",
-    image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=900&auto=format&fit=crop",
+    image: "images/Elise-Oversized-shirt.jpg",
+    secondaryImage: "images/Palais-Pleated-Pants.jpg",
     paletteHighlights: ["#FFFFFF", "#B49A7C", "#765C49", "#302820"],
     stylingTip: "Selipkan sisi depan kemeja (French tuck) ke dalam pinggang celana untuk mempertegas proporsi kaki yang lebih jenjang.",
     topId: "top-01", // Élise Oversized Shirt (Rp 349.000)
@@ -606,45 +1060,45 @@ const CALLENE_STYLE_PAIRINGS = [
     code: "STYLE PAIRING 02 — URBAN ELEVATION",
     title: "The Modern Tailored Chic",
     subtitle: "Vest Tailoring Berstruktur & Celana Straight-Leg Slacks",
-    tagline: "Structured Vest Silhouette Meets Straight-Leg Fluidity",
+    tagline: "Classic Vest with Straight-Leg Pants",
     description: "Vest tailoring modern berpotongan ramping yang dikenakan solo sebagai atasan chic, dipadukan serasi dengan celana lurus bergaris lipatan setrika tengah permanen. Menghasilkan ilusi siluet tubuh lebih tinggi, ramping, dan modern untuk pertemuan profesional maupun makan malam santai.",
     quote: "Potongan tailoring yang pas di tubuh adalah pernyataan keanggunan tanpa perlu banyak kata.",
-    image: "https://images.unsplash.com/photo-1551803091-e20673f15770?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?q=80&w=900&auto=format&fit=crop",
+    image: "images/Aveline-Classic-Vest.jpg",
+    secondaryImage: "images/Vendome-Straight-Pants.jpg",
     paletteHighlights: ["#DED0BD", "#765C49", "#302820", "#344638"],
     stylingTip: "Sempurnakan dengan kitten heels berujung lancip atau loafers kulit minimalis untuk sentuhan Parisian chic.",
     topId: "top-03", // Aveline Classic Vest (Rp 389.000)
-    bottomId: "bot-04" // Vendôme Tailored Straight-Leg Slacks (Rp 419.000)
+    bottomId: "bot-04" // Vendôme Straight Pants (Rp 419.000)
   },
   {
     id: "pairing-casual-linen-poetry",
     code: "STYLE PAIRING 03 — RESORT & WEEKEND",
     title: "The Casual Linen Poetry",
     subtitle: "Blus Linen Asimetris & Rok Midi Wrap Draped",
-    tagline: "Organic Texture Draping with Asymmetric Movement",
+    tagline: "Soft Draping with an Asymmetric Design",
     description: "Pertemuan blus linen murni model lilit (wrap) berkerah kimono dengan rok midi beraksen draperi melambai. Menghadirkan kenyamanan bernapas maksimal khas serat alami Prancis dengan estetika earthy yang menyejukkan hati.",
     quote: "Sentuhan tekstur linen alami membawa ketenangan dalam setiap langkah di akhir pekan.",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?q=80&w=900&auto=format&fit=crop",
+    image: "images/Leonie-Linen-Blouse.jpg",
+    secondaryImage: "images/Nocturne-Linen-Midi-Skirt.jpg",
     paletteHighlights: ["#F5F0E8", "#B49A7C", "#53634E", "#873F42"],
     stylingTip: "Ikat tali samping dengan simpul pita minimalis dan pasangkan bersama tas anyaman berstruktur netral.",
     topId: "top-04", // Léonie Linen Blouse (Rp 379.000)
-    bottomId: "bot-02" // Nocturne Wrap Linen Midi Skirt (Rp 389.000)
+    bottomId: "bot-02" // Nocturne Linen Midi Skirt (Rp 389.000)
   },
   {
     id: "pairing-fluid-evening-contrast",
     code: "STYLE PAIRING 04 — EFFORTLESS SULTRY",
     title: "The Fluid Evening Contrast",
     subtitle: "Camisole Sutra Cowl Neck & Palazzo Melayang",
-    tagline: "Matte Silk Sheen Counterbalanced by Palazzo Volume",
+    tagline: "Silky Finish with Wide-Leg Pants",
     description: "Camisole sutra matte dengan draping cowl neck yang lembut di area dada, diimbangi oleh volume dramatis celana palazzo berpotongan ekstra lebar. Menghasilkan kontras tekstur dan proporsi yang memancarkan pesona glamor bersahaja (understated luxury).",
     quote: "Kilau lembut kain sutra dan gerakan bebas celana palazzo adalah definisi elegansi personal.",
-    image: "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1200&auto=format&fit=crop",
-    secondaryImage: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=900&auto=format&fit=crop",
+    image: "images/Celeste-Cowl-Neck-Top.jpg",
+    secondaryImage: "images/Rivoli-Palazzo-Pants.jpg",
     paletteHighlights: ["#F5F0E8", "#642D32", "#B49A7C", "#302820"],
     stylingTip: "Bawa kardigan rajut rusuk Clémentine sebagai layering hangat saat bersantap di restoran berpendingin udara.",
     topId: "top-02", // Céleste Cowl Neck Top (Rp 289.000)
-    bottomId: "bot-03" // Rivoli Relaxed Wide-Leg Palazzo (Rp 449.000)
+    bottomId: "bot-03" // Rivoli Palazzo Pants (Rp 449.000)
   }
 ];
 

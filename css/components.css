@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CALLISTÉ — Components & Modals System
+   CALLÉNE — Components & Modals System
    Buttons, Product Cards, Cart Drawer, Search Overlay, Quick View, Toasts, Shop Filters, Collection Editorials
    ========================================================================== */
 
@@ -185,6 +185,11 @@
 
 .product-card:hover .product-img-primary {
   opacity: 0;
+}
+
+.product-card:hover .product-img-primary:only-child {
+  opacity: 1;
+  transform: scale(1.04);
 }
 
 .product-card:hover .product-img-hover {

@@ -39,13 +39,13 @@ Menampilkan empat kurasi kombinasi busana wanita kontemporer (atasan + bawahan) 
    - *Kombinasi:* Élise Oversized Shirt (`top-01`) + Palais Pleated Pants (`bot-01`).
    - *Total Harga Set:* Rp 778.000.
 2. **The Modern Tailored Chic (Style Pairing 02):**
-   - *Kombinasi:* Aveline Classic Vest (`top-03`) + Vendôme Tailored Straight-Leg Slacks (`bot-04`).
+   - *Kombinasi:* Aveline Classic Vest (`top-03`) + Vendôme Straight Pants (`bot-04`).
    - *Total Harga Set:* Rp 808.000.
 3. **The Casual Linen Poetry (Style Pairing 03):**
    - *Kombinasi:* Léonie Wrap Linen Blouse (`top-04`) + Nocturne Pleated Linen Midi Skirt (`bot-02`).
    - *Total Harga Set:* Rp 768.000.
 4. **The Fluid Evening Contrast (Style Pairing 04):**
-   - *Kombinasi:* Céleste Cowl Neck Top (`top-02`) + Rivoli Relaxed Wide-Leg Palazzo (`bot-03`).
+   - *Kombinasi:* Céleste Cowl Neck Top (`top-02`) + Rivoli Palazzo Pants (`bot-03`).
    - *Total Harga Set:* Rp 738.000.
 
 ---

@@ -1,5 +1,5 @@
 /**
- * CALLISTÉ — Search Overlay & Instant Discovery
+ * CALLÉNE — Search Overlay & Instant Discovery
  */
 
 class CalleneSearch {
