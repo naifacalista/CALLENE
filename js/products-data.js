@@ -969,6 +969,646 @@ const CALLENE_PRODUCTS = [
       "Smooth full lining for effortless layering",
       "Care: Gentle hand wash cold or dry clean"
     ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS BATCH 2 — TOPS (5 Products)
+  // ==========================================
+  {
+    id: "top-09",
+    name: "Helena Puff Sleeve Blouse",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 359000,
+    originalPrice: 419000,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 22,
+    image: "images/Helena-Puff-Sleeve-Blouse.jpg",
+    hoverImage: "",
+    description: "A feminine blouse designed with softly gathered puff sleeves and a clean neckline. Light breathable fabric offers effortless comfort for office days and afternoon coffee dates.",
+    details: [
+      "Material: Lightweight Cotton-Poplin Blend",
+      "Softly voluminous short puff sleeves",
+      "Clean front finish ideal for tucking into skirts or trousers",
+      "Breathable woven texture suited for warm climates",
+      "Care: Cold gentle machine wash, steam press"
+    ]
+  },
+  {
+    id: "top-10",
+    name: "Daphne Button Top",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 329000,
+    originalPrice: null,
+    colors: [
+      { name: "Bone Ivory", hex: "#F5F0E8" },
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Warm Mocha", hex: "#765C49" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Essential",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 19,
+    image: "images/Daphne-Button-Top.jpg",
+    hoverImage: "",
+    description: "An everyday tailored top featuring a neat button-down front and flattering clean fit. Easy to pair with high-waisted denim, shorts, or office trousers.",
+    details: [
+      "Material: Soft Woven Cotton-Linen Blend",
+      "Minimalist tonal front button closure",
+      "Subtle waist shaping for a polished silhouette",
+      "Smooth non-sheer fabric weight",
+      "Care: Hand wash or gentle cold cycle"
+    ]
+  },
+  {
+    id: "top-11",
+    name: "Serena Basic Tee",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 279000,
+    originalPrice: null,
+    colors: [
+      { name: "Crisp White", hex: "#FFFFFF" },
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L", "XL"],
+    badge: "Essential",
+    badgeType: "bestseller",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 48,
+    image: "images/Serena-Basic-Tee.jpg",
+    hoverImage: "",
+    description: "An elevated wardrobe staple t-shirt crafted from smooth, heavyweight combed cotton. Cut with a neat crew neckline and clean sleeves that hold their shape wash after wash.",
+    details: [
+      "Material: 100% Premium Combed Cotton Jersey",
+      "Smooth crew neck rib trim that resists stretching",
+      "Opaque mid-weight fabric with soft skin feel",
+      "Versatile relaxed-neat fit for solo wear or layering",
+      "Care: Machine wash cold, lay flat to dry"
+    ]
+  },
+  {
+    id: "top-12",
+    name: "Valerie Peplum Top",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 349000,
+    originalPrice: 409000,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Muted Brick", hex: "#873F42" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 24,
+    image: "images/Valerie-Peplum-Top.jpg",
+    hoverImage: "",
+    description: "A graceful peplum top with a gently cinched waist and subtle flared hem. Creates a balanced feminine silhouette that pairs effortlessly with slim trousers or skirts.",
+    details: [
+      "Material: Breathable Cotton-Viscose Woven Blend",
+      "Defined waistline with soft peplum flare",
+      "Concealed back zipper for a clean front look",
+      "Lightweight lining for smooth drape",
+      "Care: Gentle wash cold, hang to dry"
+    ]
+  },
+  {
+    id: "top-13",
+    name: "Marielle Halter Top",
+    category: "tops",
+    categoryLabel: "Tops",
+    collectionKey: "tops",
+    price: 319000,
+    originalPrice: null,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 21,
+    image: "images/Marielle-Halter-Top.jpg",
+    hoverImage: "",
+    description: "A minimalist halter-neck top with clean lines and a graceful shoulder-baring cut. Crafted from smooth breathable fabric that pairs effortlessly with tailored trousers or skirts.",
+    details: [
+      "Material: Soft Satin-Touch Cotton-Viscose Blend",
+      "Clean halter neckline with discreet back button closure",
+      "Double-lined front bodice for opaque comfort",
+      "Relaxed drape ideal for warm days and evening layering",
+      "Care: Gentle hand wash cold, hang dry"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS BATCH 2 — BOTTOMS (7 Products)
+  // ==========================================
+  {
+    id: "bot-09",
+    name: "Harper Cargo Pants",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 449000,
+    originalPrice: 519000,
+    colors: [
+      { name: "Classic Beige", hex: "#DED0BD" },
+      { name: "Olive Forest", hex: "#53634E" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Trending",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 36,
+    image: "images/Harper-Cargo-Pants.jpg",
+    hoverImage: "",
+    description: "Relaxed straight-leg cargo pants featuring neat utility pockets and a flattering high waist. Combines everyday comfort with a clean, contemporary silhouette.",
+    details: [
+      "Material: Soft Brushed Cotton Twill",
+      "High-rise waistband with front zip and button closure",
+      "Flat-fold side utility pockets with clean flaps",
+      "Relaxed full-length leg that pairs with sneakers or heels",
+      "Care: Machine wash cold"
+    ]
+  },
+  {
+    id: "bot-10",
+    name: "Celina Pleated Skirt",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 369000,
+    originalPrice: null,
+    colors: [
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 21,
+    image: "images/Celina-Pleated-Skirt.jpg",
+    hoverImage: "",
+    description: "A crisp pleated skirt with a neat high waistband and subtle A-line movement. Lightweight structured fabric keeps every pleat sharp from morning to evening.",
+    details: [
+      "Material: Structured Poly-Cotton Suiting Blend",
+      "Neat knife pleats with smooth high waistband",
+      "Concealed side zipper and built-in inner shorts lining",
+      "Easy to style with knit tops, shirts, or blazers",
+      "Care: Hand wash cold, hang to dry"
+    ]
+  },
+  {
+    id: "bot-11",
+    name: "Ophelia Denim Skirt",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 389000,
+    originalPrice: 449000,
+    colors: [
+      { name: "Classic Indigo", hex: "#3B4D63" },
+      { name: "Ecru Denim", hex: "#F5F0E8" },
+      { name: "Charcoal Wash", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 26,
+    image: "images/Ophelia-Denim-Skirt.jpg",
+    hoverImage: "",
+    description: "A timeless high-waisted denim skirt with clean stitching and a practical front slit for comfortable movement. Crafted from soft cotton denim built for everyday wear.",
+    details: [
+      "Material: 100% Cotton Mid-Weight Denim",
+      "Classic five-pocket styling with belt loops",
+      "Subtle front slit for ease of walking",
+      "Versatile length suited for casual and smart-casual looks",
+      "Care: Wash inside out in cold water"
+    ]
+  },
+  {
+    id: "bot-12",
+    name: "Natalie Linen Shorts",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 319000,
+    originalPrice: null,
+    colors: [
+      { name: "Natural Flax", hex: "#DED0BD" },
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Sand Taupe", hex: "#B49A7C" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Eco Blend",
+    badgeType: "sustainable",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 18,
+    image: "images/Natalie-Linen-Shorts.jpg",
+    hoverImage: "",
+    description: "Airy linen shorts with a comfortable high waist and relaxed leg cut. Designed to keep you cool on sunny days while looking effortlessly put-together.",
+    details: [
+      "Material: Breathable 100% Linen-Cotton Blend",
+      "Elasticated back waist with neat flat front",
+      "Functional side pockets and breathable cotton lining",
+      "Relaxed hem that flatters the silhouette",
+      "Care: Gentle cold wash, warm steam"
+    ]
+  },
+  {
+    id: "bot-13",
+    name: "Gabrielle Straight Jeans",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 469000,
+    originalPrice: 539000,
+    colors: [
+      { name: "Vintage Blue", hex: "#4D647D" },
+      { name: "Ecru Denim", hex: "#F5F0E8" },
+      { name: "Espresso Wash", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L", "XL"],
+    badge: "Bestseller",
+    badgeType: "bestseller",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 41,
+    image: "images/Gabrielle-Straight-Jeans.jpg",
+    hoverImage: "",
+    description: "Classic straight-leg jeans with a clean high rise and comfortable broken-in feel. Tailored to elongate the legs and pair easily with tees, blouses, or blazers.",
+    details: [
+      "Material: 99% Cotton, 1% Elastane Comfort Denim",
+      "Clean straight leg from hip to ankle",
+      "High-rise fit with sturdy metal zip fly",
+      "Minimalist back pocket stitching",
+      "Care: Machine wash cold inside out"
+    ]
+  },
+  {
+    id: "bot-14",
+    name: "Lucia Pleated Midi Skirt",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 419000,
+    originalPrice: null,
+    colors: [
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["S", "M", "L"],
+    badge: "Signature",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 29,
+    image: "images/Lucia-Pleated-Midi-Skirt.jpg",
+    hoverImage: "",
+    description: "An elegant pleated midi skirt featuring fine vertical pleats that flow gracefully with every step. Smooth waist construction gives a clean, refined finish.",
+    details: [
+      "Material: Fluid Matte Chiffon-Crepe with full lining",
+      "Fine accordion pleats for graceful movement",
+      "Hidden elasticated waistband for all-day comfort",
+      "Opaque mid-calf length ideal for work or events",
+      "Care: Gentle hand wash cold, hang dry"
+    ]
+  },
+  {
+    id: "bot-15",
+    name: "Livia Satin Skirt",
+    category: "bottoms",
+    categoryLabel: "Bottoms",
+    collectionKey: "bottoms",
+    price: 399000,
+    originalPrice: 469000,
+    colors: [
+      { name: "Champagne Ivory", hex: "#F5F0E8" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Deep Burgundy", hex: "#642D32" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 34,
+    image: "images/Livia-Satin-Skirt.jpg",
+    hoverImage: "",
+    description: "A bias-cut satin midi skirt with a gentle matte sheen that skims the silhouette smoothly. Pairs effortlessly with chunky knits by day or silk tops by night.",
+    details: [
+      "Material: Lustrous Matte Silk-Touch Satin Blend",
+      "Bias-cut drape for fluid natural movement",
+      "Discreet elasticated inner waistband",
+      "Anti-static smooth finish",
+      "Care: Hand wash cold with mild detergent"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS BATCH 2 — DRESSES (4 Products)
+  // ==========================================
+  {
+    id: "dre-07",
+    name: "Eleanor Shirt Dress",
+    category: "dresses",
+    categoryLabel: "Dresses",
+    collectionKey: "dresses",
+    price: 489000,
+    originalPrice: 559000,
+    colors: [
+      { name: "Crisp White", hex: "#FFFFFF" },
+      { name: "Classic Beige", hex: "#DED0BD" },
+      { name: "Olive Forest", hex: "#53634E" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Editor's Pick",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 27,
+    image: "images/Eleanor-Shirt-Dress.jpg",
+    hoverImage: "",
+    description: "A crisp tailored shirt dress with a classic collar, button front, and optional waist belt. Offers polished, one-and-done dressing for workdays and weekend outings.",
+    details: [
+      "Material: Breathable Cotton-Poplin Blend",
+      "Full front button placket with matching fabric tie belt",
+      "Side seam pockets for everyday convenience",
+      "Clean midi hem with subtle side vents",
+      "Care: Machine wash cold, warm steam iron"
+    ]
+  },
+  {
+    id: "dre-08",
+    name: "Isabelle Ruched Dress",
+    category: "dresses",
+    categoryLabel: "Dresses",
+    collectionKey: "dresses",
+    price: 469000,
+    originalPrice: null,
+    colors: [
+      { name: "Warm Ivory", hex: "#F5F0E8" },
+      { name: "Muted Brick", hex: "#873F42" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 20,
+    image: "images/Isabelle-Ruched-Dress.jpg",
+    hoverImage: "",
+    description: "A flattering midi dress featuring soft side ruching that contours gently without feeling tight. Lightweight stretch fabric drapes smoothly for dinners and special occasions.",
+    details: [
+      "Material: Soft Modal-Stretch Draped Jersey",
+      "Delicate ruched gathering along the waist",
+      "Double-lined bodice for confident opaque wear",
+      "Effortless slip-on style with subtle side slit",
+      "Care: Cold gentle wash, dry flat"
+    ]
+  },
+  {
+    id: "dre-09",
+    name: "Vivienne Slip Dress",
+    category: "dresses",
+    categoryLabel: "Dresses",
+    collectionKey: "dresses",
+    price: 499000,
+    originalPrice: 579000,
+    colors: [
+      { name: "Champagne Ivory", hex: "#F5F0E8" },
+      { name: "Deep Burgundy", hex: "#642D32" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Bestseller",
+    badgeType: "bestseller",
+    isNew: true,
+    isBestseller: true,
+    rating: 5.0,
+    reviewsCount: 38,
+    image: "images/Vivienne-Slip-Dress.jpg",
+    hoverImage: "",
+    description: "A sleek satin slip dress cut on the bias for a liquid, figure-skimming drape. Thin adjustable straps make it easy to wear solo at night or layered under a blazer.",
+    details: [
+      "Material: Matte-Sheen Satin Viscose Blend",
+      "Adjustable spaghetti straps with minimalist hardware",
+      "Bias-cut midi skirt with soft movement",
+      "Double-layer bust lining",
+      "Care: Hand wash cold, steam lightly"
+    ]
+  },
+  {
+    id: "dre-10",
+    name: "Amara Tiered Maxi Dress",
+    category: "dresses",
+    categoryLabel: "Dresses",
+    collectionKey: "dresses",
+    price: 559000,
+    originalPrice: null,
+    colors: [
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Forest Green", hex: "#344638" }
+    ],
+    sizes: ["S", "M", "L"],
+    badge: "Limited Edition",
+    badgeType: "limited",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 16,
+    image: "images/Amara-Tiered-Maxi-Dress.jpg",
+    hoverImage: "",
+    description: "A romantic tiered maxi dress crafted from airy cotton-linen blend. Flowy gathered tiers offer breezy comfort and effortless movement from resort getaways to weekend brunches.",
+    details: [
+      "Material: Breathable Cotton-Linen Voile with cotton lining",
+      "Three-tier gathered maxi skirt",
+      "Relaxed bodice with discreet side pockets",
+      "Lightweight and airy for warm tropical days",
+      "Care: Cold gentle wash, hang dry"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS BATCH 2 — KNITWEAR (2 Products)
+  // ==========================================
+  {
+    id: "knt-07",
+    name: "Thea Knit Vest",
+    category: "knitwear",
+    categoryLabel: "Knitwear",
+    collectionKey: "layering",
+    price: 349000,
+    originalPrice: null,
+    colors: [
+      { name: "Oatmeal Beige", hex: "#DED0BD" },
+      { name: "Warm Mocha", hex: "#765C49" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["S-M", "M-L"],
+    badge: "New Arrival",
+    badgeType: "new",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.8,
+    reviewsCount: 22,
+    image: "images/Thea-Knit-Vest.jpg",
+    hoverImage: "",
+    description: "A soft ribbed knit vest with a clean V-neckline and relaxed sleeveless cut. Ideal for wearing on its own in warm weather or layering neatly over crisp cotton shirts.",
+    details: [
+      "Material: Combed Cotton-Viscose Soft Knit",
+      "Clean ribbed V-neck and armhole trims",
+      "Breathable medium-light knit weight",
+      "Relaxed boxy fit that layers smoothly",
+      "Care: Hand wash cold, dry flat"
+    ]
+  },
+  {
+    id: "knt-08",
+    name: "Celine Off-Shoulder Knit",
+    category: "knitwear",
+    categoryLabel: "Knitwear",
+    collectionKey: "layering",
+    price: 379000,
+    originalPrice: 439000,
+    colors: [
+      { name: "Bone Ivory", hex: "#F5F0E8" },
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Espresso Noir", hex: "#302820" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Trending",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: true,
+    rating: 4.9,
+    reviewsCount: 31,
+    image: "images/Celine-Off-Shoulder-Knit.jpg",
+    hoverImage: "",
+    description: "A refined fold-over off-shoulder knit top with a soft ribbed texture. Gently hugs the silhouette while offering a chic, understated look for dinner dates and evenings out.",
+    details: [
+      "Material: Soft Viscose-Nylon Fine Rib Knit",
+      "Fold-over off-shoulder collar that stays comfortably in place",
+      "Long fitted sleeves with clean cuffs",
+      "Smooth itch-free stretch knit",
+      "Care: Hand wash cold, reshape and dry flat"
+    ]
+  },
+
+  // ==========================================
+  // NEW ADDITIONS BATCH 2 — OUTERWEAR (2 Products)
+  // ==========================================
+  {
+    id: "out-03",
+    name: "Margot Trench Coat",
+    category: "outerwear",
+    categoryLabel: "Outerwear",
+    collectionKey: "layering",
+    price: 599000,
+    originalPrice: 689000,
+    colors: [
+      { name: "Classic Beige", hex: "#DED0BD" },
+      { name: "Sand Taupe", hex: "#B49A7C" },
+      { name: "Espresso", hex: "#302820" }
+    ],
+    sizes: ["S", "M", "L"],
+    badge: "Signature",
+    badgeType: "featured",
+    isNew: true,
+    isBestseller: true,
+    rating: 5.0,
+    reviewsCount: 29,
+    image: "images/Margot-Trench-Coat.jpg",
+    hoverImage: "",
+    description: "A timeless double-breasted trench coat with storm flaps, belted waist, and fluid drape. Crafted from lightweight water-resistant cotton gabardine for effortless polish in any season.",
+    details: [
+      "Material: Lightweight Cotton-Blend Gabardine",
+      "Removable waist belt with clean buckle and cuff straps",
+      "Double-breasted horn-style buttons with deep welt pockets",
+      "Smooth breathable half-lining for comfort",
+      "Care: Dry clean or gentle wipe and steam"
+    ]
+  },
+  {
+    id: "out-04",
+    name: "Adele Linen Blazer",
+    category: "outerwear",
+    categoryLabel: "Outerwear",
+    collectionKey: "layering",
+    price: 549000,
+    originalPrice: null,
+    colors: [
+      { name: "Natural Flax", hex: "#DED0BD" },
+      { name: "Vanilla Ivory", hex: "#F5F0E8" },
+      { name: "Warm Mocha", hex: "#765C49" }
+    ],
+    sizes: ["XS", "S", "M", "L"],
+    badge: "Eco Blend",
+    badgeType: "sustainable",
+    isNew: true,
+    isBestseller: false,
+    rating: 4.9,
+    reviewsCount: 24,
+    image: "images/Adele-Linen-Blazer.jpg",
+    hoverImage: "",
+    description: "A relaxed single-breasted linen blazer tailored for warm-weather sophistication. Breathable natural linen blends seamlessly over slip dresses, tees, or matching trousers.",
+    details: [
+      "Material: 100% Breathable French Linen-Cotton Blend",
+      "Notched lapels with single tonal front button",
+      "Relaxed tailored fit with functional flap pockets",
+      "Lightweight breathable lining",
+      "Care: Gentle hand wash cold or dry clean"
+    ]
   }
 ];
 
