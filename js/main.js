@@ -397,8 +397,11 @@ function initShopPage() {
   const priceSliderValue = document.getElementById("priceSliderValue");
   const pricePresetBtns = document.querySelectorAll(".price-preset-btn");
   const activeChipsContainer = document.getElementById("shopActiveChipsContainer");
+  const paginationContainer = document.getElementById("shopPagination");
 
   // State
+  const ITEMS_PER_PAGE = 16;
+  let currentPage = 1;
   let currentCategory = "all";
   let currentSort = "featured";
   let currentSearch = "";
@@ -472,15 +475,29 @@ function initShopPage() {
       filtered.sort((a, b) => (b.isBestseller ? 1 : 0) - (a.isBestseller ? 1 : 0));
     }
 
+    const totalFiltered = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(totalFiltered / ITEMS_PER_PAGE));
+    if (currentPage > totalPages) currentPage = 1;
+
+    const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+    const endIndex = Math.min(startIndex + ITEMS_PER_PAGE, totalFiltered);
+    const pagedProducts = filtered.slice(startIndex, endIndex);
+
     // Update count indicator
     if (countBadge) {
-      countBadge.textContent = `Menampilkan ${filtered.length} dari ${CALLENE_PRODUCTS.length} Produk`;
+      if (totalFiltered === 0) {
+        countBadge.textContent = `Menampilkan 0 dari ${CALLENE_PRODUCTS.length} Produk`;
+      } else if (totalFiltered > ITEMS_PER_PAGE) {
+        countBadge.textContent = `Menampilkan ${startIndex + 1}–${endIndex} dari ${totalFiltered} Produk`;
+      } else {
+        countBadge.textContent = `Menampilkan ${totalFiltered} dari ${CALLENE_PRODUCTS.length} Produk`;
+      }
     }
 
     renderActiveChips();
 
     // Render Grid
-    if (filtered.length === 0) {
+    if (totalFiltered === 0) {
       shopGrid.innerHTML = `
         <div class="shop-empty-notice">
           <h3 class="shop-empty-title">Tidak Menemukan Produk yang Sesuai</h3>
@@ -492,11 +509,96 @@ function initShopPage() {
           </button>
         </div>
       `;
+      if (paginationContainer) {
+        paginationContainer.innerHTML = "";
+        paginationContainer.style.display = "none";
+      }
       document.getElementById("btnResetEmptyFilters")?.addEventListener("click", resetAllFilters);
       return;
     }
 
-    shopGrid.innerHTML = filtered.map(p => createProductCardHTML(p)).join("");
+    shopGrid.innerHTML = pagedProducts.map(p => createProductCardHTML(p)).join("");
+    renderPagination(totalFiltered, totalPages, startIndex, endIndex);
+  }
+
+  function scrollToShopTop() {
+    const target = document.getElementById("shopCatalog") || shopGrid;
+    target?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function renderPagination(totalFiltered, totalPages, startIndex, endIndex) {
+    if (!paginationContainer) return;
+
+    if (totalFiltered <= ITEMS_PER_PAGE) {
+      paginationContainer.innerHTML = "";
+      paginationContainer.style.display = "none";
+      return;
+    }
+
+    const nextCount = Math.min(ITEMS_PER_PAGE, totalFiltered - endIndex);
+    const pageButtonsHTML = Array.from({ length: totalPages }, (_, idx) => {
+      const pageNum = idx + 1;
+      return `
+        <button type="button"
+                class="shop-page-num ${pageNum === currentPage ? "is-active" : ""}"
+                data-page="${pageNum}"
+                aria-label="Halaman ${pageNum}"
+                ${pageNum === currentPage ? 'aria-current="page"' : ""}>
+          ${pageNum}
+        </button>
+      `;
+    }).join("");
+
+    paginationContainer.style.display = "flex";
+    paginationContainer.innerHTML = `
+      <div class="shop-pagination-info">
+        Halaman <strong>${currentPage}</strong> dari <strong>${totalPages}</strong> · Menampilkan <strong>${startIndex + 1}–${endIndex}</strong> dari <strong>${totalFiltered}</strong> produk
+      </div>
+      <div class="shop-pagination-controls">
+        <button type="button"
+                class="shop-page-btn"
+                id="shopPrevBtn"
+                ${currentPage <= 1 ? "disabled" : ""}
+                aria-label="Lihat 16 produk sebelumnya">
+          &larr; Previous
+        </button>
+        ${pageButtonsHTML}
+        <button type="button"
+                class="shop-page-btn is-next"
+                id="shopNextBtn"
+                ${currentPage >= totalPages ? "disabled" : ""}
+                aria-label="Lihat produk berikutnya">
+          ${currentPage < totalPages ? `Show Next (${nextCount}) &rarr;` : "All Shown"}
+        </button>
+      </div>
+    `;
+
+    document.getElementById("shopPrevBtn")?.addEventListener("click", () => {
+      if (currentPage > 1) {
+        currentPage -= 1;
+        renderShop();
+        scrollToShopTop();
+      }
+    });
+
+    document.getElementById("shopNextBtn")?.addEventListener("click", () => {
+      if (currentPage < totalPages) {
+        currentPage += 1;
+        renderShop();
+        scrollToShopTop();
+      }
+    });
+
+    paginationContainer.querySelectorAll(".shop-page-num").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const targetPage = parseInt(btn.dataset.page, 10);
+        if (!Number.isNaN(targetPage) && targetPage !== currentPage) {
+          currentPage = targetPage;
+          renderShop();
+          scrollToShopTop();
+        }
+      });
+    });
   }
 
   function renderActiveChips() {
@@ -587,6 +689,7 @@ function initShopPage() {
             if (priceSliderValue) priceSliderValue.textContent = `Maks: ${formatRupiah(currentMaxPrice)}`;
           }
         }
+        currentPage = 1;
         renderShop();
       });
     });
@@ -595,6 +698,7 @@ function initShopPage() {
   }
 
   function resetAllFilters() {
+    currentPage = 1;
     currentCategory = "all";
     currentSearch = "";
     currentPricePreset = "all";
@@ -617,12 +721,14 @@ function initShopPage() {
       filterBtns.forEach(b => b.classList.remove("is-active"));
       btn.classList.add("is-active");
       currentCategory = btn.dataset.category.toLowerCase();
+      currentPage = 1;
       renderShop();
     });
   });
 
   sortSelect?.addEventListener("change", (e) => {
     currentSort = e.target.value;
+    currentPage = 1;
     renderShop();
   });
 
@@ -633,6 +739,7 @@ function initShopPage() {
     } else {
       searchClearBtn?.classList.remove("is-visible");
     }
+    currentPage = 1;
     renderShop();
   });
 
@@ -642,6 +749,7 @@ function initShopPage() {
       currentSearch = "";
       searchClearBtn.classList.remove("is-visible");
       searchInput.focus();
+      currentPage = 1;
       renderShop();
     }
   });
@@ -653,6 +761,7 @@ function initShopPage() {
     if (priceSliderValue) {
       priceSliderValue.textContent = `Maks: ${formatRupiah(currentMaxPrice)}`;
     }
+    currentPage = 1;
     renderShop();
   });
 
@@ -661,6 +770,7 @@ function initShopPage() {
       pricePresetBtns.forEach(b => b.classList.remove("is-active"));
       btn.classList.add("is-active");
       currentPricePreset = btn.dataset.preset;
+      currentPage = 1;
       renderShop();
     });
   });
