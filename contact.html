@@ -17,58 +17,68 @@
   <link rel="stylesheet" href="css/responsive.css?v=2.3">
 
   <style>
+    /* ==========================================
+       Contact Us & Customer Complaint Layout
+       ========================================== */
+    .contact-main-section {
+      padding-top: clamp(2.75rem, 5vw, 4.5rem);
+      padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+    }
     .contact-layout {
       display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
-      gap: clamp(2.5rem, 5vw, 5.5rem);
-      margin-bottom: clamp(4rem, 6vw, 6rem);
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.38fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      margin-bottom: clamp(3.5rem, 5vw, 5rem);
       align-items: start;
     }
     .contact-card-sidebar {
       display: flex;
       flex-direction: column;
       gap: 1.5rem;
+      min-width: 0;
     }
     .cs-feature-card {
       background-color: var(--color-white);
       border: 1px solid var(--color-border);
-      padding: clamp(1.75rem, 3vw, 2.5rem);
-      box-shadow: var(--shadow-sm);
+      padding: clamp(1.5rem, 2.75vw, 2.25rem);
+      box-shadow: var(--shadow-subtle);
       position: relative;
     }
     .cs-badge-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      font-size: 0.72rem;
+      gap: 0.5rem;
+      font-size: 0.7rem;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       font-weight: 600;
-      color: #1b5e20;
-      background-color: #E8F5E9;
-      padding: 0.3rem 0.75rem;
-      margin-bottom: 1.25rem;
-      border: 1px solid rgba(46, 125, 50, 0.2);
+      color: var(--color-forest);
+      background-color: rgba(52, 70, 56, 0.08);
+      padding: 0.35rem 0.85rem;
+      margin-bottom: 1.4rem;
+      border: 1px solid rgba(52, 70, 56, 0.2);
     }
     .cs-live-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
       background-color: #2E7D32;
-      box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.25);
+      box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.22);
+      flex-shrink: 0;
     }
     .contact-channel-row {
       display: flex;
-      gap: 1.15rem;
+      gap: 1rem;
       align-items: flex-start;
-      margin-bottom: 1.75rem;
     }
-    .contact-channel-row:last-child {
-      margin-bottom: 0;
+    .contact-divider {
+      border: 0;
+      border-top: 1px solid var(--color-border);
+      margin: 1.35rem 0;
     }
     .contact-icon-bubble {
-      width: 44px;
-      height: 44px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       background-color: var(--color-bg-alt);
       color: var(--color-espresso);
@@ -78,26 +88,36 @@
       flex-shrink: 0;
       border: 1px solid var(--color-border);
     }
+    .contact-channel-content {
+      min-width: 0;
+      flex: 1;
+    }
     .contact-channel-content h4 {
       font-family: var(--font-serif);
       font-size: 1.25rem;
       color: var(--color-espresso);
       margin-bottom: 0.35rem;
+      line-height: 1.2;
     }
     .contact-channel-content p {
-      font-size: 0.88rem;
+      font-size: 0.875rem;
       color: var(--color-text-muted);
       line-height: 1.6;
-      margin: 0 0 0.5rem 0;
+      margin: 0 0 0.45rem 0;
+    }
+    .contact-channel-content p:last-child {
+      margin-bottom: 0;
     }
     .contact-interactive-link {
       color: var(--color-burgundy);
       font-weight: 600;
-      font-size: 0.88rem;
+      font-size: 0.875rem;
       text-decoration: underline;
+      text-underline-offset: 3px;
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
+      word-break: break-word;
       transition: color var(--transition-fast);
     }
     .contact-interactive-link:hover {
@@ -106,15 +126,15 @@
     .social-connect-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.65rem;
+      gap: 0.6rem;
       margin-top: 0.65rem;
     }
     .social-btn-connect {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      padding: 0.55rem 1rem;
-      font-size: 0.78rem;
+      gap: 0.45rem;
+      padding: 0.55rem 0.95rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       font-weight: 600;
@@ -124,86 +144,483 @@
       text-decoration: none;
       transition: all var(--transition-fast);
     }
-    .social-btn-connect:hover {
-      background-color: var(--color-espresso);
-      color: var(--color-ivory);
-      border-color: var(--color-espresso);
-    }
     .social-btn-connect.btn-wa {
-      background-color: #E8F5E9;
-      border-color: #A5D6A7;
-      color: #1B5E20;
+      background-color: rgba(52, 70, 56, 0.08);
+      border-color: rgba(52, 70, 56, 0.3);
+      color: var(--color-forest);
     }
     .social-btn-connect.btn-wa:hover {
-      background-color: #25D366;
-      border-color: #25D366;
-      color: #FFFFFF;
+      background-color: var(--color-forest);
+      border-color: var(--color-forest);
+      color: var(--color-white);
     }
     .social-btn-connect.btn-ig {
-      background-color: #FCE4EC;
-      border-color: #F48FB1;
-      color: #880E4F;
+      background-color: rgba(100, 45, 50, 0.07);
+      border-color: rgba(100, 45, 50, 0.28);
+      color: var(--color-burgundy);
     }
     .social-btn-connect.btn-ig:hover {
       background-color: var(--color-burgundy);
       border-color: var(--color-burgundy);
-      color: #FFFFFF;
+      color: var(--color-white);
     }
 
-    /* Form Container */
+    /* Care Promise Card */
+    .care-promise-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 0.85rem;
+    }
+    .care-promise-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.84rem;
+      color: var(--color-text-muted);
+      line-height: 1.5;
+    }
+    .care-promise-check {
+      color: var(--color-forest);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ==========================================
+       Form Panel & Inputs (Consistent CALENNE)
+       ========================================== */
     .contact-form-panel {
       background-color: var(--color-white);
       border: 1px solid var(--color-border);
-      padding: clamp(2rem, 4vw, 3rem);
-      box-shadow: var(--shadow-sm);
+      padding: clamp(1.75rem, 3.5vw, 2.75rem);
+      box-shadow: var(--shadow-subtle);
+      min-width: 0;
+      max-width: 100%;
+    }
+    .contact-form-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 3vw, 2.45rem);
+      color: var(--color-espresso);
+      line-height: 1.18;
+      margin-bottom: 0.6rem;
+    }
+    .contact-form-intro {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+      line-height: 1.65;
+      margin-bottom: 1.35rem;
+    }
+    .wa-link-notice {
+      background-color: var(--color-bg-alt);
+      border-left: 3px solid var(--color-forest);
+      border-top: 1px solid var(--color-border-subtle);
+      border-right: 1px solid var(--color-border-subtle);
+      border-bottom: 1px solid var(--color-border-subtle);
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1.65rem;
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      font-size: 0.82rem;
+      color: var(--color-espresso);
+      line-height: 1.55;
+    }
+    .wa-link-notice svg {
+      color: var(--color-forest);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .form-row-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.15rem;
+    }
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+    .form-label {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-espresso);
+      margin-bottom: 0.45rem;
+    }
+    .required-mark {
+      color: var(--color-burgundy);
+      margin-left: 2px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 0.78rem 0.95rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: var(--color-espresso);
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border-dark);
+      border-radius: 0;
+      outline: none;
+      transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+    .form-control::placeholder {
+      color: var(--color-text-light);
+      font-size: 0.86rem;
+    }
+    .form-control:focus {
+      background-color: var(--color-white);
+      border-color: var(--color-espresso);
+      box-shadow: 0 0 0 3px rgba(48, 40, 32, 0.06);
+    }
+    textarea.form-control {
+      resize: vertical;
+      min-height: 125px;
     }
     .form-control.is-invalid {
       border-color: var(--color-burgundy) !important;
-      background-color: rgba(100, 45, 50, 0.02) !important;
+      background-color: rgba(100, 45, 50, 0.03) !important;
     }
     .form-error-msg {
       font-size: 0.76rem;
       color: var(--color-burgundy);
       margin-top: 0.35rem;
-      min-height: 1.1rem;
+      min-height: 1rem;
       font-weight: 500;
+    }
+    .form-meta-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      flex-wrap: wrap;
     }
     .form-char-count {
       font-size: 0.72rem;
       color: var(--color-text-light);
       text-align: right;
-      margin-top: 0.2rem;
+      margin-top: 0.35rem;
+      white-space: nowrap;
     }
-    .wa-link-notice {
-      background-color: #E8F5E9;
-      border: 1px dashed #2E7D32;
-      padding: 1.15rem 1.25rem;
-      margin-bottom: 1.75rem;
+
+    /* Complaint Type Segmented Selector */
+    .complaint-type-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+    .complaint-type-card {
+      position: relative;
       display: flex;
-      gap: 0.75rem;
       align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.95rem 1rem;
+      border: 1px solid var(--color-border-dark);
+      background-color: var(--color-ivory);
+      cursor: pointer;
+      text-align: left;
+      min-width: 0;
+      max-width: 100%;
+      transition: all var(--transition-fast);
+    }
+    .complaint-type-card:hover {
+      border-color: var(--color-espresso);
+      background-color: var(--color-white);
+    }
+    .complaint-type-card.is-selected {
+      background-color: var(--color-white);
+      border-color: var(--color-espresso);
+      box-shadow: inset 0 0 0 1px var(--color-espresso);
+    }
+    .complaint-type-icon {
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-bg-alt);
+      color: var(--color-espresso);
+      border: 1px solid var(--color-border);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .complaint-type-card.is-selected .complaint-type-icon {
+      background-color: var(--color-espresso);
+      color: var(--color-ivory);
+      border-color: var(--color-espresso);
+    }
+    .complaint-type-title {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--color-espresso);
+      line-height: 1.2;
+      margin-bottom: 0.2rem;
+    }
+    .complaint-type-desc {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--color-text-muted);
+      line-height: 1.4;
+    }
+
+    /* Custom Visual Product Selector (Choose Product) */
+    .conditional-field-group {
+      transition: opacity var(--transition-fast);
+    }
+    .conditional-field-group.is-hidden {
+      display: none !important;
+    }
+    .product-selector-wrapper {
+      position: relative;
+    }
+    .product-selector-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.65rem 0.9rem;
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border-dark);
+      cursor: pointer;
+      text-align: left;
+      min-height: 60px;
+      transition: border-color var(--transition-fast), background-color var(--transition-fast);
+    }
+    .product-selector-trigger:hover,
+    .product-selector-trigger[aria-expanded="true"] {
+      background-color: var(--color-white);
+      border-color: var(--color-espresso);
+    }
+    .product-selector-trigger.is-invalid {
+      border-color: var(--color-burgundy) !important;
+      background-color: rgba(100, 45, 50, 0.03) !important;
+    }
+    .product-selector-current {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      min-width: 0;
+      flex: 1;
+    }
+    .product-selector-placeholder {
+      color: var(--color-text-light);
+      font-size: 0.88rem;
+    }
+    .product-thumb-mini {
+      width: 40px;
+      height: 50px;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid var(--color-border);
+      background-color: var(--color-bg-alt);
+      flex-shrink: 0;
+    }
+    .product-meta-lines {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .product-meta-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--color-espresso);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .product-meta-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-mocha);
+    }
+    .product-selector-chevron {
+      color: var(--color-espresso);
+      flex-shrink: 0;
+      transition: transform var(--transition-fast);
+    }
+    .product-selector-trigger[aria-expanded="true"] .product-selector-chevron {
+      transform: rotate(180deg);
+    }
+    .product-selector-dropdown {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      background-color: var(--color-white);
+      border: 1px solid var(--color-espresso);
+      box-shadow: var(--shadow-floating);
+      z-index: 40;
+      display: none;
+    }
+    .product-selector-dropdown.is-open {
+      display: block;
+    }
+    .product-selector-search-wrap {
+      padding: 0.65rem;
+      border-bottom: 1px solid var(--color-border);
+      background-color: var(--color-bg-alt);
+    }
+    .product-selector-search {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
       font-size: 0.84rem;
-      color: #1B5E20;
-      line-height: 1.55;
+      border: 1px solid var(--color-border-dark);
+      background-color: var(--color-white);
+      color: var(--color-espresso);
+      outline: none;
+    }
+    .product-selector-search:focus {
+      border-color: var(--color-espresso);
+    }
+    .product-selector-list {
+      max-height: 270px;
+      overflow-y: auto;
+    }
+    .product-selector-option {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 0.6rem 0.85rem;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--color-border-subtle);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color var(--transition-fast);
+    }
+    .product-selector-option:hover,
+    .product-selector-option.is-active {
+      background-color: var(--color-ivory);
+    }
+    .product-selector-option.is-active {
+      border-left: 3px solid var(--color-burgundy);
+    }
+    .product-selector-empty {
+      padding: 1.25rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--color-text-muted);
+    }
+
+    /* Complaint Category Option Cards */
+    .complaint-category-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+    }
+    .category-option-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.75rem 0.85rem;
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border-dark);
+      cursor: pointer;
+      text-align: left;
+      transition: all var(--transition-fast);
+    }
+    .category-option-card:hover {
+      background-color: var(--color-white);
+      border-color: var(--color-espresso);
+    }
+    .category-option-card.is-selected {
+      background-color: var(--color-white);
+      border-color: var(--color-burgundy);
+      box-shadow: inset 0 0 0 1px var(--color-burgundy);
+    }
+    .category-option-icon {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-bg-alt);
+      color: var(--color-espresso);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .category-option-card.is-selected .category-option-icon {
+      background-color: var(--color-burgundy);
+      color: var(--color-white);
+    }
+    .category-option-text {
+      min-width: 0;
+    }
+    .category-option-title {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--color-espresso);
+      line-height: 1.3;
+    }
+    .category-option-sub {
+      display: block;
+      font-size: 0.73rem;
+      color: var(--color-text-muted);
+      line-height: 1.35;
+      margin-top: 0.1rem;
+    }
+
+    /* Submit & Notifications */
+    .complaint-submit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 1.05rem 2rem;
+    }
+    .wa-submit-note {
+      font-size: 0.78rem;
+      color: var(--color-text-muted);
+      text-align: center;
+      margin-top: 0.75rem;
+      line-height: 1.5;
+    }
+    .alert-wa-error {
+      background-color: rgba(100, 45, 50, 0.06);
+      border: 1px solid var(--color-burgundy);
+      color: var(--color-burgundy);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.86rem;
+      line-height: 1.5;
     }
     .alert-wa-success {
-      background-color: #E8EFE9;
-      border: 1px solid #344638;
-      padding: 1.5rem;
-      margin-bottom: 2rem;
+      background-color: #EEF3EE;
+      border: 1px solid var(--color-forest);
+      padding: 1.4rem 1.5rem;
+      margin-bottom: 1.75rem;
+      color: var(--color-espresso);
     }
     .wa-success-header {
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.55rem;
       color: var(--color-forest);
-      font-size: 1.1rem;
+      font-size: 1rem;
+      font-weight: 700;
       margin-bottom: 0.5rem;
+    }
+    .wa-success-desc {
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: var(--color-espresso);
+      margin-bottom: 1rem;
     }
     .wa-success-actions {
       display: flex;
       gap: 0.75rem;
-      margin-top: 1rem;
       flex-wrap: wrap;
     }
 
@@ -212,26 +629,119 @@
       background-color: var(--color-bg-alt);
       border-top: 1px solid var(--color-border);
       border-bottom: 1px solid var(--color-border);
-      padding: 2.75rem 0;
-      margin: 4rem 0 2rem;
+      padding: clamp(2rem, 4vw, 2.75rem) clamp(1.5rem, 4vw, 2.5rem);
+      margin: clamp(2.5rem, 5vw, 4rem) 0;
     }
     .quick-cta-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 2rem;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+    }
+    .quick-cta-actions {
+      display: flex;
+      gap: 0.75rem;
       flex-wrap: wrap;
     }
 
-    /* Responsive */
-    @media (max-width: 920px) {
+    /* FAQ Accordions (Matches CALLENE Editorial Style) */
+    .faq-section {
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+    .faq-list {
+      max-width: 880px;
+      margin: 0 auto;
+      border-top: 1px solid var(--color-border);
+    }
+    .faq-accordion-item {
+      border-bottom: 1px solid var(--color-border);
+    }
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding: 1.35rem 0;
+      background: transparent;
+      border: none;
+      text-align: left;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--color-espresso);
+      cursor: pointer;
+      transition: color var(--transition-fast);
+    }
+    .faq-trigger:hover {
+      color: var(--color-burgundy);
+    }
+    .faq-trigger-icon {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 300;
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform var(--transition-fast);
+    }
+    .faq-accordion-item.is-open .faq-trigger-icon {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--color-text-muted);
+      transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, padding-bottom 0.3s ease;
+    }
+    .faq-accordion-item.is-open .faq-answer {
+      max-height: 360px;
+      opacity: 1;
+      padding-bottom: 1.35rem;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 960px) {
       .contact-layout {
-        grid-template-columns: 1fr;
-        gap: 3rem;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.25rem;
       }
       .quick-cta-inner {
         flex-direction: column;
         align-items: flex-start;
+      }
+    }
+    @media (max-width: 640px) {
+      .form-row-2col,
+      .complaint-type-grid,
+      .complaint-category-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .contact-form-panel,
+      .cs-feature-card {
+        padding: 1.35rem 1.15rem;
+      }
+      .contact-form-panel .btn,
+      .quick-cta-banner .btn {
+        white-space: normal;
+        max-width: 100%;
+      }
+      .quick-cta-banner {
+        padding: 1.75rem 1.15rem;
+      }
+      .quick-cta-actions,
+      .quick-cta-actions .btn,
+      .wa-success-actions .btn {
+        width: 100%;
+        justify-content: center;
+      }
+      .faq-trigger {
+        font-size: 1.08rem;
+        padding: 1.1rem 0;
       }
     }
   </style>
@@ -355,57 +865,52 @@
   <!-- ==========================================
        4. MAIN CONTACT CONTENT
        ========================================== -->
-  <main class="section-padding">
+  <main class="contact-main-section">
     <div class="container">
       <div class="contact-layout">
 
         <!-- Column 1: Customer Service Information & Social Media -->
-        <div class="contact-card-sidebar">
+        <aside class="contact-card-sidebar" aria-label="Informasi Layanan Pelanggan">
 
           <!-- CS Overview Card -->
           <div class="cs-feature-card">
             <div class="cs-badge-pill">
               <span class="cs-live-dot"></span>
-              <span>Layanan Pelanggan Aktif</span>
+              <span>Client Care Online</span>
             </div>
 
             <div class="contact-channel-row">
-              <div class="contact-icon-bubble">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <div class="contact-icon-bubble" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
               </div>
               <div class="contact-channel-content">
-                <h4>Informasi Customer Service</h4>
+                <h4>Customer Service</h4>
                 <p>
-                  <strong>Jam Operasional:</strong><br>
-                  Senin – Minggu: 09.00 – 21.00 WIB
+                  <strong>Operational Hours:</strong><br>
+                  Monday – Sunday, 09:00 – 21:00 WIB
                 </p>
                 <p>
-                  <strong>Waktu Respons Cepat:</strong><br>
-                  Rata-rata balasan dalam 5–15 menit selama jam operasional kerja.
-                </p>
-                <p style="font-size: 0.82rem; color: var(--color-taupe); margin-top: 0.35rem;">
-                  Layanan mencakup: Panduan ukuran & siluet, pelacakan pesanan, serta penukaran ukuran (garansi 7 hari).
+                  <strong>Response Time:</strong><br>
+                  Replies within 5–15 minutes during studio hours for sizing, order tracking, returns, and care assistance.
                 </p>
               </div>
             </div>
 
-            <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 1.5rem 0;">
+            <hr class="contact-divider">
 
             <!-- Email Channel -->
             <div class="contact-channel-row">
-              <div class="contact-icon-bubble">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <div class="contact-icon-bubble" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                   <polyline points="22,6 12,13 2,6"></polyline>
                 </svg>
               </div>
               <div class="contact-channel-content">
-                <h4>Email Kontak Resmi</h4>
-                <p>
-                  Pertanyaan pemesanan, konfirmasi, kerja sama, dan penukaran barang:
-                </p>
+                <h4>Official Email</h4>
+                <p>Order inquiries, after-sales care, and collaborations:</p>
                 <a href="mailto:naifacalista@gmail.com" class="contact-interactive-link" aria-label="Kirim email ke naifacalista@gmail.com">
                   <span>naifacalista@gmail.com</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -416,217 +921,329 @@
               </div>
             </div>
 
-            <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 1.5rem 0;">
+            <hr class="contact-divider">
 
             <!-- Social Media Channels -->
             <div class="contact-channel-row">
-              <div class="contact-icon-bubble">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <div class="contact-icon-bubble" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                   <circle cx="12" cy="12" r="10"></circle>
                   <line x1="2" y1="12" x2="22" y2="12"></line>
                   <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                 </svg>
               </div>
               <div class="contact-channel-content">
-                <h4>Social Media & Saluran Cepat</h4>
-                <p>
-                  Terhubung langsung dengan tim concierge kami melalui platform favorit Anda:
-                </p>
+                <h4>Direct Channels</h4>
+                <p>Reach our concierge directly via WhatsApp or Instagram:</p>
                 <div class="social-connect-strip">
-                  <!-- WhatsApp Official -->
                   <a href="https://wa.me/6289518179688" target="_blank" rel="noopener" class="social-btn-connect btn-wa" aria-label="Hubungi WhatsApp">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-.996-.046-.226-.072-.519-.176-.906-.341-1.637-.696-2.697-2.355-2.779-2.465-.082-.109-.666-.887-.666-1.691 0-.804.422-1.201.572-1.365.15-.164.327-.205.436-.205.109 0 .218.002.313.007.1.006.233-.038.364.278.136.327.464 1.132.505 1.214.041.082.068.177.014.286-.055.109-.082.177-.163.273-.082.095-.172.213-.245.286-.082.082-.168.172-.072.336.096.164.426.703.914 1.138.629.56 1.159.734 1.323.816.164.082.26.069.356-.041.096-.109.41-.478.519-.642.109-.164.218-.137.369-.082.15.055.954.45 1.118.532.164.082.273.123.313.191.041.069.041.396-.103.801z"/>
                     </svg>
-                    <span>WA: +62 895-1817-9688</span>
+                    <span>+62 895-1817-9688</span>
                   </a>
 
-                  <!-- Instagram Official -->
                   <a href="https://instagram.com/naifarahmaa_" target="_blank" rel="noopener" class="social-btn-connect btn-ig" aria-label="Kunjungi Instagram">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                       <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                     </svg>
-                    <span>IG: @naifarahmaa_</span>
+                    <span>@naifarahmaa_</span>
                   </a>
                 </div>
               </div>
             </div>
-
           </div>
 
           <!-- Studio Address Card -->
           <div class="cs-feature-card">
-            <span class="eyebrow eyebrow-burgundy">Flagship Studio & Atelier</span>
-            <h4 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--color-espresso);">
+            <span class="eyebrow eyebrow-burgundy" style="margin-bottom: 0.4rem;">Flagship Studio & Atelier</span>
+            <h4 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--color-espresso);">
               Studio CALLÉNE Jakarta
             </h4>
-            <p style="font-size: 0.88rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 0.75rem;">
+            <p style="font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 0.6rem;">
               Jl. Senopati No. 42, Kebayoran Baru<br>
               Jakarta Selatan, DKI Jakarta 12190
             </p>
-            <p style="font-size: 0.82rem; color: var(--color-mocha);">
-              Buka untuk kunjungan fitting dan konsultasi pribadi setiap hari pukul 10.00 – 21.00 WIB.
+            <p style="font-size: 0.82rem; color: var(--color-mocha); margin: 0;">
+              Open daily for private fitting & personal styling consultation: 10:00 – 21:00 WIB.
             </p>
           </div>
 
-        </div>
+          <!-- Client Care Promise Card -->
+          <div class="cs-feature-card" style="background-color: var(--color-bg-alt);">
+            <span class="eyebrow" style="margin-bottom: 0.35rem;">After-Sales Care</span>
+            <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-espresso); margin-bottom: 0.25rem;">
+              Our Client Care Promise
+            </h4>
+            <div class="care-promise-list">
+              <div class="care-promise-item">
+                <span class="care-promise-check">✓</span>
+                <span>7-day size exchange guarantee with intact tags and unworn condition.</span>
+              </div>
+              <div class="care-promise-item">
+                <span class="care-promise-check">✓</span>
+                <span>Dedicated quality inspection & prompt replacement for defective pieces.</span>
+              </div>
+              <div class="care-promise-item">
+                <span class="care-promise-check">✓</span>
+                <span>Direct one-on-one resolution through Official CALENNE WhatsApp.</span>
+              </div>
+            </div>
+          </div>
 
-        <!-- Column 2: Customer Contact Form with WhatsApp Integration -->
-        <div class="contact-form-panel">
-          <span class="eyebrow eyebrow-burgundy">Formulir Pesan Pelanggan</span>
-          <h2 style="font-family: var(--font-serif); font-size: clamp(1.8rem, 3vw, 2.4rem); color: var(--color-espresso); line-height: 1.2; margin-bottom: 0.75rem;">
-            Kirim Pertanyaan ke Concierge
+        </aside>
+
+        <!-- Column 2: Customer Complaint Form with Conditional Fields & WhatsApp Integration -->
+        <section class="contact-form-panel" aria-labelledby="complaintFormTitle">
+          <span class="eyebrow eyebrow-burgundy" style="margin-bottom: 0.45rem;">Customer Care & Complaint Desk</span>
+          <h2 id="complaintFormTitle" class="contact-form-heading">
+            Customer Complaint Form
           </h2>
-          <p style="font-size: 0.92rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem;">
-            Silakan lengkapi formulir di bawah ini. Sistem kami akan memvalidasi data Anda dan secara otomatis menghubungkan pesan Anda langsung ke WhatsApp Resmi CALLÉNE.
+          <p class="contact-form-intro">
+            Experiencing an issue with your garment or order service? Choose your complaint type below and complete the required details. Our team will assist you directly via WhatsApp.
           </p>
 
-          <!-- WhatsApp Link Feature Notice -->
+          <!-- WhatsApp Integration Notice -->
           <div class="wa-link-notice">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink: 0; margin-top: 2px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-.996-.046-.226-.072-.519-.176-.906-.341-1.637-.696-2.697-2.355-2.779-2.465-.082-.109-.666-.887-.666-1.691 0-.804.422-1.201.572-1.365.15-.164.327-.205.436-.205.109 0 .218.002.313.007.1.006.233-.038.364.278.136.327.464 1.132.505 1.214.041.082.068.177.014.286-.055.109-.082.177-.163.273-.082.095-.172.213-.245.286-.082.082-.168.172-.072.336.096.164.426.703.914 1.138.629.56 1.159.734 1.323.816.164.082.26.069.356-.041.096-.109.41-.478.519-.642.109-.164.218-.137.369-.082.15.055.954.45 1.118.532.164.082.273.123.313.191.041.069.041.396-.103.801z"/>
             </svg>
             <div>
-              <strong>Koneksi Langsung WhatsApp (+62 895-1817-9688)</strong><br>
-              Saat tombol submit ditekan, pesan Anda akan otomatis disalin dan diarahkan ke jendela chat WhatsApp resmi tanpa Anda perlu mengetik ulang.
+              <strong>Forwarded Directly to Official WhatsApp (+62 895-1817-9688)</strong><br>
+              When you click <em>Submit Complaint</em>, your complaint summary will be automatically formatted and opened in a new WhatsApp tab ready for you to send.
             </div>
           </div>
 
           <!-- Dynamic Feedback Container -->
-          <div id="contactFeedback"></div>
+          <div id="contactFeedback" aria-live="polite"></div>
 
-          <!-- The Form -->
+          <!-- Customer Complaint Form -->
           <form id="calleneContactForm" novalidate>
-            <!-- Name Input -->
-            <div class="form-group">
-              <label for="contactName" class="form-label">Nama Lengkap <span style="color: var(--color-burgundy);">*</span></label>
-              <input type="text" 
-                     id="contactName" 
-                     name="name" 
-                     class="form-control" 
-                     placeholder="Contoh: Clara Salsabila" 
-                     autocomplete="name" 
-                     required>
-              <div id="nameError" class="form-error-msg"></div>
+
+            <!-- Row 1: Full Name & Email Address -->
+            <div class="form-row-2col">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Full Name <span class="required-mark">*</span></label>
+                <input type="text"
+                       id="contactName"
+                       name="fullName"
+                       class="form-control"
+                       placeholder="e.g., Clara Salsabila"
+                       autocomplete="name"
+                       required>
+                <div id="nameError" class="form-error-msg"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address <span class="required-mark">*</span></label>
+                <input type="email"
+                       id="contactEmail"
+                       name="email"
+                       class="form-control"
+                       placeholder="e.g., name@domain.com"
+                       autocomplete="email"
+                       required>
+                <div id="emailError" class="form-error-msg"></div>
+              </div>
             </div>
 
-            <!-- Email Input -->
+            <!-- Row 2: Order Number -->
             <div class="form-group">
-              <label for="contactEmail" class="form-label">Alamat Email <span style="color: var(--color-burgundy);">*</span></label>
-              <input type="email" 
-                     id="contactEmail" 
-                     name="email" 
-                     class="form-control" 
-                     placeholder="Contoh: nama@gmail.com" 
-                     autocomplete="email" 
-                     required>
-              <div id="emailError" class="form-error-msg"></div>
+              <label for="contactOrderNumber" class="form-label">Order Number <span style="font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--color-text-muted);">(Optional)</span></label>
+              <input type="text"
+                     id="contactOrderNumber"
+                     name="orderNumber"
+                     class="form-control"
+                     placeholder="e.g., CAL-2026-1042 or leave blank if ordered via WhatsApp"
+                     autocomplete="off">
+              <div id="orderNumberError" class="form-error-msg"></div>
             </div>
 
-            <!-- Topic / Subject Dropdown -->
+            <!-- Row 3: Complaint Type (Conditional Switcher) -->
             <div class="form-group">
-              <label for="contactSubject" class="form-label">Topik Pertanyaan</label>
-              <select id="contactSubject" name="subject" class="form-control">
-                <option value="size">Konsultasi Ukuran & Proporsi Siluet</option>
-                <option value="order">Bantuan Status Pesanan & Pelacakan Resi</option>
-                <option value="exchange">Garansi & Prosedur Penukaran Ukuran (7 Hari)</option>
-                <option value="styling">Rekomendasi Padu Padan Busana</option>
-                <option value="other">Pertanyaan Umum Lainnya</option>
-              </select>
+              <span class="form-label">Complaint Type <span class="required-mark">*</span></span>
+              <input type="hidden" id="complaintTypeInput" name="complaintType" value="product">
+              <div class="complaint-type-grid" role="radiogroup" aria-label="Complaint Type">
+                <button type="button"
+                        class="complaint-type-card is-selected"
+                        data-complaint-type="product"
+                        role="radio"
+                        aria-checked="true">
+                  <span class="complaint-type-icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path>
+                    </svg>
+                  </span>
+                  <span>
+                    <span class="complaint-type-title">Product Complaint</span>
+                    <span class="complaint-type-desc">Damaged item, stitching defect, wrong size/item, or color difference.</span>
+                  </span>
+                </button>
+
+                <button type="button"
+                        class="complaint-type-card"
+                        data-complaint-type="service"
+                        role="radio"
+                        aria-checked="false">
+                  <span class="complaint-type-icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                  </span>
+                  <span>
+                    <span class="complaint-type-title">Service Complaint</span>
+                    <span class="complaint-type-desc">Refund, return, exchange request, delivery delay, or order issue.</span>
+                  </span>
+                </button>
+              </div>
+              <div id="complaintTypeError" class="form-error-msg"></div>
             </div>
 
-            <!-- Message Textarea -->
+            <!-- Row 4: Conditional Choose Product (Product Complaint Only) -->
+            <div id="productSelectorGroup" class="form-group conditional-field-group">
+              <label id="chooseProductLabel" class="form-label" for="productSelectorTrigger">
+                Choose Product <span class="required-mark">*</span>
+              </label>
+              <input type="hidden" id="selectedProductId" name="selectedProductId" value="">
+
+              <div id="productSelectorWrapper" class="product-selector-wrapper">
+                <button type="button"
+                        id="productSelectorTrigger"
+                        class="product-selector-trigger"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-labelledby="chooseProductLabel">
+                  <span id="productSelectorCurrent" class="product-selector-current">
+                    <span class="product-selector-placeholder">Select a product from CALENNE catalog...</span>
+                  </span>
+                  <svg class="product-selector-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </button>
+
+                <div id="productSelectorDropdown" class="product-selector-dropdown" role="listbox" aria-label="Catalog Products">
+                  <div class="product-selector-search-wrap">
+                    <input type="text"
+                           id="productSelectorSearch"
+                           class="product-selector-search"
+                           placeholder="Search product by name or category..."
+                           autocomplete="off"
+                           aria-label="Filter catalog products">
+                  </div>
+                  <div id="productSelectorList" class="product-selector-list">
+                    <!-- Populated dynamically from CALLENE_PRODUCTS -->
+                  </div>
+                </div>
+              </div>
+              <div id="productError" class="form-error-msg"></div>
+            </div>
+
+            <!-- Row 5: Conditional Complaint Category -->
+            <div id="complaintCategoryGroup" class="form-group">
+              <span id="complaintCategoryLabel" class="form-label">
+                Product Complaint Category <span class="required-mark">*</span>
+              </span>
+              <input type="hidden" id="complaintCategoryInput" name="complaintCategory" value="">
+              <div id="complaintCategoryGrid" class="complaint-category-grid" role="radiogroup" aria-labelledby="complaintCategoryLabel">
+                <!-- Populated dynamically based on Complaint Type -->
+              </div>
+              <div id="categoryError" class="form-error-msg"></div>
+            </div>
+
+            <!-- Row 6: Message -->
             <div class="form-group">
-              <label for="contactMessage" class="form-label">Pesan / Detail Pertanyaan <span style="color: var(--color-burgundy);">*</span></label>
-              <textarea id="contactMessage" 
-                        name="message" 
-                        class="form-control" 
-                        rows="5" 
-                        placeholder="Tuliskan pertanyaan Anda, ukuran tubuh yang ingin dikonsultasikan, atau nomor pesanan Anda di sini..." 
+              <label for="contactMessage" class="form-label">Message <span class="required-mark">*</span></label>
+              <textarea id="contactMessage"
+                        name="message"
+                        class="form-control"
+                        rows="5"
+                        placeholder="Describe the issue with your product (e.g., torn fabric, damaged stitching, incorrect size, or other concerns)."
                         required></textarea>
-              <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+              <div class="form-meta-footer">
                 <div id="messageError" class="form-error-msg"></div>
-                <div id="messageCharCount" class="form-char-count">0 karakter (min. 3)</div>
+                <div id="messageCharCount" class="form-char-count">0 characters (min. 3)</div>
               </div>
             </div>
 
             <!-- Submit Button -->
-            <button type="submit" id="contactSubmitBtn" class="btn btn-primary btn-block" style="padding: 1.15rem 2rem;">
-              <span>Kirim via WhatsApp Concierge (+62 895-1817-9688)</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 0.5rem;">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
+            <button type="submit" id="contactSubmitBtn" class="btn btn-primary btn-block complaint-submit-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-.996-.046-.226-.072-.519-.176-.906-.341-1.637-.696-2.697-2.355-2.779-2.465-.082-.109-.666-.887-.666-1.691 0-.804.422-1.201.572-1.365.15-.164.327-.205.436-.205.109 0 .218.002.313.007.1.006.233-.038.364.278.136.327.464 1.132.505 1.214.041.082.068.177.014.286-.055.109-.082.177-.163.273-.082.095-.172.213-.245.286-.082.082-.168.172-.072.336.096.164.426.703.914 1.138.629.56 1.159.734 1.323.816.164.082.26.069.356-.041.096-.109.41-.478.519-.642.109-.164.218-.137.369-.082.15.055.954.45 1.118.532.164.082.273.123.313.191.041.069.041.396-.103.801z"/>
               </svg>
+              <span>Submit Complaint</span>
             </button>
+            <p class="wa-submit-note">
+              Your complaint will be forwarded through CALENNE Official WhatsApp (+62 895-1817-9688).
+            </p>
           </form>
 
-        </div>
+        </section>
 
       </div>
 
       <!-- Quick Action Strip -->
-      <section class="quick-cta-banner">
+      <section class="quick-cta-banner" aria-label="Bantuan Langsung">
         <div class="quick-cta-inner">
-          <div>
-            <span class="eyebrow eyebrow-burgundy" style="margin-bottom: 0.25rem;">Direct Assistance</span>
-            <h3 style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-espresso); margin-bottom: 0.35rem;">
-              Ingin Berbicara Langsung Tanpa Mengisi Formulir?
+          <div style="max-width: 560px;">
+            <span class="eyebrow eyebrow-burgundy" style="margin-bottom: 0.3rem;">Direct Assistance</span>
+            <h3 style="font-family: var(--font-serif); font-size: clamp(1.45rem, 2.5vw, 1.85rem); color: var(--color-espresso); margin-bottom: 0.4rem;">
+              Need Immediate Styling or Order Help?
             </h3>
             <p style="color: var(--color-text-muted); font-size: 0.88rem; margin: 0;">
-              Hubungi concierge kami via WhatsApp, DM Instagram resmi, atau email sekarang juga.
+              Connect directly with our concierge via WhatsApp, official Instagram DM, or email anytime during operational hours.
             </p>
           </div>
 
-          <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
-            <a href="https://wa.me/6289518179688?text=Halo%20Concierge%20CALLÉNE%2C%20saya%20ingin%20berkonsultasi%20mengenai%20koleksi%20pakaian." 
-               target="_blank" 
-               rel="noopener" 
+          <div class="quick-cta-actions">
+            <a href="https://wa.me/6289518179688?text=Halo%20Concierge%20CALENNE%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pesanan%20atau%20koleksi%20pakaian."
+               target="_blank"
+               rel="noopener"
                class="btn btn-primary btn-sm"
-               style="background-color: #25D366; border-color: #25D366;">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+               style="background-color: var(--color-forest); border-color: var(--color-forest);">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 0.4rem;">
                 <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-.996-.046-.226-.072-.519-.176-.906-.341-1.637-.696-2.697-2.355-2.779-2.465-.082-.109-.666-.887-.666-1.691 0-.804.422-1.201.572-1.365.15-.164.327-.205.436-.205.109 0 .218.002.313.007.1.006.233-.038.364.278.136.327.464 1.132.505 1.214.041.082.068.177.014.286-.055.109-.082.177-.163.273-.082.095-.172.213-.245.286-.082.082-.168.172-.072.336.096.164.426.703.914 1.138.629.56 1.159.734 1.323.816.164.082.26.069.356-.041.096-.109.41-.478.519-.642.109-.164.218-.137.369-.082.15.055.954.45 1.118.532.164.082.273.123.313.191.041.069.041.396-.103.801z"/>
               </svg>
-              <span>Chat WhatsApp: +62 895-1817-9688</span>
+              <span>WhatsApp Concierge</span>
             </a>
 
-            <a href="https://instagram.com/naifarahmaa_" 
-               target="_blank" 
-               rel="noopener" 
+            <a href="https://instagram.com/naifarahmaa_"
+               target="_blank"
+               rel="noopener"
                class="btn btn-outline btn-sm">
-              <span>Instagram: @naifarahmaa_</span>
+              <span>Instagram @naifarahmaa_</span>
             </a>
 
-            <a href="mailto:naifacalista@gmail.com" 
+            <a href="mailto:naifacalista@gmail.com"
                class="btn btn-outline btn-sm">
-              <span>Email: naifacalista@gmail.com</span>
+              <span>Email Studio</span>
             </a>
           </div>
         </div>
       </section>
 
       <!-- FAQ Accordions -->
-      <section id="faq" class="faq-section" style="padding-top: 3rem;">
-        <div class="section-header text-center" style="margin-bottom: 2.5rem;">
-          <span class="eyebrow eyebrow-burgundy">Tanya Jawab</span>
-          <h2 class="heading-section">Frequently Asked Questions</h2>
-          <p class="lead-text">Informasi esensial terkait konsultasi ukuran, pengiriman, dan penukaran.</p>
+      <section id="faq" class="faq-section" aria-labelledby="faqSectionHeading">
+        <div class="section-header text-center" style="margin-bottom: 2.25rem;">
+          <span class="eyebrow eyebrow-burgundy">Frequently Asked Questions</span>
+          <h2 id="faqSectionHeading" class="heading-section">Client Care & Return Policies</h2>
+          <p class="lead-text">Essential details regarding sizing assistance, shipping privileges, returns, and garment care.</p>
         </div>
 
-        <div style="max-width: 860px; margin: 0 auto;">
+        <div class="faq-list">
           <div class="faq-accordion-item">
-            <button type="button" class="faq-trigger" onclick="this.parentElement.classList.toggle('is-open')" aria-expanded="false">
+            <button type="button" class="faq-trigger" onclick="const p=this.parentElement; p.classList.toggle('is-open'); this.setAttribute('aria-expanded', p.classList.contains('is-open'));" aria-expanded="false">
               <span>Bagaimana cara berkonsultasi mengenai ukuran pakaian sebelum memesan?</span>
               <span class="faq-trigger-icon">+</span>
             </button>
             <div class="faq-answer">
-              Anda dapat memanfaatkan tombol chat WhatsApp concierge kami di <strong>+62 895-1817-9688</strong>. Cukup informasikan tinggi badan, lingkar dada, dan siluet yang Anda inginkan (misal: pas di badan atau relaxed boyish), stylist kami akan memberikan rekomendasi ukuran terbaik.
+              Anda dapat memanfaatkan layanan WhatsApp concierge kami di <strong>+62 895-1817-9688</strong>. Cukup informasikan tinggi badan, lingkar dada, dan siluet yang Anda inginkan (misal: pas di badan atau relaxed boyish), stylist kami akan memberikan rekomendasi ukuran terbaik.
             </div>
           </div>
 
           <div class="faq-accordion-item">
-            <button type="button" class="faq-trigger" onclick="this.parentElement.classList.toggle('is-open')" aria-expanded="false">
+            <button type="button" class="faq-trigger" onclick="const p=this.parentElement; p.classList.toggle('is-open'); this.setAttribute('aria-expanded', p.classList.contains('is-open'));" aria-expanded="false">
               <span>Berapa nominal belanja untuk mendapatkan fasilitas Gratis Ongkir?</span>
               <span class="faq-trigger-icon">+</span>
             </button>
@@ -636,17 +1253,17 @@
           </div>
 
           <div class="faq-accordion-item">
-            <button type="button" class="faq-trigger" onclick="this.parentElement.classList.toggle('is-open')" aria-expanded="false">
-              <span>Apakah saya bisa menukar ukuran jika baju yang diterima kurang pas?</span>
+            <button type="button" class="faq-trigger" onclick="const p=this.parentElement; p.classList.toggle('is-open'); this.setAttribute('aria-expanded', p.classList.contains('is-open'));" aria-expanded="false">
+              <span>Apakah saya bisa menukar ukuran atau mengajukan komplain jika pesanan tidak sesuai?</span>
               <span class="faq-trigger-icon">+</span>
             </button>
             <div class="faq-answer">
-              Tentu. Kami memberikan garansi penukaran ukuran (size exchange) dalam waktu <strong>7 hari kalender</strong> sejak pesanan Anda terima. Pastikan tag label masih terpasang utuh, pakaian belum dicuci, dan kondisi barang masih dalam keadaan prima.
+              Tentu. Kami memberikan garansi penukaran ukuran (size exchange) dan penanganan keluhan produk dalam waktu <strong>7 hari kalender</strong> sejak pesanan diterima. Silakan gunakan <em>Customer Complaint Form</em> di atas atau pastikan tag label masih terpasang utuh dan pakaian belum dicuci.
             </div>
           </div>
 
           <div class="faq-accordion-item">
-            <button type="button" class="faq-trigger" onclick="this.parentElement.classList.toggle('is-open')" aria-expanded="false">
+            <button type="button" class="faq-trigger" onclick="const p=this.parentElement; p.classList.toggle('is-open'); this.setAttribute('aria-expanded', p.classList.contains('is-open'));" aria-expanded="false">
               <span>Bagaimana anjuran perawatan untuk koleksi poplin katun dan satin sutra CALLÉNE?</span>
               <span class="faq-trigger-icon">+</span>
             </button>
@@ -883,27 +1500,338 @@
   <script src="js/search.js"></script>
   <script src="js/main.js"></script>
 
-  <!-- Direct WhatsApp Form Validation & Redirection Script -->
+  <!-- Customer Complaint Form Controller & WhatsApp Integration -->
   <script>
-    (function() {
+    (function () {
       const form = document.getElementById('calleneContactForm');
       if (!form) return;
 
+      // Official CALENNE / CALLENE WhatsApp (international format without +, spaces, or hyphens)
+      const OFFICIAL_WA_NUMBER = '6289518179688';
+
+      const PRODUCT_CATEGORIES = [
+        {
+          value: 'Damaged / Torn Product',
+          label: 'Damaged / Torn Product',
+          sub: 'Produk sobek atau rusak',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>'
+        },
+        {
+          value: 'Defective Stitching',
+          label: 'Defective Stitching',
+          sub: 'Jahitan tidak rapi atau terlepas',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg>'
+        },
+        {
+          value: 'Wrong Size',
+          label: 'Wrong Size',
+          sub: 'Ukuran tidak sesuai',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 6H3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"></path><line x1="6" y1="6" x2="6" y2="11"></line><line x1="10" y1="6" x2="10" y2="9"></line><line x1="14" y1="6" x2="14" y2="11"></line><line x1="18" y1="6" x2="18" y2="9"></line></svg>'
+        },
+        {
+          value: 'Wrong Product',
+          label: 'Wrong Product',
+          sub: 'Produk tidak sesuai pesanan',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>'
+        },
+        {
+          value: 'Color Difference',
+          label: 'Color Difference',
+          sub: 'Warna berbeda dari foto',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="13.5" cy="6.5" r="0.5"></circle><circle cx="17.5" cy="10.5" r="0.5"></circle><circle cx="8.5" cy="7.5" r="0.5"></circle><circle cx="6.5" cy="12.5" r="0.5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>'
+        },
+        {
+          value: 'Product Quality Issue',
+          label: 'Product Quality Issue',
+          sub: 'Masalah kualitas produk',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>'
+        },
+        {
+          value: 'Other',
+          label: 'Other',
+          sub: 'Keluhan produk lainnya',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>'
+        }
+      ];
+
+      const SERVICE_CATEGORIES = [
+        {
+          value: 'Refund Request',
+          label: 'Refund Request',
+          sub: 'Permintaan pengembalian dana',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>'
+        },
+        {
+          value: 'Return Request',
+          label: 'Return Request',
+          sub: 'Pengembalian barang pesanan',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="9 14 4 9 9 4"></polyline><path d="M20 20v-7a4 4 0 0 0-4-4H4"></path></svg>'
+        },
+        {
+          value: 'Exchange Request',
+          label: 'Exchange Request',
+          sub: 'Penukaran ukuran atau item',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>'
+        },
+        {
+          value: 'Delivery Delay',
+          label: 'Delivery Delay',
+          sub: 'Keterlambatan pengiriman',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>'
+        },
+        {
+          value: 'Order Issue',
+          label: 'Order Issue',
+          sub: 'Kendala proses atau status pesanan',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>'
+        },
+        {
+          value: 'Other',
+          label: 'Other',
+          sub: 'Kendala layanan lainnya',
+          icon: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>'
+        }
+      ];
+
+      const MESSAGE_PLACEHOLDERS = {
+        product: 'Describe the issue with your product (e.g., torn fabric, damaged stitching, incorrect size, or other concerns).',
+        service: 'Please explain your service-related issue, such as refund, return, exchange, or delivery concerns.'
+      };
+
+      // DOM References
       const nameInput = document.getElementById('contactName');
       const emailInput = document.getElementById('contactEmail');
-      const subjectInput = document.getElementById('contactSubject');
+      const orderInput = document.getElementById('contactOrderNumber');
+      const complaintTypeInput = document.getElementById('complaintTypeInput');
+      const complaintTypeCards = document.querySelectorAll('.complaint-type-card');
+
+      const productGroup = document.getElementById('productSelectorGroup');
+      const selectedProductIdInput = document.getElementById('selectedProductId');
+      const productWrapper = document.getElementById('productSelectorWrapper');
+      const productTrigger = document.getElementById('productSelectorTrigger');
+      const productCurrent = document.getElementById('productSelectorCurrent');
+      const productDropdown = document.getElementById('productSelectorDropdown');
+      const productSearchInput = document.getElementById('productSelectorSearch');
+      const productListEl = document.getElementById('productSelectorList');
+
+      const categoryLabelEl = document.getElementById('complaintCategoryLabel');
+      const categoryInput = document.getElementById('complaintCategoryInput');
+      const categoryGrid = document.getElementById('complaintCategoryGrid');
+
       const messageInput = document.getElementById('contactMessage');
-      const nameError = document.getElementById('nameError');
-      const emailError = document.getElementById('emailError');
-      const messageError = document.getElementById('messageError');
       const charCount = document.getElementById('messageCharCount');
       const feedback = document.getElementById('contactFeedback');
 
-      // Real-time character counter
+      // Error Message Containers
+      const nameError = document.getElementById('nameError');
+      const emailError = document.getElementById('emailError');
+      const orderError = document.getElementById('orderNumberError');
+      const typeError = document.getElementById('complaintTypeError');
+      const productError = document.getElementById('productError');
+      const categoryError = document.getElementById('categoryError');
+      const messageError = document.getElementById('messageError');
+
+      let currentComplaintType = 'product';
+      let selectedProduct = null;
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getCatalogProducts() {
+        return (typeof CALLENE_PRODUCTS !== 'undefined' && Array.isArray(CALLENE_PRODUCTS))
+          ? CALLENE_PRODUCTS
+          : [];
+      }
+
+      // Render Product Options inside Dropdown from CALLENE_PRODUCTS
+      function renderProductOptions(filterQuery) {
+        if (!productListEl) return;
+        const catalog = getCatalogProducts();
+        const q = (filterQuery || '').trim().toLowerCase();
+
+        const filtered = q
+          ? catalog.filter(p =>
+              p.name.toLowerCase().includes(q) ||
+              (p.categoryLabel || '').toLowerCase().includes(q) ||
+              (p.category || '').toLowerCase().includes(q)
+            )
+          : catalog;
+
+        if (!filtered.length) {
+          productListEl.innerHTML = `<div class="product-selector-empty">No matching products found in catalog.</div>`;
+          return;
+        }
+
+        productListEl.innerHTML = filtered.map(p => {
+          const isSelected = selectedProduct && selectedProduct.id === p.id;
+          return `
+            <button type="button"
+                    class="product-selector-option ${isSelected ? 'is-active' : ''}"
+                    data-product-id="${escapeHtml(p.id)}"
+                    role="option"
+                    aria-selected="${isSelected ? 'true' : 'false'}">
+              <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" class="product-thumb-mini" loading="lazy">
+              <span class="product-meta-lines">
+                <span class="product-meta-name">${escapeHtml(p.name)}</span>
+                <span class="product-meta-cat">${escapeHtml(p.categoryLabel || p.category)}</span>
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        productListEl.querySelectorAll('.product-selector-option').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const pid = btn.getAttribute('data-product-id');
+            const chosen = catalog.find(item => item.id === pid);
+            if (!chosen) return;
+
+            selectedProduct = chosen;
+            if (selectedProductIdInput) selectedProductIdInput.value = chosen.id;
+
+            if (productCurrent) {
+              productCurrent.innerHTML = `
+                <img src="${escapeHtml(chosen.image)}" alt="${escapeHtml(chosen.name)}" class="product-thumb-mini">
+                <span class="product-meta-lines">
+                  <span class="product-meta-name">${escapeHtml(chosen.name)}</span>
+                  <span class="product-meta-cat">${escapeHtml(chosen.categoryLabel || chosen.category)}</span>
+                </span>
+              `;
+            }
+
+            if (productError) productError.textContent = '';
+            productTrigger?.classList.remove('is-invalid');
+            closeProductDropdown();
+            renderProductOptions(productSearchInput ? productSearchInput.value : '');
+          });
+        });
+      }
+
+      function openProductDropdown() {
+        if (!productDropdown || !productTrigger) return;
+        productDropdown.classList.add('is-open');
+        productTrigger.setAttribute('aria-expanded', 'true');
+        renderProductOptions(productSearchInput ? productSearchInput.value : '');
+        setTimeout(() => productSearchInput?.focus(), 40);
+      }
+
+      function closeProductDropdown() {
+        if (!productDropdown || !productTrigger) return;
+        productDropdown.classList.remove('is-open');
+        productTrigger.setAttribute('aria-expanded', 'false');
+      }
+
+      productTrigger?.addEventListener('click', () => {
+        const isOpen = productDropdown?.classList.contains('is-open');
+        if (isOpen) {
+          closeProductDropdown();
+        } else {
+          openProductDropdown();
+        }
+      });
+
+      productSearchInput?.addEventListener('input', (e) => {
+        renderProductOptions(e.target.value);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (productWrapper && !productWrapper.contains(e.target)) {
+          closeProductDropdown();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeProductDropdown();
+        }
+      });
+
+      // Render Conditional Complaint Categories
+      function renderCategories(type) {
+        if (!categoryGrid || !categoryInput) return;
+        const list = type === 'product' ? PRODUCT_CATEGORIES : SERVICE_CATEGORIES;
+        categoryInput.value = '';
+        if (categoryError) categoryError.textContent = '';
+
+        if (categoryLabelEl) {
+          categoryLabelEl.innerHTML = (type === 'product' ? 'Product Complaint Category' : 'Service Complaint Category') + ' <span class="required-mark">*</span>';
+        }
+
+        categoryGrid.innerHTML = list.map(cat => `
+          <button type="button"
+                  class="category-option-card"
+                  data-category-value="${escapeHtml(cat.value)}"
+                  role="radio"
+                  aria-checked="false">
+            <span class="category-option-icon" aria-hidden="true">${cat.icon}</span>
+            <span class="category-option-text">
+              <span class="category-option-title">${escapeHtml(cat.label)}</span>
+              <span class="category-option-sub">${escapeHtml(cat.sub)}</span>
+            </span>
+          </button>
+        `).join('');
+
+        categoryGrid.querySelectorAll('.category-option-card').forEach(card => {
+          card.addEventListener('click', () => {
+            categoryGrid.querySelectorAll('.category-option-card').forEach(c => {
+              c.classList.remove('is-selected');
+              c.setAttribute('aria-checked', 'false');
+            });
+            card.classList.add('is-selected');
+            card.setAttribute('aria-checked', 'true');
+            categoryInput.value = card.getAttribute('data-category-value') || '';
+            if (categoryError) categoryError.textContent = '';
+          });
+        });
+      }
+
+      // Switch Complaint Type (Product vs Service)
+      function setComplaintType(type) {
+        currentComplaintType = type === 'service' ? 'service' : 'product';
+        if (complaintTypeInput) complaintTypeInput.value = currentComplaintType;
+        if (typeError) typeError.textContent = '';
+
+        complaintTypeCards.forEach(card => {
+          const isMatch = card.getAttribute('data-complaint-type') === currentComplaintType;
+          card.classList.toggle('is-selected', isMatch);
+          card.setAttribute('aria-checked', isMatch ? 'true' : 'false');
+        });
+
+        if (currentComplaintType === 'product') {
+          productGroup?.classList.remove('is-hidden');
+        } else {
+          productGroup?.classList.add('is-hidden');
+          closeProductDropdown();
+          if (productError) productError.textContent = '';
+          productTrigger?.classList.remove('is-invalid');
+        }
+
+        if (messageInput) {
+          messageInput.placeholder = MESSAGE_PLACEHOLDERS[currentComplaintType];
+        }
+
+        renderCategories(currentComplaintType);
+      }
+
+      complaintTypeCards.forEach(card => {
+        card.addEventListener('click', () => {
+          const type = card.getAttribute('data-complaint-type');
+          if (type && type !== currentComplaintType) {
+            setComplaintType(type);
+          }
+        });
+      });
+
+      // Live Field Clear & Character Counter
       messageInput?.addEventListener('input', () => {
         const len = messageInput.value.length;
         if (charCount) {
-          charCount.textContent = `${len} karakter (min. 3)`;
+          charCount.textContent = `${len} characters (min. 3)`;
           charCount.style.color = len >= 3 ? 'var(--color-forest)' : 'var(--color-text-light)';
         }
         if (len >= 3 && messageError) {
@@ -912,7 +1840,6 @@
         }
       });
 
-      // Clear name error on typing
       nameInput?.addEventListener('input', () => {
         if (nameInput.value.trim().length >= 2 && nameError) {
           nameError.textContent = '';
@@ -920,7 +1847,6 @@
         }
       });
 
-      // Clear email error on typing
       emailInput?.addEventListener('input', () => {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (emailRegex.test(emailInput.value.trim()) && emailError) {
@@ -929,40 +1855,100 @@
         }
       });
 
-      // Synchronous Submit & Direct WhatsApp Redirection
-      form.addEventListener('submit', function(e) {
+      orderInput?.addEventListener('input', () => {
+        if (orderError) {
+          orderError.textContent = '';
+          orderInput.classList.remove('is-invalid');
+        }
+      });
+
+      // Initialize Conditional State & Product Dropdown
+      renderProductOptions('');
+      setComplaintType('product');
+
+      // Form Validation & Direct WhatsApp Integration
+      form.addEventListener('submit', function (e) {
         e.preventDefault();
 
         let isValid = true;
+        let firstInvalidEl = null;
 
-        // 1. Validasi Nama (minimal 2 karakter)
+        function markFirstInvalid(el) {
+          if (!firstInvalidEl && el) firstInvalidEl = el;
+        }
+
+        // 1. Validate Full Name
         const nameVal = nameInput ? nameInput.value.trim() : '';
         if (!nameVal || nameVal.length < 2) {
-          if (nameError) nameError.textContent = 'Silakan masukkan nama lengkap (minimal 2 karakter).';
+          if (nameError) nameError.textContent = 'Please enter your full name (at least 2 characters).';
           nameInput?.classList.add('is-invalid');
+          markFirstInvalid(nameInput);
           isValid = false;
         } else {
           if (nameError) nameError.textContent = '';
           nameInput?.classList.remove('is-invalid');
         }
 
-        // 2. Validasi Email
+        // 2. Validate Email Address
         const emailVal = emailInput ? emailInput.value.trim() : '';
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailVal || !emailRegex.test(emailVal)) {
-          if (emailError) emailError.textContent = 'Format email tidak valid (contoh: nama@domain.com).';
+          if (emailError) emailError.textContent = 'Please enter a valid email address (e.g., name@domain.com).';
           emailInput?.classList.add('is-invalid');
+          markFirstInvalid(emailInput);
           isValid = false;
         } else {
           if (emailError) emailError.textContent = '';
           emailInput?.classList.remove('is-invalid');
         }
 
-        // 3. Validasi Pesan (minimal 3 karakter)
+        // 3. Order Number (Optional — accepts any order ID or WhatsApp reference)
+        const orderRaw = orderInput ? orderInput.value.trim() : '';
+        const orderVal = orderRaw || 'Not provided (Ordered via WhatsApp)';
+        if (orderError) orderError.textContent = '';
+        orderInput?.classList.remove('is-invalid');
+
+        // 4. Validate Complaint Type
+        if (currentComplaintType !== 'product' && currentComplaintType !== 'service') {
+          if (typeError) typeError.textContent = 'Please select a complaint type.';
+          isValid = false;
+        } else if (typeError) {
+          typeError.textContent = '';
+        }
+
+        // 5. Validate Choose Product (Product Complaint Only)
+        if (currentComplaintType === 'product') {
+          if (!selectedProduct || !selectedProductIdInput?.value) {
+            if (productError) productError.textContent = 'Please select the product related to your complaint.';
+            productTrigger?.classList.add('is-invalid');
+            markFirstInvalid(productTrigger);
+            isValid = false;
+          } else {
+            if (productError) productError.textContent = '';
+            productTrigger?.classList.remove('is-invalid');
+          }
+        }
+
+        // 6. Validate Complaint Category
+        const selectedCategory = categoryInput ? categoryInput.value.trim() : '';
+        if (!selectedCategory) {
+          if (categoryError) {
+            categoryError.textContent = currentComplaintType === 'product'
+              ? 'Please select a product complaint category.'
+              : 'Please select a service complaint category.';
+          }
+          markFirstInvalid(categoryGrid);
+          isValid = false;
+        } else if (categoryError) {
+          categoryError.textContent = '';
+        }
+
+        // 7. Validate Message (at least 3 characters)
         const messageVal = messageInput ? messageInput.value.trim() : '';
         if (!messageVal || messageVal.length < 3) {
-          if (messageError) messageError.textContent = 'Pesan tidak boleh kosong (minimal 3 karakter).';
+          if (messageError) messageError.textContent = 'Please describe your issue in detail (at least 3 characters).';
           messageInput?.classList.add('is-invalid');
+          markFirstInvalid(messageInput);
           isValid = false;
         } else {
           if (messageError) messageError.textContent = '';
@@ -972,76 +1958,111 @@
         if (!isValid) {
           if (feedback) {
             feedback.innerHTML = `
-              <div style="background-color: #FDEDEC; border: 1px solid #E6B0AA; color: #78281F; padding: 1rem 1.25rem; margin-bottom: 1.5rem; border-radius: 4px; display: flex; align-items: center; gap: 0.75rem;">
-                <span style="font-size: 1.3rem;">⚠️</span>
-                <div style="font-size: 0.88rem; line-height: 1.5;">
-                  <strong>Formulir belum lengkap:</strong> Mohon isi Nama, Email yang valid, dan Pesan sebelum menghubungkan ke WhatsApp.
+              <div class="alert-wa-error" role="alert">
+                <div>
+                  <strong>Incomplete Complaint Details:</strong> Please complete all required fields marked with <span class="required-mark">*</span> before proceeding to WhatsApp.
                 </div>
               </div>
             `;
             feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
           }
-          const firstInvalid = form.querySelector('.is-invalid');
-          firstInvalid?.focus();
+          if (firstInvalidEl && typeof firstInvalidEl.focus === 'function') {
+            firstInvalidEl.focus();
+          } else {
+            firstInvalidEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
           return;
         }
 
-        // ==========================================
-        // Direct ke WhatsApp: +6289518179688
-        // ==========================================
-        const targetWA = "6289518179688";
-        const subjectVal = subjectInput ? subjectInput.options[subjectInput.selectedIndex].text : "Pertanyaan Konsultasi";
+        // Build Conditional WhatsApp Message
+        const complaintTypeLabel = currentComplaintType === 'product'
+          ? 'Product Complaint'
+          : 'Service Complaint';
 
-        const textMessage = 
-`Halo Concierge CALLÉNE, saya ingin berkonsultasi:
+        const messageLines = [
+          'CUSTOMER COMPLAINT — CALENNE',
+          '',
+          `Full Name: ${nameVal}`,
+          `Email Address: ${emailVal}`,
+          `Order Number: ${orderVal}`,
+          `Complaint Type: ${complaintTypeLabel}`
+        ];
 
-• Nama: ${nameVal}
-• Email: ${emailVal}
-• Topik: ${subjectVal}
-
-Pesan:
-"${messageVal}"
-
-(Pesan ini dikirim via Formulir Kontak Resmi Website CALLÉNE)`;
-
-        const waUrl = `https://api.whatsapp.com/send?phone=${targetWA}&text=${encodeURIComponent(textMessage)}`;
-
-        // Tampilkan notifikasi visual & status tombol
-        const submitBtn = form.querySelector("button[type='submit']");
-        if (submitBtn) {
-          submitBtn.innerHTML = `<span>Menghubungkan ke WhatsApp...</span>`;
+        if (currentComplaintType === 'product') {
+          const prodLabel = selectedProduct
+            ? `${selectedProduct.name} (${selectedProduct.categoryLabel || selectedProduct.category})`
+            : '';
+          messageLines.push(`Selected Product: ${prodLabel}`);
+          messageLines.push(`Product Category: ${selectedCategory}`);
+        } else {
+          messageLines.push(`Service Category: ${selectedCategory}`);
         }
 
-        if (feedback) {
-          feedback.innerHTML = `
-            <div class="alert-wa-success" role="alert" style="background-color: #E8F5E9; border: 2px solid #25D366; padding: 1.5rem; margin-bottom: 1.5rem; color: #1B5E20; border-radius: 6px; text-align: center;">
-              <div class="wa-success-header" style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 700; font-size: 1.15rem; margin-bottom: 0.5rem; color: #1B5E20;">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="color: #25D366;">
-                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-.996-.046-.226-.072-.519-.176-.906-.341-1.637-.696-2.697-2.355-2.779-2.465-.082-.109-.666-.887-.666-1.691 0-.804.422-1.201.572-1.365.15-.164.327-.205.436-.205.109 0 .218.002.313.007.1.006.233-.038.364.278.136.327.464 1.132.505 1.214.041.082.068.177.014.286-.055.109-.082.177-.163.273-.082.095-.172.213-.245.286-.082.082-.168.172-.072.336.096.164.426.703.914 1.138.629.56 1.159.734 1.323.816.164.082.26.069.356-.041.096-.109.41-.478.519-.642.109-.164.218-.137.369-.082.15.055.954.45 1.118.532.164.082.273.123.313.191.041.069.041.396-.103.801z"/>
-                </svg>
-                <span>TERHUBUNG KE WHATSAPP (+62 895-1817-9688)</span>
-              </div>
-              <p style="font-size: 0.92rem; line-height: 1.6; margin: 0 0 1rem 0; color: #2E7D32;">
-                Terima kasih, <strong>${nameVal}</strong>. Pesan Anda sedang dialihkan langsung ke WhatsApp Resmi CALLÉNE.
-              </p>
-              <div style="display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background-color: #25D366; border-color: #25D366; color: #FFFFFF; font-weight: 700; padding: 0.85rem 1.75rem;">
-                  Klik di Sini Jika WhatsApp Tidak Terbuka Otomatis &rarr;
-                </a>
-              </div>
-            </div>
-          `;
-          feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
+        messageLines.push('');
+        messageLines.push('Message:');
+        messageLines.push(messageVal);
 
-        // Direct Redirection Sinkron (Anti Pop-up Blocker & Support file://)
+        const waMessage = messageLines.join('\n');
+        const waUrl = `https://wa.me/${OFFICIAL_WA_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+
+        // Open WhatsApp in a new tab/window so current page remains open
+        let openedWindow = null;
         try {
-          const win = window.open(waUrl, '_blank');
-          if (!win || win.closed || typeof win.closed === 'undefined') {
+          openedWindow = window.open(waUrl, '_blank');
+          if (openedWindow) {
+            openedWindow.opener = null;
+          } else {
             window.location.href = waUrl;
           }
         } catch (err) {
           window.location.href = waUrl;
+        }
+
+        // Inform customer that the message is prepared and they must click Send in WhatsApp
+        if (feedback) {
+          feedback.innerHTML = `
+            <div class="alert-wa-success" role="alert">
+              <div class="wa-success-header">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-.996-.046-.226-.072-.519-.176-.906-.341-1.637-.696-2.697-2.355-2.779-2.465-.082-.109-.666-.887-.666-1.691 0-.804.422-1.201.572-1.365.15-.164.327-.205.436-.205.109 0 .218.002.313.007.1.006.233-.038.364.278.136.327.464 1.132.505 1.214.041.082.068.177.014.286-.055.109-.082.177-.163.273-.082.095-.172.213-.245.286-.082.082-.168.172-.072.336.096.164.426.703.914 1.138.629.56 1.159.734 1.323.816.164.082.26.069.356-.041.096-.109.41-.478.519-.642.109-.164.218-.137.369-.082.15.055.954.45 1.118.532.164.082.273.123.313.191.041.069.041.396-.103.801z"/>
+                </svg>
+                <span>Complaint Message Prepared — Please Send in WhatsApp</span>
+              </div>
+              <p class="wa-success-desc">
+                Thank you, <strong>${escapeHtml(nameVal)}</strong>. Your <strong>${escapeHtml(complaintTypeLabel)}</strong> message has been prepared and WhatsApp (+62 895-1817-9688) has been opened in a new tab.<br>
+                <strong>Important:</strong> Your complaint is <strong>not yet received</strong> until you press the <strong>Send</strong> button inside WhatsApp.
+              </p>
+              <div class="wa-success-actions">
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="background-color: var(--color-forest); border-color: var(--color-forest);">
+                  Open WhatsApp with Message &rarr;
+                </a>
+                <button type="button" id="copyComplaintMsgBtn" class="btn btn-outline btn-sm">
+                  Copy Complaint Text
+                </button>
+              </div>
+            </div>
+          `;
+          feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+          document.getElementById('copyComplaintMsgBtn')?.addEventListener('click', () => {
+            if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+              navigator.clipboard.writeText(waMessage).then(() => {
+                if (window.calleneCart) {
+                  window.calleneCart.showToast('Complaint message copied to clipboard.');
+                }
+              });
+            }
+          });
+        }
+
+        if (window.calleneCart) {
+          window.calleneCart.showToast('Complaint prepared! Press Send in WhatsApp to complete submission.');
+        }
+
+        // If popup blocker prevented opening the tab, notify cleanly while keeping fallback link visible
+        if (!openedWindow) {
+          const fallbackLink = feedback?.querySelector('a');
+          fallbackLink?.focus();
         }
       });
     })();
