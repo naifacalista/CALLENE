@@ -164,6 +164,16 @@
     padding: 3rem 1.5rem;
   }
 
+  .campaign-video-banner {
+    aspect-ratio: auto;
+    min-height: 440px;
+    max-height: none;
+  }
+
+  .campaign-video-actions .btn {
+    width: 100%;
+  }
+
   .collections-grid {
     grid-template-columns: 1fr;
     max-width: 500px;

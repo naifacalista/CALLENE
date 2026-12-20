@@ -12,9 +12,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Core & Component Styles -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/style.css?v=3.7">
+  <link rel="stylesheet" href="css/components.css?v=3.7">
+  <link rel="stylesheet" href="css/responsive.css?v=3.7">
 </head>
 <body>
 
@@ -240,32 +240,35 @@
     </section>
 
     <!-- ==========================================
-         6. EDITORIAL CAMPAIGN SECTION
+         6. EDITORIAL CAMPAIGN SECTION — FULL VIDEO BANNER
          ========================================== -->
-    <section class="editorial-campaign" aria-labelledby="campaignTitle">
-      <div class="campaign-split-grid">
-        <div class="campaign-visual">
-          <img src="images/Camille-Turtleneck-Top.jpg" 
-               alt="CALLÉNE Editorial Campaign - Les Silhouettes" 
-               loading="lazy">
-        </div>
+    <section class="editorial-campaign campaign-video-banner" aria-labelledby="campaignTitle">
+      <video class="campaign-video-bg"
+             autoplay
+             muted
+             loop
+             playsinline
+             preload="metadata"
+             poster="images/Camille-Turtleneck-Top.jpg">
+        <source src="videos/muse-video.mp4" type="video/mp4">
+      </video>
 
-        <div class="campaign-body">
-          <span class="campaign-vol">Vol. IV — Les Silhouettes</span>
-          <h2 id="campaignTitle" class="campaign-title">
-            Kemewahan Sederhana yang Bernyawa.
-          </h2>
+      <div class="campaign-video-overlay">
+        <div class="container">
+          <div class="campaign-video-content">
+            <span class="campaign-vol">Vol. IV — Les Silhouettes</span>
+            <h2 id="campaignTitle" class="campaign-title">
+              Kemewahan Sederhana yang Bernyawa.
+            </h2>
 
-          <blockquote class="campaign-quote">
-            "Kami percaya elegansi sejati tidak pernah berteriak. Ia terpancar dari potongan jahitan yang tenang, kain yang sejuk berhembus, dan rasa percaya diri seorang perempuan."
-          </blockquote>
+            <blockquote class="campaign-quote">
+              "Kami percaya elegansi sejati tidak pernah berteriak. Ia terpancar dari potongan jahitan yang tenang, kain yang sejuk berhembus, dan rasa percaya diri seorang perempuan."
+            </blockquote>
 
-          <p class="campaign-text">
-            Koleksi terbaru CALLÉNE dirancang untuk menemani ritme dinamis perempuan muda Indonesia—dari ruang kuliah, kafe sore bersama sahabat, hingga makan malam istimewa. Diproduksi secara etis dengan standar bahan pilihan yang tahan lama.
-          </p>
-
-          <div>
-            <a href="about.html" class="btn btn-primary">Baca Kisah Kampanye</a>
+            <div class="campaign-video-actions">
+              <a href="about.html" class="btn btn-outline-white">Baca Kisah Kampanye</a>
+              <a href="collection.html" class="btn btn-outline-white">Explore Lookbook</a>
+            </div>
           </div>
         </div>
       </div>
