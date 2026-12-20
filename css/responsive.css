@@ -110,8 +110,8 @@
 
   .collection-spread-header,
   .collection-spread-header.is-reverse {
-    grid-template-columns: 1fr 1fr;
-    gap: 2.5rem;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 2rem;
   }
 }
 
@@ -221,8 +221,12 @@
   /* Collection Spreads */
   .collection-spread-header,
   .collection-spread-header.is-reverse {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .col-spread-visual {
+    position: static;
   }
 
   .collection-spread-header.is-reverse .col-spread-visual {
@@ -237,10 +241,12 @@
     height: 420px;
   }
 
-  .col-floating-secondary {
-    right: 10px;
-    bottom: -15px;
-    width: 140px;
+  .col-floating-secondary,
+  .collection-spread-header.is-reverse .col-floating-secondary {
+    left: auto;
+    right: 12px;
+    bottom: -12px;
+    width: 135px;
   }
 }
 
