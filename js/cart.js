@@ -110,6 +110,18 @@ class CalleneCart {
     if (this.checkoutBtn) {
       this.checkoutBtn.addEventListener("click", () => this.processCheckout());
     }
+
+    // Sync across browser Back navigation (bfcache) and other tabs
+    window.addEventListener("pageshow", () => {
+      this.items = this.loadCart();
+      this.updateUI();
+    });
+    window.addEventListener("storage", (e) => {
+      if (e.key === CART_STORAGE_KEY) {
+        this.items = this.loadCart();
+        this.updateUI();
+      }
+    });
   }
 
   isDrawerOpen() {
@@ -117,6 +129,8 @@ class CalleneCart {
   }
 
   openDrawer() {
+    this.items = this.loadCart();
+    this.updateUI();
     if (this.drawer && this.backdrop) {
       this.drawer.classList.add("is-open");
       this.backdrop.classList.add("is-open");

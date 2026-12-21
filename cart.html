@@ -1109,6 +1109,10 @@
         // Sync with global window.calleneCart if present
         if (window.calleneCart) {
           window.calleneCart.items = items;
+          if (!items || items.length === 0) {
+            window.calleneCart.discount = 0;
+            window.calleneCart.promoCode = "";
+          }
           window.calleneCart.updateUI();
         }
         updateHeaderBadges(items);
@@ -1556,8 +1560,20 @@ ${notesVal ? `• Catatan Pesanan: ${notesVal}\n` : ""}
               </a>
             </div>
           `;
-          feedbackEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
         }
+
+        // Kosongkan keranjang setelah pesanan diproses ke WhatsApp
+        activeDiscountRate = 0;
+        activeDiscountAmount = 0;
+        activePromoCode = "";
+        if (promoInput) promoInput.value = "";
+        if (promoFeedback) {
+          promoFeedback.textContent = "";
+          promoFeedback.className = "promo-msg-feedback";
+        }
+        saveCartItems([]);
+        renderCart();
+        feedbackEl?.scrollIntoView({ behavior: "smooth", block: "nearest" });
 
         // Direct Redirection Sinkron (Anti Pop-up Blocker & Instant user gesture)
         try {
@@ -1657,6 +1673,16 @@ ${notesVal ? `• Catatan Pesanan: ${notesVal}\n` : ""}
         restoreCustomerInfo();
         renderCart();
         renderRecommended();
+      });
+
+      // Sinkronkan ulang saat kembali dari WhatsApp / tab lain (bfcache & storage sync)
+      window.addEventListener("pageshow", () => {
+        renderCart();
+      });
+      window.addEventListener("storage", (e) => {
+        if (e.key === STORAGE_KEY) {
+          renderCart();
+        }
       });
     })();
   </script>
