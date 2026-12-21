@@ -542,13 +542,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 18,
     image: "images/Elara-Square-Neck-Top.jpg",
     hoverImage: "",
-    description: "A refined square-neck top with clean structured seams and a gently fitted silhouette. Designed for effortless everyday layering or wearing solo from morning meetings to dinner.",
+    description: "Atasan berkerah kotak (square neck) berpotongan rapi dengan jahitan terstruktur yang pas mengikuti siluet tubuh. Nyaman dipakai langsung maupun dipadukan dengan luaran untuk agenda kerja hingga makan malam.",
     details: [
-      "Material: Breathable Cotton-Modal Knit Blend",
-      "Clean square neckline that frames the collarbone",
-      "Double-lined front bodice for opaque comfort",
-      "Smooth stretch fit that moves naturally with you",
-      "Care: Gentle machine wash cold, lay flat to dry"
+      "Material: Rajut Katun-Modal bernapas tinggi",
+      "Garis leher kotak rapi yang mempertegas tulang selangka",
+      "Lapisan ganda di bagian dada agar tidak menerawang",
+      "Bahan lentur lembut yang mengikuti gerak tubuh secara alami",
+      "Perawatan: Cuci lembut air dingin, keringkan secara mendatar"
     ]
   },
   {
@@ -573,13 +573,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 24,
     image: "images/Clara-Sleeveless-Top.jpg",
     hoverImage: "",
-    description: "A minimalist sleeveless top cut from breathable woven cotton-blend fabric. Its clean neckline and relaxed drape pair easily with tailored trousers, skirts, or denim.",
+    description: "Atasan tanpa lengan minimalis berbahan katun campuran tenun yang sejuk dan ringan. Potongan leher bersih dengan jatuh kain rileks sehingga mudah dipadukan dengan celana tailoring, rok, maupun denim.",
     details: [
-      "Material: Lightweight Woven Cotton-Linen Blend",
-      "Clean crew neckline with subtle shoulder coverage",
-      "Keyhole button closure at the back neck",
-      "Soft curved hem ideal for tucking in or wearing loose",
-      "Care: Hand wash or gentle cold cycle"
+      "Material: Campuran Katun-Linen tenun yang ringan dan sejuk",
+      "Kerah bulat bersih dengan potongan bahu proporsional",
+      "Bukaan kancing kecil (keyhole) di bagian belakang leher",
+      "Keliman bawah melengkung rapi, cocok dimasukkan atau dibiarkan lepas",
+      "Perawatan: Cuci tangan atau putaran lembut dengan air dingin"
     ]
   },
   {
@@ -604,13 +604,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 33,
     image: "images/Audrey-Striped-Shirt.jpg",
     hoverImage: "",
-    description: "A timeless striped button-down shirt featuring a crisp collar and slightly relaxed fit. Crafted from lightweight poplin for breathable all-day comfort and polished styling.",
+    description: "Kemeja motif garis klasik berkancing depan dengan kerah tegas dan potongan sedikit longgar. Terbuat dari katun poplin ringan yang sejuk seharian untuk tampilan rapi maupun kasual.",
     details: [
-      "Material: 100% Yarn-Dyed Cotton Poplin",
-      "Classic pointed collar with neat concealed placket",
-      "Relaxed dropped-shoulder silhouette",
-      "Adjustable buttoned cuffs for rolled-sleeve styling",
-      "Care: Machine wash cold, warm steam iron"
+      "Material: 100% Katun Poplin tenun benang warna (yarn-dyed)",
+      "Kerah runcing klasik dengan plaket kancing tersembunyi yang rapi",
+      "Siluet bahu rileks (dropped-shoulder) yang nyaman bergerak",
+      "Manset berkancing yang mudah dilipat untuk gaya santai",
+      "Perawatan: Cuci mesin air dingin, setrika uap suhu hangat"
     ]
   },
   {
@@ -635,13 +635,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 21,
     image: "images/Bianca-Wrap-Blouse.jpg",
     hoverImage: "",
-    description: "An elegant wrap blouse with a flattering V-neckline and adjustable waist tie. Soft flowing sleeves create a feminine silhouette suited for workdays and weekend brunches.",
+    description: "Blus model lilit (wrap) elegan dengan garis leher V yang proporsional dan tali ikat pinggang yang dapat disesuaikan. Lengan jatuhnya yang lembut menghadirkan siluet feminin untuk hari kerja maupun acara santai akhir pekan.",
     details: [
-      "Material: Soft Textured Viscose Crepe",
-      "True wrap closure with internal anchor button",
-      "Long slender waist ties for custom fit",
-      "Fluid drape that stays comfortable in warm weather",
-      "Care: Gentle wash cold, hang to dry"
+      "Material: Viscose Crepe bertekstur halus dan jatuh lembut",
+      "Desain lilit asli dilengkapi kancing pengait tersembunyi di bagian dalam",
+      "Tali pinggang ramping panjang untuk menyesuaikan bentuk tubuh",
+      "Kain terasa sejuk dan ringan untuk iklim hangat",
+      "Perawatan: Cuci lembut air dingin, gantung hingga kering"
     ]
   },
 
@@ -670,13 +670,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 17,
     image: "images/Louise-Tailored-Shorts.jpg",
     hoverImage: "",
-    description: "High-waisted tailored shorts with subtle front pleats and a clean A-line leg opening. Thoughtfully proportioned for warm weather while keeping a sharp, refined look.",
+    description: "Celana pendek tailored berpinggang tinggi (high-waisted) dengan lipitan depan halus dan potongan bukaan kaki A-line yang rapi. Dirancang proporsional agar tetap sejuk di cuaca hangat sekaligus terlihat berkelas.",
     details: [
-      "Material: Structured Cotton-Twill Blend",
-      "High-rise waistband with discreet side pockets",
-      "Double front pleats for relaxed thigh comfort",
-      "Concealed zip and hook-and-bar closure",
-      "Care: Machine wash cold, iron on medium heat"
+      "Material: Campuran Katun-Twill berstruktur rapi",
+      "Pinggang tinggi dilengkapi saku samping fungsional",
+      "Lipitan ganda di bagian depan untuk keleluasaan area paha",
+      "Ritsleting tersembunyi dan pengait logam di bagian depan",
+      "Perawatan: Cuci mesin air dingin, setrika suhu sedang"
     ]
   },
   {
@@ -701,13 +701,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 44,
     image: "images/Stella-Wide-Leg-Jeans.jpg",
     hoverImage: "",
-    description: "Relaxed wide-leg denim jeans with a flattering high rise and clean five-pocket construction. Made from soft yet structured cotton denim for effortless everyday wear.",
+    description: "Celana jeans wide-leg berpotongan rileks dengan pinggang tinggi yang menawan dan model lima saku bersih. Terbuat dari denim katun yang lembut namun kokoh untuk kenyamanan pemakaian harian.",
     details: [
-      "Material: 100% Cotton Non-Stretch Softened Denim",
-      "Flattering high waist with classic belt loops",
-      "Full-length wide leg silhouette",
-      "Minimalist tonal stitching with antique brass button",
-      "Care: Wash inside out in cold water"
+      "Material: 100% Katun Denim Non-Stretch yang telah dilembutkan",
+      "Pinggang tinggi rapi dilengkapi tempat ikat pinggang klasik",
+      "Siluet pipa lebar (wide-leg) penuh dari paha hingga bawah",
+      "Jahitan senada minimalis dengan kancing logam antik",
+      "Perawatan: Cuci bagian dalam menghadap luar dengan air dingin"
     ]
   },
   {
@@ -732,13 +732,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 28,
     image: "images/Florence-Tailored-Pants.jpg",
     hoverImage: "",
-    description: "Full-length tailored trousers featuring a smooth high waistband and crisp front creases. Designed to elongate your silhouette with comfortable movement from desk to evening.",
+    description: "Celana panjang tailored dengan ban pinggang tinggi yang mulus dan garis lipatan depan tegas. Dirancang untuk memanjangkan siluet kaki dan tetap nyaman menemani aktivitas dari meja kerja hingga acara malam.",
     details: [
-      "Material: Breathable Poly-Rayon Suiting Twill",
-      "Smooth flat front with hidden elasticated back waist",
-      "Pressed center creases for a sharp tailored finish",
-      "Deep functional side slant pockets",
-      "Care: Cold gentle wash, steam press"
+      "Material: Poly-Rayon Suiting Twill yang sejuk dan jatuh rapi",
+      "Bagian depan rata bersih dengan karet tersembunyi di pinggang belakang",
+      "Garis lipatan setrika tengah permanen untuk tampilan profesional",
+      "Saku samping miring yang dalam dan fungsional",
+      "Perawatan: Cuci lembut air dingin, rapikan dengan setrika uap"
     ]
   },
   {
@@ -763,13 +763,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 19,
     image: "images/Estelle-Mini-Skirt.jpg",
     hoverImage: "",
-    description: "A classic high-waisted A-line skirt with a clean silhouette and subtle flared hem. Structured cotton twill keeps its shape neatly while remaining light and easy to style.",
+    description: "Rok A-line klasik berpinggang tinggi dengan siluet bersih dan pengembangan halus di bagian bawah. Bahan katun twill berstruktur menjaga bentuk rok tetap rapi namun terasa ringan dan mudah dipadukan.",
     details: [
-      "Material: Structured Cotton-Twill with soft lining",
-      "High-waisted A-line cut for balanced proportions",
-      "Concealed back zipper for a seamless front finish",
-      "Comfortable built-in inner shorts lining",
-      "Care: Gentle machine wash cold"
+      "Material: Katun-Twill berstruktur dengan furing lembut di dalam",
+      "Potongan A-line pinggang tinggi untuk proporsi tubuh seimbang",
+      "Ritsleting tersembunyi di bagian belakang agar tampak depan mulus",
+      "Dilengkapi lapisan celana pendek dalam (inner shorts) agar aman bergerak",
+      "Perawatan: Cuci mesin putaran lembut air dingin"
     ]
   },
 
@@ -798,13 +798,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 37,
     image: "images/Juliette-Midi-Dress.jpg",
     hoverImage: "",
-    description: "A graceful midi dress with a softly defined waist and fluid skirt movement. Crafted from lightweight breathable fabric for effortless daytime elegance and casual gatherings.",
+    description: "Gaun midi anggun dengan pembentukan pinggang lembut serta rok yang jatuh berayun ringan. Terbuat dari kain bernapas sejuk untuk keanggunan praktis sepanjang hari maupun acara santai.",
     details: [
-      "Material: Soft Cotton-Viscose Draped Blend",
-      "Feminine contoured bodice with subtle waist shaping",
-      "Flared midi skirt with concealed side-seam pockets",
-      "Breathable half-lining for all-day comfort",
-      "Care: Cold hand wash or delicate cycle"
+      "Material: Campuran Katun-Viscose yang lembut dan jatuh luwes",
+      "Potongan bodice feminin dengan garis pinggang proporsional",
+      "Rok midi mengembang ringan dengan saku samping tersembunyi",
+      "Lapisan furing setengah (half-lining) yang sejuk dipakai seharian",
+      "Perawatan: Cuci tangan air dingin atau putaran lembut"
     ]
   },
   {
@@ -829,13 +829,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 23,
     image: "images/Rosalie-Maxi-Dress.jpg",
     hoverImage: "",
-    description: "An ankle-grazing maxi dress with delicate draping and an understated minimalist cut. Designed to feel airy and comfortable while offering timeless poise for special occasions.",
+    description: "Gaun maxi sepanjang mata kaki dengan draping halus dan potongan minimalis yang bersih. Dirancang terasa ringan dan nyaman sekaligus memancarkan keanggunan abadi di momen spesial.",
     details: [
-      "Material: Fluid Satin-Crepe Matte Blend",
-      "Clean neckline with graceful full-length drape",
-      "Concealed side zipper for smooth silhouette",
-      "Fully lined bodice (non-sheer finish)",
-      "Care: Gentle hand wash cold or dry clean"
+      "Material: Campuran Satin-Crepe Matte yang jatuh mengalir",
+      "Garis leher bersih dengan siluet panjang yang anggun",
+      "Ritsleting samping tersembunyi untuk tampilan mulus",
+      "Bagian atas berlapis penuh (tidak menerawang)",
+      "Perawatan: Cuci tangan lembut air dingin atau dry clean"
     ]
   },
 
@@ -864,13 +864,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 20,
     image: "images/Louise-Knit-Top.jpg",
     hoverImage: "",
-    description: "A fine-gauge knit top with a soft touch and flattering neat fit. Breathable yarn makes it ideal for wearing on its own or layering smoothly under blazers and jackets.",
+    description: "Atasan rajut bertekstur halus dengan sentuhan lembut dan potongan pas yang rapi. Benangnya sejuk dan ringan sehingga ideal dikenakan langsung maupun dilapis di bawah blazer atau jaket.",
     details: [
-      "Material: Soft Combed Cotton-Viscose Fine Knit",
-      "Fine-ribbed neckline and hem for lasting shape",
-      "Lightweight breathable knit suited for tropical weather",
-      "Smooth non-bulky fit for easy layering",
-      "Care: Hand wash cold and dry flat"
+      "Material: Rajut Halus Katun Sisir & Viscose yang lembut",
+      "Detail rib halus di leher dan keliman agar bentuk tetap awet",
+      "Ketebalan rajut ringan yang cocok untuk iklim tropis",
+      "Potongan rapi tidak tebal sehingga nyaman untuk layering",
+      "Perawatan: Cuci tangan air dingin dan keringkan mendatar"
     ]
   },
   {
@@ -895,13 +895,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 39,
     image: "images/Madeleine-Knit-Cardigan.jpg",
     hoverImage: "",
-    description: "A timeless button-front knit cardigan crafted from soft cotton-viscose yarn. Finished with subtle ribbed trims and a relaxed fit for effortless daily layering.",
+    description: "Kardigan rajut berkancing depan yang tak lekang waktu, terbuat dari benang katun-viscose yang lembut. Dilengkapi detail rib halus dan potongan rileks untuk pelapis harian yang praktis.",
     details: [
-      "Material: 65% Combed Cotton, 35% Viscose Knit",
-      "Tortoiseshell-tone front buttons",
-      "Ribbed cuffs and relaxed cropped-to-hip length",
-      "Soft itch-free texture against bare skin",
-      "Care: Wash in laundry bag, dry flat"
+      "Material: 65% Katun Sisir, 35% Viscose Rajut",
+      "Deretan kancing depan bernuansa tortoiseshell klasik",
+      "Manset rib rapi dengan panjang pas di pinggul",
+      "Tekstur lembut di kulit tanpa rasa gatal",
+      "Perawatan: Cuci dengan laundry bag, keringkan secara mendatar"
     ]
   },
 
@@ -930,13 +930,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 41,
     image: "images/Josephine-Classic-Blazer.jpg",
     hoverImage: "",
-    description: "A single-breasted classic blazer tailored with clean notched lapels and lightly structured shoulders. Effortlessly elevates jeans, dresses, or matching trousers with quiet sophistication.",
+    description: "Blazer klasik kancing tunggal (single-breasted) dengan kerah lapel rapi dan bantalan bahu ringan. Mudah menyempurnakan paduan celana jeans, gaun, maupun celana bahan untuk kesan berwibawa.",
     details: [
-      "Material: Premium Poly-Rayon Tailoring Twill",
-      "Light shoulder padding for clean architectural lines",
-      "Single-breasted horn-style button closure",
-      "Breathable full satin lining with functional flap pockets",
-      "Care: Dry clean or gentle steam"
+      "Material: Poly-Rayon Tailoring Twill berkualitas premium",
+      "Bantalan bahu tipis untuk garis arsitektural yang tegas",
+      "Penutup satu kancing bernuansa tanduk klasik",
+      "Furing satin penuh yang sejuk dengan saku flap fungsional",
+      "Perawatan: Dry clean atau setrika uap lembut"
     ]
   },
   {
@@ -961,13 +961,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 25,
     image: "images/Colette-Cropped-Jacket.jpg",
     hoverImage: "",
-    description: "A modern cropped jacket featuring clean architectural lines and minimalist front closures. Ideal for pairing with high-waisted bottoms for a balanced, contemporary silhouette.",
+    description: "Jaket cropped modern dengan garis potongan tegas dan bukaan depan minimalis. Sangat serasi dipadukan dengan bawahan berpinggang tinggi untuk menciptakan siluet tubuh yang seimbang dan kontemporer.",
     details: [
-      "Material: Textured Cotton-Blend Woven Canvas",
-      "Modern cropped boxy cut resting at the high waist",
-      "Minimalist collarless neckline with clean front placket",
-      "Smooth full lining for effortless layering",
-      "Care: Gentle hand wash cold or dry clean"
+      "Material: Kanvas Tenun Campuran Katun bertekstur halus",
+      "Potongan boxy pendek (cropped) yang jatuh tepat di pinggang tinggi",
+      "Desain leher tanpa kerah (collarless) yang bersih dan modern",
+      "Lapisan furing mulus agar mudah dikenakan di atas atasan lain",
+      "Perawatan: Cuci tangan lembut air dingin atau dry clean"
     ]
   },
 
@@ -996,13 +996,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 22,
     image: "images/Helena-Puff-Sleeve-Blouse.jpg",
     hoverImage: "",
-    description: "A feminine blouse designed with softly gathered puff sleeves and a clean neckline. Light breathable fabric offers effortless comfort for office days and afternoon coffee dates.",
+    description: "Blus feminin dengan detail lengan puff berkerut lembut dan garis leher yang bersih. Kainnya ringan dan sejuk untuk kenyamanan seharian di kantor maupun saat bersantai sore.",
     details: [
-      "Material: Lightweight Cotton-Poplin Blend",
-      "Softly voluminous short puff sleeves",
-      "Clean front finish ideal for tucking into skirts or trousers",
-      "Breathable woven texture suited for warm climates",
-      "Care: Cold gentle machine wash, steam press"
+      "Material: Campuran Katun Poplin ringan yang sejuk",
+      "Lengan pendek model puff bervolume lembut",
+      "Tampak depan bersih, rapi dimasukkan ke dalam rok maupun celana",
+      "Tenunan bernapas yang nyaman untuk iklim hangat",
+      "Perawatan: Cuci mesin putaran lembut air dingin, setrika uap"
     ]
   },
   {
@@ -1027,13 +1027,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 19,
     image: "images/Daphne-Button-Top.jpg",
     hoverImage: "",
-    description: "An everyday tailored top featuring a neat button-down front and flattering clean fit. Easy to pair with high-waisted denim, shorts, or office trousers.",
+    description: "Atasan harian bergaya tailoring dengan deretan kancing depan yang rapi dan potongan pas badan yang nyaman. Mudah dipadukan dengan denim high-waist, celana pendek, maupun celana kerja.",
     details: [
-      "Material: Soft Woven Cotton-Linen Blend",
-      "Minimalist tonal front button closure",
-      "Subtle waist shaping for a polished silhouette",
-      "Smooth non-sheer fabric weight",
-      "Care: Hand wash or gentle cold cycle"
+      "Material: Campuran Katun-Linen tenun yang lembut",
+      "Kancing depan minimalis berwarna senada",
+      "Pembentukan pinggang halus untuk siluet rapi",
+      "Ketebalan kain pas dan tidak menerawang",
+      "Perawatan: Cuci tangan atau putaran lembut air dingin"
     ]
   },
   {
@@ -1058,13 +1058,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 48,
     image: "images/Serena-Basic-Tee.jpg",
     hoverImage: "",
-    description: "An elevated wardrobe staple t-shirt crafted from smooth, heavyweight combed cotton. Cut with a neat crew neckline and clean sleeves that hold their shape wash after wash.",
+    description: "Kaus esensial berkelas yang dibuat dari katun sisir halus bergramasi mantap. Hadir dengan garis leher bulat yang kokoh dan lengan bersih sehingga tetap rapi meski sering dicuci.",
     details: [
-      "Material: 100% Premium Combed Cotton Jersey",
-      "Smooth crew neck rib trim that resists stretching",
-      "Opaque mid-weight fabric with soft skin feel",
-      "Versatile relaxed-neat fit for solo wear or layering",
-      "Care: Machine wash cold, lay flat to dry"
+      "Material: 100% Katun Sisir Jersey premium",
+      "Kerah rib bulat yang rapi dan tidak mudah melar",
+      "Kain padat tidak menerawang dengan tekstur halus di kulit",
+      "Potongan rileks rapi untuk dipakai tunggal maupun sebagai dalaman blazer",
+      "Perawatan: Cuci mesin air dingin, keringkan secara mendatar"
     ]
   },
   {
@@ -1089,13 +1089,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 24,
     image: "images/Valerie-Peplum-Top.jpg",
     hoverImage: "",
-    description: "A graceful peplum top with a gently cinched waist and subtle flared hem. Creates a balanced feminine silhouette that pairs effortlessly with slim trousers or skirts.",
+    description: "Atasan peplum anggun dengan pinggang yang terbentuk lembut dan bagian bawah sedikit mengembang. Menciptakan siluet feminin seimbang yang serasi dengan celana ramping maupun rok.",
     details: [
-      "Material: Breathable Cotton-Viscose Woven Blend",
-      "Defined waistline with soft peplum flare",
-      "Concealed back zipper for a clean front look",
-      "Lightweight lining for smooth drape",
-      "Care: Gentle wash cold, hang to dry"
+      "Material: Tenunan Katun-Viscose yang sejuk dan bernapas",
+      "Garis pinggang tegas dengan aksen peplum lembut",
+      "Ritsleting tersembunyi di belakang agar tampak depan tetap bersih",
+      "Furing ringan agar jatuh kain lebih rapi",
+      "Perawatan: Cuci lembut air dingin, gantung hingga kering"
     ]
   },
   {
@@ -1120,13 +1120,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 21,
     image: "images/Marielle-Halter-Top.jpg",
     hoverImage: "",
-    description: "A minimalist halter-neck top with clean lines and a graceful shoulder-baring cut. Crafted from smooth breathable fabric that pairs effortlessly with tailored trousers or skirts.",
+    description: "Atasan halter-neck minimalis berpotongan bersih yang menonjolkan bahu secara anggun. Terbuat dari kain halus yang sejuk, mudah dipadukan dengan celana tailored maupun rok.",
     details: [
-      "Material: Soft Satin-Touch Cotton-Viscose Blend",
-      "Clean halter neckline with discreet back button closure",
-      "Double-lined front bodice for opaque comfort",
-      "Relaxed drape ideal for warm days and evening layering",
-      "Care: Gentle hand wash cold, hang dry"
+      "Material: Campuran Katun-Viscose sentuhan satin yang lembut",
+      "Garis leher halter bersih dengan kancing belakang tersembunyi",
+      "Bagian depan berlapis ganda agar nyaman dan tidak menerawang",
+      "Jatuh kain rileks untuk cuaca hangat maupun dipadu blazer di malam hari",
+      "Perawatan: Cuci tangan lembut air dingin, gantung hingga kering"
     ]
   },
 
@@ -1155,13 +1155,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 36,
     image: "images/Harper-Cargo-Pants.jpg",
     hoverImage: "",
-    description: "Relaxed straight-leg cargo pants featuring neat utility pockets and a flattering high waist. Combines everyday comfort with a clean, contemporary silhouette.",
+    description: "Celana cargo pipa lurus berpotongan rileks dengan saku utilitas yang rapi dan pinggang tinggi yang proporsional. Memadukan kenyamanan harian dengan siluet modern yang bersih.",
     details: [
-      "Material: Soft Brushed Cotton Twill",
-      "High-rise waistband with front zip and button closure",
-      "Flat-fold side utility pockets with clean flaps",
-      "Relaxed full-length leg that pairs with sneakers or heels",
-      "Care: Machine wash cold"
+      "Material: Katun Twill lembut berpermukaan halus",
+      "Ban pinggang tinggi dilengkapi ritsleting depan dan kancing",
+      "Saku samping model flat-fold berpenutup rapi",
+      "Potongan kaki penuh yang serasi dengan sneakers maupun heels",
+      "Perawatan: Cuci mesin dengan air dingin"
     ]
   },
   {
@@ -1186,13 +1186,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 21,
     image: "images/Celina-Pleated-Skirt.jpg",
     hoverImage: "",
-    description: "A crisp pleated skirt with a neat high waistband and subtle A-line movement. Lightweight structured fabric keeps every pleat sharp from morning to evening.",
+    description: "Rok lipit berpotongan tegas dengan pinggang tinggi yang mulus dan gerak A-line yang ringan. Bahan berstruktur menjaga setiap lipatan tetap rapi dari pagi hingga malam.",
     details: [
-      "Material: Structured Poly-Cotton Suiting Blend",
-      "Neat knife pleats with smooth high waistband",
-      "Concealed side zipper and built-in inner shorts lining",
-      "Easy to style with knit tops, shirts, or blazers",
-      "Care: Hand wash cold, hang to dry"
+      "Material: Campuran Poly-Cotton Suiting berstruktur rapi",
+      "Lipitan pisau (knife pleats) rapi dengan ban pinggang tinggi",
+      "Ritsleting samping tersembunyi dan lapisan celana dalam (inner shorts)",
+      "Mudah dipadukan dengan atasan rajut, kemeja, atau blazer",
+      "Perawatan: Cuci tangan air dingin, gantung hingga kering"
     ]
   },
   {
@@ -1217,13 +1217,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 26,
     image: "images/Ophelia-Denim-Skirt.jpg",
     hoverImage: "",
-    description: "A timeless high-waisted denim skirt with clean stitching and a practical front slit for comfortable movement. Crafted from soft cotton denim built for everyday wear.",
+    description: "Rok denim pinggang tinggi bergaya klasik dengan jahitan rapi dan belahan depan praktis untuk keleluasaan melangkah. Terbuat dari denim katun lembut yang tangguh untuk pemakaian sehari-hari.",
     details: [
-      "Material: 100% Cotton Mid-Weight Denim",
-      "Classic five-pocket styling with belt loops",
-      "Subtle front slit for ease of walking",
-      "Versatile length suited for casual and smart-casual looks",
-      "Care: Wash inside out in cold water"
+      "Material: 100% Katun Denim ketebalan sedang",
+      "Model lima saku klasik dilengkapi tempat ikat pinggang",
+      "Belahan depan halus agar langkah terasa leluasa",
+      "Panjang serbaguna untuk tampilan kasual maupun semi-formal",
+      "Perawatan: Cuci bagian dalam menghadap luar dengan air dingin"
     ]
   },
   {
@@ -1248,13 +1248,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 18,
     image: "images/Natalie-Linen-Shorts.jpg",
     hoverImage: "",
-    description: "Airy linen shorts with a comfortable high waist and relaxed leg cut. Designed to keep you cool on sunny days while looking effortlessly put-together.",
+    description: "Celana pendek linen yang sejuk dan ringan dengan pinggang tinggi yang nyaman serta potongan kaki rileks. Dirancang agar tetap adem di hari cerah namun terlihat rapi dan terawat.",
     details: [
-      "Material: Breathable 100% Linen-Cotton Blend",
-      "Elasticated back waist with neat flat front",
-      "Functional side pockets and breathable cotton lining",
-      "Relaxed hem that flatters the silhouette",
-      "Care: Gentle cold wash, warm steam"
+      "Material: 100% Campuran Linen-Katun yang bernapas sejuk",
+      "Pinggang belakang berkaret dengan bagian depan rata rapi",
+      "Saku samping fungsional dilengkapi furing katun yang nyaman",
+      "Potongan bawah rileks yang memperindah proporsi tubuh",
+      "Perawatan: Cuci lembut air dingin, rapikan dengan uap hangat"
     ]
   },
   {
@@ -1279,13 +1279,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 41,
     image: "images/Gabrielle-Straight-Jeans.jpg",
     hoverImage: "",
-    description: "Classic straight-leg jeans with a clean high rise and comfortable broken-in feel. Tailored to elongate the legs and pair easily with tees, blouses, or blazers.",
+    description: "Celana jeans potongan lurus (straight-leg) klasik dengan pinggang tinggi yang bersih dan rasa pakai lembut sejak awal. Dirancang untuk memanjangkan siluet kaki dan mudah dipadukan dengan kaus, blus, atau blazer.",
     details: [
-      "Material: 99% Cotton, 1% Elastane Comfort Denim",
-      "Clean straight leg from hip to ankle",
-      "High-rise fit with sturdy metal zip fly",
-      "Minimalist back pocket stitching",
-      "Care: Machine wash cold inside out"
+      "Material: 99% Katun, 1% Elastane Comfort Denim",
+      "Potongan lurus rapi dari pinggul hingga mata kaki",
+      "Pinggang tinggi dilengkapi ritsleting logam yang kokoh",
+      "Jahitan saku belakang bergaya minimalis",
+      "Perawatan: Cuci mesin air dingin dalam kondisi terbalik"
     ]
   },
   {
@@ -1310,13 +1310,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 29,
     image: "images/Lucia-Pleated-Midi-Skirt.jpg",
     hoverImage: "",
-    description: "An elegant pleated midi skirt featuring fine vertical pleats that flow gracefully with every step. Smooth waist construction gives a clean, refined finish.",
+    description: "Rok midi lipit elegan dengan plisket vertikal halus yang melambai anggun di setiap langkah. Konstruksi pinggang yang rata memberikan hasil akhir bersih dan berkelas.",
     details: [
-      "Material: Fluid Matte Chiffon-Crepe with full lining",
-      "Fine accordion pleats for graceful movement",
-      "Hidden elasticated waistband for all-day comfort",
-      "Opaque mid-calf length ideal for work or events",
-      "Care: Gentle hand wash cold, hang dry"
+      "Material: Chiffon-Crepe Matte yang jatuh luwes dengan furing penuh",
+      "Lipitan akordeon halus untuk gerakan yang anggun",
+      "Karet pinggang tersembunyi untuk kenyamanan sepanjang hari",
+      "Panjang sepaha-bawah yang tidak menerawang untuk kerja maupun acara resmi",
+      "Perawatan: Cuci tangan lembut air dingin, gantung hingga kering"
     ]
   },
   {
@@ -1341,13 +1341,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 34,
     image: "images/Livia-Satin-Skirt.jpg",
     hoverImage: "",
-    description: "A bias-cut satin midi skirt with a gentle matte sheen that skims the silhouette smoothly. Pairs effortlessly with chunky knits by day or silk tops by night.",
+    description: "Rok midi satin berpotongan serong (bias-cut) dengan kilau matte lembut yang mengikuti siluet tubuh secara mulus. Mudah dipadukan dengan rajutan hangat di siang hari atau atasan sutra di malam hari.",
     details: [
-      "Material: Lustrous Matte Silk-Touch Satin Blend",
-      "Bias-cut drape for fluid natural movement",
-      "Discreet elasticated inner waistband",
-      "Anti-static smooth finish",
-      "Care: Hand wash cold with mild detergent"
+      "Material: Satin Matte lembut bersentuhan sutra",
+      "Potongan bias-cut yang jatuh alami dan luwes",
+      "Karet pinggang dalam yang tersembunyi dan nyaman",
+      "Hasil akhir halus serta anti-statis",
+      "Perawatan: Cuci tangan air dingin dengan deterjen lembut"
     ]
   },
 
@@ -1376,13 +1376,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 27,
     image: "images/Eleanor-Shirt-Dress.jpg",
     hoverImage: "",
-    description: "A crisp tailored shirt dress with a classic collar, button front, and optional waist belt. Offers polished, one-and-done dressing for workdays and weekend outings.",
+    description: "Gaun kemeja berpotongan rapi dengan kerah klasik, kancing depan penuh, dan sabuk pinggang opsional. Menawarkan tampilan praktis siap pakai yang langsung terlihat rapi untuk kerja maupun akhir pekan.",
     details: [
-      "Material: Breathable Cotton-Poplin Blend",
-      "Full front button placket with matching fabric tie belt",
-      "Side seam pockets for everyday convenience",
-      "Clean midi hem with subtle side vents",
-      "Care: Machine wash cold, warm steam iron"
+      "Material: Campuran Katun-Poplin yang sejuk dan bernapas",
+      "Plaket kancing depan penuh dengan tali ikat senada",
+      "Saku samping fungsional untuk kebutuhan harian",
+      "Panjang midi bersih dengan belahan samping tipis",
+      "Perawatan: Cuci mesin air dingin, setrika uap hangat"
     ]
   },
   {
@@ -1407,13 +1407,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 20,
     image: "images/Isabelle-Ruched-Dress.jpg",
     hoverImage: "",
-    description: "A flattering midi dress featuring soft side ruching that contours gently without feeling tight. Lightweight stretch fabric drapes smoothly for dinners and special occasions.",
+    description: "Gaun midi menawan dengan aksen kerut samping lembut yang membentuk tubuh tanpa terasa sempit. Bahan jersey lentur yang ringan jatuh mulus untuk acara makan malam maupun perayaan spesial.",
     details: [
-      "Material: Soft Modal-Stretch Draped Jersey",
-      "Delicate ruched gathering along the waist",
-      "Double-lined bodice for confident opaque wear",
-      "Effortless slip-on style with subtle side slit",
-      "Care: Cold gentle wash, dry flat"
+      "Material: Jersey Modal-Stretch yang lembut dan jatuh rapi",
+      "Detail kerut halus di bagian pinggang untuk siluet ramping",
+      "Bagian atas berlapis ganda agar nyaman dan tidak menerawang",
+      "Model slip-on praktis dengan belahan samping tipis",
+      "Perawatan: Cuci lembut air dingin, keringkan secara mendatar"
     ]
   },
   {
@@ -1438,13 +1438,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 38,
     image: "images/Vivienne-Slip-Dress.jpg",
     hoverImage: "",
-    description: "A sleek satin slip dress cut on the bias for a liquid, figure-skimming drape. Thin adjustable straps make it easy to wear solo at night or layered under a blazer.",
+    description: "Gaun slip satin berpotongan bias yang jatuh mulus mengikuti siluet tubuh. Tali spageti tipisnya dapat diatur sehingga mudah dikenakan tunggal di malam hari maupun dilapis di bawah blazer.",
     details: [
-      "Material: Matte-Sheen Satin Viscose Blend",
-      "Adjustable spaghetti straps with minimalist hardware",
-      "Bias-cut midi skirt with soft movement",
-      "Double-layer bust lining",
-      "Care: Hand wash cold, steam lightly"
+      "Material: Campuran Satin Viscose berkilau matte lembut",
+      "Tali bahu tipis yang dapat disesuaikan panjangnya",
+      "Rok midi bias-cut dengan gerak kain yang lembut",
+      "Lapisan ganda di area dada",
+      "Perawatan: Cuci tangan air dingin, setrika uap ringan"
     ]
   },
   {
@@ -1469,13 +1469,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 16,
     image: "images/Amara-Tiered-Maxi-Dress.jpg",
     hoverImage: "",
-    description: "A romantic tiered maxi dress crafted from airy cotton-linen blend. Flowy gathered tiers offer breezy comfort and effortless movement from resort getaways to weekend brunches.",
+    description: "Gaun maxi bertingkat bernuansa romantis yang terbuat dari campuran katun-linen ringan. Susunan kerut bertingkatnya memberikan keleluasaan bergerak serta kenyamanan sejuk untuk liburan maupun brunch akhir pekan.",
     details: [
-      "Material: Breathable Cotton-Linen Voile with cotton lining",
-      "Three-tier gathered maxi skirt",
-      "Relaxed bodice with discreet side pockets",
-      "Lightweight and airy for warm tropical days",
-      "Care: Cold gentle wash, hang dry"
+      "Material: Voile Katun-Linen sejuk dengan furing katun penuh",
+      "Rok maxi tiga tingkat (tiered) yang melambai ringan",
+      "Bagian atas rileks dilengkapi saku samping tersembunyi",
+      "Kain ringan dan adem untuk cuaca tropis yang hangat",
+      "Perawatan: Cuci lembut air dingin, gantung hingga kering"
     ]
   },
 
@@ -1504,13 +1504,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 22,
     image: "images/Thea-Knit-Vest.jpg",
     hoverImage: "",
-    description: "A soft ribbed knit vest with a clean V-neckline and relaxed sleeveless cut. Ideal for wearing on its own in warm weather or layering neatly over crisp cotton shirts.",
+    description: "Rompi rajut rib lembut dengan garis leher V rapi dan potongan tanpa lengan yang rileks. Cocok dikenakan tunggal di cuaca hangat maupun dilapis rapi di atas kemeja katun.",
     details: [
-      "Material: Combed Cotton-Viscose Soft Knit",
-      "Clean ribbed V-neck and armhole trims",
-      "Breathable medium-light knit weight",
-      "Relaxed boxy fit that layers smoothly",
-      "Care: Hand wash cold, dry flat"
+      "Material: Rajut Lembut Katun Sisir & Viscose",
+      "Detail rib rapi pada garis leher V dan lingkar lengan",
+      "Ketebalan rajut ringan-sedang yang sejuk dipakai",
+      "Potongan boxy rileks yang mudah dipadukan untuk layering",
+      "Perawatan: Cuci tangan air dingin, keringkan secara mendatar"
     ]
   },
   {
@@ -1535,13 +1535,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 31,
     image: "images/Celine-Off-Shoulder-Knit.jpg",
     hoverImage: "",
-    description: "A refined fold-over off-shoulder knit top with a soft ribbed texture. Gently hugs the silhouette while offering a chic, understated look for dinner dates and evenings out.",
+    description: "Atasan rajut off-shoulder model lipat yang bertekstur rib lembut dan elegan. Mengikuti siluet tubuh dengan nyaman, menghadirkan tampilan chic yang bersahaja untuk makan malam maupun acara sore.",
     details: [
-      "Material: Soft Viscose-Nylon Fine Rib Knit",
-      "Fold-over off-shoulder collar that stays comfortably in place",
-      "Long fitted sleeves with clean cuffs",
-      "Smooth itch-free stretch knit",
-      "Care: Hand wash cold, reshape and dry flat"
+      "Material: Rajut Rib Halus Viscose-Nylon yang lembut",
+      "Kerah lipat off-shoulder yang tetap stabil dan nyaman dipakai",
+      "Lengan panjang pas badan dengan ujung manset rapi",
+      "Rajutan lentur halus tanpa rasa gatal di kulit",
+      "Perawatan: Cuci tangan air dingin, rapikan bentuk lalu keringkan mendatar"
     ]
   },
 
@@ -1570,13 +1570,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 29,
     image: "images/Margot-Trench-Coat.jpg",
     hoverImage: "",
-    description: "A timeless double-breasted trench coat with storm flaps, belted waist, and fluid drape. Crafted from lightweight water-resistant cotton gabardine for effortless polish in any season.",
+    description: "Mantel trench klasik berkancing ganda (double-breasted) dengan detail storm flap, sabuk pinggang, dan jatuh kain luwes. Terbuat dari gabardine katun ringan yang tahan percikan air untuk tampilan berkelas di berbagai musim.",
     details: [
-      "Material: Lightweight Cotton-Blend Gabardine",
-      "Removable waist belt with clean buckle and cuff straps",
-      "Double-breasted horn-style buttons with deep welt pockets",
-      "Smooth breathable half-lining for comfort",
-      "Care: Dry clean or gentle wipe and steam"
+      "Material: Gabardine Campuran Katun yang ringan dan kokoh",
+      "Sabuk pinggang lepas-pasang dengan gesper rapi dan tali manset",
+      "Kancing ganda bernuansa tanduk serta saku paspoal dalam",
+      "Furing setengah (half-lining) sejuk yang nyaman saat bergerak",
+      "Perawatan: Dry clean atau bersihkan lembut dan setrika uap"
     ]
   },
   {
@@ -1601,13 +1601,13 @@ const CALLENE_PRODUCTS = [
     reviewsCount: 24,
     image: "images/Adele-Linen-Blazer.jpg",
     hoverImage: "",
-    description: "A relaxed single-breasted linen blazer tailored for warm-weather sophistication. Breathable natural linen blends seamlessly over slip dresses, tees, or matching trousers.",
+    description: "Blazer linen kancing tunggal berpotongan rileks yang dirancang untuk keanggunan di iklim hangat. Serat linen alaminya yang sejuk sangat serasi dipadukan dengan gaun slip, kaus polos, maupun celana bahan senada.",
     details: [
-      "Material: 100% Breathable French Linen-Cotton Blend",
-      "Notched lapels with single tonal front button",
-      "Relaxed tailored fit with functional flap pockets",
-      "Lightweight breathable lining",
-      "Care: Gentle hand wash cold or dry clean"
+      "Material: 100% Campuran French Linen-Katun yang sejuk",
+      "Kerah lapel klasik dengan satu kancing depan senada",
+      "Potongan tailored rileks dilengkapi saku flap fungsional",
+      "Lapisan furing ringan dan bernapas",
+      "Perawatan: Cuci tangan lembut air dingin atau dry clean"
     ]
   }
 ];
