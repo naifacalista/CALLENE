@@ -12,9 +12,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Core & Component Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=2.4">
-  <link rel="stylesheet" href="css/components.css?v=2.4">
-  <link rel="stylesheet" href="css/responsive.css?v=2.4">
+  <link rel="stylesheet" href="css/style.css?v=4.0">
+  <link rel="stylesheet" href="css/components.css?v=4.0">
+  <link rel="stylesheet" href="css/responsive.css?v=4.0">
 
   <style>
     /* Cart Page Layout */
@@ -667,7 +667,11 @@
   <!-- ==========================================
        3. PAGE HERO HEADER & BREADCRUMBS
        ========================================== -->
-  <header class="page-hero-header">
+  <header class="page-hero-header page-hero-video">
+    <video class="page-hero-video-bg" autoplay muted loop playsinline preload="metadata" poster="images/Palais-Pleated-Pants.jpg" aria-hidden="true">
+      <source src="videos/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="page-hero-video-overlay" aria-hidden="true"></div>
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
         <a href="index.html">Home</a>

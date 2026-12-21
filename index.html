@@ -12,9 +12,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Core & Component Styles -->
-  <link rel="stylesheet" href="css/style.css?v=3.7">
-  <link rel="stylesheet" href="css/components.css?v=3.7">
-  <link rel="stylesheet" href="css/responsive.css?v=3.7">
+  <link rel="stylesheet" href="css/style.css?v=4.0">
+  <link rel="stylesheet" href="css/components.css?v=4.0">
+  <link rel="stylesheet" href="css/responsive.css?v=4.0">
 </head>
 <body>
 
@@ -92,38 +92,45 @@
        3. HERO SECTION — EDITORIAL LUXURY
        ========================================== -->
   <main id="mainContent">
-    <section class="hero-editorial" aria-labelledby="heroHeadline">
-      <div class="container">
-        <div class="hero-grid">
-          <!-- Text Content -->
-          <div class="hero-content">
-            <div class="hero-eyebrow-tag">
-              <span class="eyebrow-dot" style="width:6px; height:6px; border-radius:50%; background:var(--color-burgundy);"></span>
-              <span>Contemporary Fall / Winter '26 Edition</span>
+    <section class="hero-editorial hero-video-banner" aria-labelledby="heroHeadline">
+      <video class="hero-video-bg"
+             autoplay
+             muted
+             loop
+             playsinline
+             preload="metadata"
+             poster="images/Celeste-Cowl-Neck-Top.jpg"
+             aria-hidden="true">
+        <source src="videos/hero-video.mp4" type="video/mp4">
+      </video>
+
+      <div class="hero-video-overlay">
+        <div class="container">
+          <div class="hero-video-layout">
+            <!-- Text Content -->
+            <div class="hero-content hero-video-content">
+              <div class="hero-eyebrow-tag">
+                <span class="eyebrow-dot" style="width:6px; height:6px; border-radius:50%; background:var(--color-beige);"></span>
+                <span>Contemporary Fall / Winter '26 Edition</span>
+              </div>
+
+              <h1 id="heroHeadline" class="heading-display hero-title">
+                <span>Elegance,</span>
+                <span class="title-accent">Made Personal.</span>
+              </h1>
+
+              <p class="hero-description">
+                CALLÉNE menghadirkan pakaian sehari-hari kontemporer dengan sentuhan elegan, minimalis, dan timeless. Dirancang dengan presisi untuk perempuan muda yang mendambakan kenyamanan bersahaja tanpa mengorbankan pesona berkelas.
+              </p>
+
+              <div class="hero-cta-group">
+                <a href="shop.html" class="btn btn-ivory">Explore Collection</a>
+                <a href="collection.html" class="btn btn-outline-white">View Lookbook</a>
+              </div>
             </div>
 
-            <h1 id="heroHeadline" class="heading-display hero-title">
-              <span>Elegance,</span>
-              <span class="title-accent">Made Personal.</span>
-            </h1>
-
-            <p class="hero-description">
-              CALLÉNE menghadirkan pakaian sehari-hari kontemporer dengan sentuhan elegan, minimalis, dan timeless. Dirancang dengan presisi untuk perempuan muda yang mendambakan kenyamanan bersahaja tanpa mengorbankan pesona berkelas.
-            </p>
-
-            <div class="hero-cta-group">
-              <a href="shop.html" class="btn btn-primary">Explore Collection</a>
-              <a href="collection.html" class="btn btn-outline">View Lookbook</a>
-            </div>
-          </div>
-
-          <!-- Editorial Fashion Imagery -->
-          <div class="hero-visual-frame">
-            <img src="images/Celeste-Cowl-Neck-Top.jpg" 
-                 alt="CALLÉNE Editorial Fashion Muse" 
-                 class="hero-image-main">
-            
-            <div class="hero-floating-card">
+            <!-- Subtle Capsule Card -->
+            <div class="hero-floating-card hero-floating-card--banner">
               <span class="hfc-season">Capsule 01 / Selection</span>
               <h3 class="hfc-title">The Minimalist Silhouette</h3>
               <a href="shop.html" class="hfc-link">
