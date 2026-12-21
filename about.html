@@ -23,7 +23,8 @@
     #our-story,
     #our-philosophy,
     #design-principles,
-    #brand-values {
+    #brand-values,
+    #inside-store {
       scroll-margin-top: 140px;
     }
 
@@ -290,6 +291,76 @@
       box-shadow: var(--shadow-sm);
     }
 
+    /* Inside the Store Section */
+    .about-store-grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 380px) 1fr;
+      gap: clamp(2.5rem, 5.5vw, 5rem);
+      align-items: center;
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+    .about-store-video-box {
+      position: relative;
+      width: 100%;
+    }
+    .about-store-video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      max-height: 600px;
+      object-fit: cover;
+      display: block;
+      background-color: var(--color-espresso);
+      box-shadow: var(--shadow-floating);
+      border: 1px solid var(--color-border);
+    }
+    .store-hours-card {
+      margin-top: 1.75rem;
+      padding: 1.5rem 1.75rem;
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-left: 3px solid var(--color-burgundy);
+      box-shadow: var(--shadow-sm);
+    }
+    .store-hours-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--color-espresso);
+      margin-bottom: 1rem;
+    }
+    .store-hours-list {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .store-hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--color-border);
+      font-size: 0.88rem;
+    }
+    .store-hours-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .store-hours-label {
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+    .store-hours-val {
+      color: var(--color-espresso);
+      font-weight: 600;
+      text-align: right;
+    }
+    .store-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+    }
+
     /* Mobile responsive adjustments */
     @media (max-width: 1120px) {
       .about-media-box::after {
@@ -298,9 +369,14 @@
     }
     @media (max-width: 992px) {
       .about-grid-2col,
-      .about-grid-2col.reversed {
+      .about-grid-2col.reversed,
+      .about-store-grid {
         grid-template-columns: 1fr;
         gap: 2.5rem;
+      }
+      .about-store-video-box {
+        max-width: 360px;
+        margin: 0 auto;
       }
       .craft-stats-grid,
       .about-principles-grid {
@@ -308,6 +384,13 @@
       }
     }
     @media (max-width: 640px) {
+      .store-hours-row {
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+      .store-hours-val {
+        text-align: left;
+      }
       .about-principles-grid,
       .about-values-grid {
         grid-template-columns: 1fr;
@@ -471,6 +554,9 @@
         </a>
         <a href="#brand-values" class="about-nav-pill">
           <span>05.</span> Nilai Brand
+        </a>
+        <a href="#inside-store" class="about-nav-pill">
+          <span>06.</span> Inside the Store
         </a>
       </div>
     </div>
@@ -752,7 +838,76 @@
   </section>
 
   <!-- ==========================================
-       10. NEWSLETTER SUBSCRIPTION
+       10. INSIDE THE CALLÉNE STORE
+       ========================================== -->
+  <section id="inside-store" class="section-padding" aria-labelledby="insideStoreHeading">
+    <div class="container">
+      <div class="about-section-header">
+        <span class="about-section-badge">Bagian 06</span>
+        <h2 id="insideStoreHeading" class="about-section-h2">Inside the CALLÉNE Store</h2>
+        <p class="about-section-subtitle">Suasana Butik Minimalis &amp; Pengalaman Private Fitting di Jakarta</p>
+      </div>
+
+      <div class="about-store-grid">
+        <div class="about-media-box about-store-video-box">
+          <video class="about-store-video"
+                 autoplay
+                 muted
+                 loop
+                 playsinline
+                 controls
+                 preload="metadata"
+                 poster="images/Solene-Knit-Sweater.jpg"
+                 aria-label="Video suasana butik CALLÉNE Flagship Store Jakarta">
+            <source src="videos/store-video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div>
+          <span class="eyebrow eyebrow-burgundy">Flagship Atelier Jakarta</span>
+          <h3 class="heading-sub" style="font-size: clamp(1.6rem, 2.4vw, 2.15rem); margin-bottom: 1.1rem;">
+            Rasakan Langsung Detail Bahan &amp; Potongan Kami
+          </h3>
+          <p class="lead-text" style="margin-bottom: 1.1rem;">
+            Terletak di kawasan Senopati, Jakarta Selatan, butik CALLÉNE dirancang sebagai ruang yang tenang, hangat, dan nyaman bagi Anda untuk mengeksplorasi seluruh koleksi secara langsung.
+          </p>
+          <p style="color: var(--color-text-muted); line-height: 1.85;">
+            Pengunjung dapat merasakan langsung kelembutan serat katun poplin, linen Prancis, dan satin matte pilihan kami, mencoba berbagai ukuran di ruang fitting privat, serta berdiskusi bersama tim stylist studio untuk menemukan padu padan yang paling sesuai dengan aktivitas harian Anda.
+          </p>
+
+          <div class="store-hours-card">
+            <h4 class="store-hours-title">Opening Hours &amp; Informasi Kunjungan</h4>
+            <div class="store-hours-list">
+              <div class="store-hours-row">
+                <span class="store-hours-label">Jam Buka Butik (Opening Hours)</span>
+                <span class="store-hours-val">Senin – Minggu, 10.00 – 21.00 WIB</span>
+              </div>
+              <div class="store-hours-row">
+                <span class="store-hours-label">Private Fitting &amp; Styling</span>
+                <span class="store-hours-val">Setiap Hari (Sesuai Jam Buka)</span>
+              </div>
+              <div class="store-hours-row">
+                <span class="store-hours-label">Lokasi Flagship Studio</span>
+                <span class="store-hours-val">Jl. Senopati No. 42, Jakarta Selatan</span>
+              </div>
+              <div class="store-hours-row">
+                <span class="store-hours-label">Layanan Concierge WhatsApp</span>
+                <span class="store-hours-val">+62 895-1817-9688 (09.00 – 21.00 WIB)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="store-cta-row">
+            <a href="contact.html" class="btn btn-primary btn-sm">Hubungi Studio &amp; Bantuan</a>
+            <a href="https://wa.me/6289518179688" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Chat WhatsApp Store</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       11. NEWSLETTER SUBSCRIPTION
        ========================================== -->
   <section class="section-padding newsletter-section" aria-labelledby="newsletterTitle">
     <div class="container">
@@ -1014,7 +1169,7 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const pills = document.querySelectorAll('.about-nav-pill');
-      const sections = ['brand-intro', 'our-story', 'our-philosophy', 'design-principles', 'brand-values']
+      const sections = ['brand-intro', 'our-story', 'our-philosophy', 'design-principles', 'brand-values', 'inside-store']
         .map(id => document.getElementById(id))
         .filter(Boolean);
 
