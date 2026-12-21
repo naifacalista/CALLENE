@@ -364,7 +364,49 @@ class CalleneQuickView {
 // ==========================================
 // 4. HOMEPAGE SPECIFIC INITIALIZATION
 // ==========================================
+function initHeroSlider() {
+  const slides = document.querySelectorAll(".hero-slider-banner .hero-slide-img");
+  const dots = document.querySelectorAll(".hero-slider-banner .hero-slider-dot");
+  if (slides.length <= 1) return;
+
+  let current = 0;
+  let timerId = null;
+
+  function goToSlide(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("is-active", i === current);
+    });
+    dots.forEach((dot, i) => {
+      const active = i === current;
+      dot.classList.toggle("is-active", active);
+      dot.setAttribute("aria-selected", active ? "true" : "false");
+    });
+  }
+
+  function startAutoSlide() {
+    clearInterval(timerId);
+    timerId = setInterval(() => {
+      goToSlide(current + 1);
+    }, 4500);
+  }
+
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      const targetIdx = parseInt(dot.getAttribute("data-slide-index"), 10);
+      if (!Number.isNaN(targetIdx)) {
+        goToSlide(targetIdx);
+        startAutoSlide();
+      }
+    });
+  });
+
+  startAutoSlide();
+}
+
 function initHomepage() {
+  initHeroSlider();
+
   const newArrivalsGrid = document.getElementById("homeNewArrivalsGrid");
   const bestSellersGrid = document.getElementById("homeBestSellersGrid");
 

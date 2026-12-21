@@ -562,6 +562,82 @@ h1, h2, h3, h4, h5, h6 {
   backdrop-filter: blur(10px);
 }
 
+/* Homepage 3-Slide Editorial Hero */
+.hero-slides-track {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background-color: var(--color-espresso);
+}
+
+.hero-slide-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1.1s ease, transform 6.5s ease;
+  pointer-events: none;
+}
+
+.hero-slide-img.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.hero-slider-banner .hero-video-overlay {
+  background: linear-gradient(
+    95deg,
+    rgba(28, 22, 17, 0.88) 0%,
+    rgba(38, 31, 24, 0.72) 48%,
+    rgba(48, 40, 32, 0.36) 100%
+  );
+}
+
+.hero-slider-banner .hero-eyebrow-tag {
+  background-color: rgba(28, 22, 17, 0.58);
+  border-color: rgba(245, 240, 232, 0.38);
+}
+
+.hero-slider-banner .hero-description {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.hero-slider-dots {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(1.25rem, 3vw, 2rem);
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.hero-slider-dot {
+  width: 28px;
+  height: 3px;
+  padding: 0;
+  border: none;
+  background-color: rgba(245, 240, 232, 0.4);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), width var(--transition-base);
+}
+
+.hero-slider-dot:hover {
+  background-color: rgba(245, 240, 232, 0.8);
+}
+
+.hero-slider-dot.is-active {
+  width: 44px;
+  background-color: var(--color-ivory);
+}
+
 .hero-image-main {
   width: 100%;
   height: clamp(520px, 68vh, 740px);
