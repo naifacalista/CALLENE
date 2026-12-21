@@ -375,7 +375,10 @@ function initHomepage() {
   }
 
   if (bestSellersGrid) {
-    const bestItems = CALLENE_PRODUCTS.filter(p => p.isBestseller).slice(0, 4);
+    const taggedBest = CALLENE_PRODUCTS.filter(
+      p => p.isBestseller && p.badge && p.badge.toLowerCase() === "bestseller"
+    );
+    const bestItems = (taggedBest.length >= 4 ? taggedBest : CALLENE_PRODUCTS.filter(p => p.isBestseller)).slice(0, 4);
     const displayItems = bestItems.length >= 4 ? bestItems : CALLENE_PRODUCTS.slice(2, 6);
     bestSellersGrid.innerHTML = displayItems.map(p => createProductCardHTML(p)).join("");
   }
