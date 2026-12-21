@@ -1872,6 +1872,53 @@
         }
       });
 
+      // Reset complaint form & conditional state after submission
+      function resetComplaintForm() {
+        form.reset();
+        [nameInput, emailInput, orderInput, messageInput].forEach(el => {
+          if (el) {
+            el.value = '';
+            el.classList.remove('is-invalid');
+          }
+        });
+        [nameError, emailError, orderError, typeError, productError, categoryError, messageError].forEach(el => {
+          if (el) el.textContent = '';
+        });
+
+        selectedProduct = null;
+        if (selectedProductIdInput) selectedProductIdInput.value = '';
+        if (productSearchInput) productSearchInput.value = '';
+        if (productCurrent) {
+          productCurrent.innerHTML = '<span class="product-selector-placeholder">Pilih produk dari katalog CALLÉNE...</span>';
+        }
+        productTrigger?.classList.remove('is-invalid');
+        closeProductDropdown();
+        renderProductOptions('');
+
+        setComplaintType('product');
+
+        if (charCount) {
+          charCount.textContent = '0 karakter (min. 3)';
+          charCount.style.color = 'var(--color-text-light)';
+        }
+      }
+
+      // Clear draft if returning via browser Back (bfcache) after WhatsApp redirect
+      window.addEventListener('pageshow', (e) => {
+        let wasSubmitted = false;
+        try {
+          wasSubmitted = sessionStorage.getItem('callene_complaint_submitted') === '1';
+          if (wasSubmitted) {
+            sessionStorage.removeItem('callene_complaint_submitted');
+          }
+        } catch (err) {
+          wasSubmitted = false;
+        }
+        if (wasSubmitted && e.persisted) {
+          resetComplaintForm();
+        }
+      });
+
       // Initialize Conditional State & Product Dropdown
       renderProductOptions('');
       setComplaintType('product');
@@ -2014,6 +2061,14 @@
 
         const waMessage = messageLines.join('\n');
         const waUrl = `https://wa.me/${OFFICIAL_WA_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+
+        // Reset form draft immediately after composing WhatsApp payload
+        resetComplaintForm();
+        try {
+          sessionStorage.setItem('callene_complaint_submitted', '1');
+        } catch (err) {
+          // Ignore storage restrictions
+        }
 
         // Open WhatsApp in a new tab/window so current page remains open
         let openedWindow = null;
