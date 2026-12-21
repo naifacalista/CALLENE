@@ -95,7 +95,7 @@ Halaman layanan pelanggan komprehensif yang dirancang untuk asistensi belanja da
 - **Email Kontak Resmi:** `naifacalista@gmail.com` (terhubung langsung via `mailto:`).
 - **Social Media Resmi:**
   - WhatsApp: `+6289518179688` (`+62 895-1817-9688`) dengan tautan instan `https://wa.me/6289518179688`.
-  - Instagram: `@naifarahmaa_` dengan tautan langsung `https://instagram.com/naifarahmaa_`.
+  - Instagram: `@callene.id` dengan tautan langsung `https://www.instagram.com/callene.id?dmpr=d2E1Z2pkeWc0amt1&utm_source=qr`.
 - **Formulir Kontak Terhubung Langsung ke WhatsApp:**
   - Input Nama Lengkap (validasi wajib diisi, minimal 2 karakter, format alfabet).
   - Input Email (validasi format email regex valid).
