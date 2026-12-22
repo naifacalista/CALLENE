@@ -174,8 +174,6 @@ class CalleneCart {
 
     this.saveCart();
     this.updateUI();
-    this.showToast(`Ditambahkan ke Shopping Bag: <strong>${product.name}</strong> (${chosenSize})`);
-    this.openDrawer();
   }
 
   addPairingLook(topId, bottomId, topSize = null, topColor = null, bottomSize = null, bottomColor = null) {
@@ -229,11 +227,9 @@ class CalleneCart {
       });
     }
 
-    // 3. Persist to localStorage & Synchronize UI
+    // 3. Persist to localStorage & Synchronize UI silently
     this.saveCart();
     this.updateUI();
-    this.showToast(`Look Lengkap Ditambahkan: <strong>${topProduct.name}</strong> & <strong>${bottomProduct.name}</strong>`);
-    this.openDrawer();
   }
 
   removeItem(index) {

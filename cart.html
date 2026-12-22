@@ -1046,7 +1046,7 @@
 
   <!-- Scripts -->
   <script src="js/products-data.js"></script>
-  <script src="js/cart.js"></script>
+  <script src="js/cart.js?v=4.2"></script>
   <script src="js/search.js"></script>
   <script src="js/main.js"></script>
 
@@ -1667,9 +1667,6 @@ ${notesVal ? `• Catatan Pesanan: ${notesVal}\n` : ""}
 
         saveCartItems(items);
         renderCart();
-        if (window.calleneCart) {
-          window.calleneCart.showToast(`Ditambahkan ke Shopping Bag: <strong>${prod.name}</strong>`);
-        }
       };
 
       // Initialization
